@@ -668,6 +668,7 @@
         <a href="#checklist">Act 1–6 Checklist</a>
         <a href="#vendor-crafting">Regex &amp; 緋紅鐵</a>
         <a href="#endgame">新賽季 &amp; 75 點異界</a>
+        <a href="#tree-gear">天賦樹 &amp; 裝備分級</a>
       </nav>
       <div class="topbar-actions">
         <a href="#checklist" class="progress-pill" id="topProgressPill">✅ 0 / 24</a>
@@ -1190,6 +1191,60 @@
       </div>
     </section>
 
+    <!-- Section 6: Passive Skill Tree & 4-Tier Gear Progression -->
+    <section id="tree-gear">
+      <div class="section-head">
+        <div>
+          <h2>6. 1.0 天賦樹點法路線 &amp; 四階段裝備升級建議（拓荒 ➔ 畢業）</h2>
+          <p class="section-sub">先揀你玩緊嘅流派，再按目前進度切換四個階段，即刻睇清點法順序、必點大點、項鍊塗油同過渡／畢業裝備！</p>
+        </div>
+      </div>
+
+      <div class="callout callout-danger">
+        <div class="callout-title">⚠️ 1.0 天賦樹三大必知前提</div>
+        <strong>1. 珠寶孔改位：</strong>1.0 起珠寶插槽移咗去核心大點（Notables）後方，點之前計好過路點抵唔抵。　
+        <strong>2. 暴擊大砍：</strong>幾乎所有通用暴擊率天賦已移除，開荒切忌硬走暴擊線。　
+        <strong>3. <code>Undead</code> 分流：</strong>睇清節點寫 <code>Minions</code>（全體吃，含地獄犬／大法師）定 <code>Undead Minions</code>（只吃骷髏／殭屍／幽魂／骨魔）。
+      </div>
+
+      <div class="tabs" id="tgBuildTabs" role="tablist" style="margin-bottom:0.8rem;">
+        <button type="button" class="tab-btn active" data-tg-build="minion" role="tab" aria-selected="true">
+          <span class="t-title">⭐ 純召喚軍團</span>
+          <span class="t-sub">Relentless Fallen · Lord of Horrors · Living Death</span>
+        </button>
+        <button type="button" class="tab-btn" data-tg-build="demon" role="tab" aria-selected="false">
+          <span class="t-title">⚡ 無上限惡魔形態植物流</span>
+          <span class="t-sub">Pliable Flesh · Recoup 續航 · Sacrosanctum</span>
+        </button>
+        <button type="button" class="tab-btn" data-tg-build="pyro" role="tab" aria-selected="false">
+          <span class="t-title">💥 烈焰契約堆魔力流</span>
+          <span class="t-sub">High Mana 雙倍火傷 · Everlasting Gaze · 高 ES</span>
+        </button>
+      </div>
+
+      <div class="card" style="margin-bottom:1rem;">
+        <h3 id="tgTreeHeading">🌳 天賦樹分階段點法路線</h3>
+        <div class="grid-3" id="tgTreeStages" style="margin-top:0.6rem;"></div>
+        <div style="margin-top:0.9rem;padding-top:0.75rem;border-top:1px dashed var(--border);display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;justify-content:space-between;">
+          <div id="tgNotables" style="display:flex;flex-wrap:wrap;gap:0.4rem;"></div>
+          <div id="tgAnoint" style="font-size:0.86rem;"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.6rem;margin-bottom:0.85rem;">
+          <h3 style="margin:0;">🛡️ 四階段裝備升級路線（按進度切換）</h3>
+          <div class="filter-group" id="tgTierBtns">
+            <button type="button" class="btn btn-sm filter-btn active" data-tg-tier="0">階段 1：拓荒 Act 1–6</button>
+            <button type="button" class="btn btn-sm filter-btn" data-tg-tier="1">階段 2：白黃圖 T1–T10</button>
+            <button type="button" class="btn btn-sm filter-btn" data-tg-tier="2">階段 3：紅圖成型 T11–T15</button>
+            <button type="button" class="btn btn-sm filter-btn" data-tg-tier="3">階段 4：終局畢業 T16+</button>
+          </div>
+        </div>
+        <div id="tgGearPanel"></div>
+      </div>
+    </section>
+
     <footer>
       <p>🔥 Path of Exile 2 (1.0 Conquerors of Wraeclast) 煉獄使者 Infernalist 開荒互動攻略｜純原生 HTML/CSS/JS · 支援 GitHub Pages</p>
       <p><a href="README.md">📄 閱讀完整 Markdown 文件（README.md）</a> · <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">⬆️ 返回頂部</a></p>
@@ -1618,6 +1673,257 @@
         });
         regexGrid.appendChild(card);
       });
+
+      // ---------- Passive Skill Tree & 4-Tier Gear Switcher ----------
+      const STORAGE_KEY_TG = 'poe2_1_0_infernalist_tg_v1';
+      const TG_DATA = {
+        minion: {
+          name: '⭐ 純召喚軍團（Loyal Pack + Demon Magus）',
+          anoint: 'Lord of Horrors（省精魂路點）或 Living Death（補召喚抗性）',
+          notables: [
+            { name: 'Relentless Fallen', tip: '召喚攻／施／跑速＋自己 +3% 移速' },
+            { name: 'Lord of Horrors', tip: '12% 召喚技能精魂保留效率（多塞骷髏！）' },
+            { name: 'Living Death', tip: '召喚物 +22% 全元素抗、+3% 最大全抗' },
+            { name: 'Patient Barrier', tip: '+50% 最大 ES（搭 ES 充能提前點）' }
+          ],
+          tree: [
+            { lv: 'Lv 1–30（Act 1–3）', title: '女巫出門純召喚線', desc: '優先點出召喚物傷害、血量、復活速度，直衝 Relentless Fallen 提升全團清圖手感。' },
+            { lv: 'Lv 31–65（Act 4–6）', title: '精魂效率 ＋ 召喚抗性', desc: '必點 Lord of Horrors 同 Living Death（防 Act 5–6 王一招清兵），同步補北區 ES 池（Patient Barrier）。' },
+            { lv: 'Lv 66+（異界終局）', title: '高 ES ＋ 召喚珠寶成型', desc: '點出核心大點後方嘅珠寶孔插召喚傷／抗珠寶；若點 Beidat\'s Will（33% 血換精魂）全力堆 ES。' }
+          ],
+          tiers: [
+            {
+              label: '階段 1：拓荒期（Act 1–6｜零成本／商店＋自撿）',
+              target: '三元素抗貼近 75% · 鞋子 15–25% 移速 · 6 格護符（解冰／流血／防暈）',
+              uniques: '無需任何傳奇！每次升級用商店 Regex 掃權杖同抗性鞋即可通關 Act 6。',
+              slots: [
+                ['主手／副手', '任何 +1～+2 召喚技能等級權杖（Sceptre）＋ 高格擋／抗性盾牌'],
+                ['胸甲／防具', '高 ES／護甲＋三抗黃裝（胸甲帶精魂更佳）'],
+                ['首飾／做裝', '補齊力量／敏捷需求與抗性；白底好裝用蛻變／增幅點，留崇高買過渡裝']
+              ]
+            },
+            {
+              label: '階段 2：初入異界期（白～黃圖 T1–T10｜低預算 1–20 Exalted）',
+              target: '滿三抗 75% · 混抗 ≥ 0% · 血盾池 3,000+ · 開始用 ilvl ≤ 64 初階緋紅鐵',
+              uniques: 'Ghostwrithe（50% 血轉海量 ES＋混抗，前期極平又超硬！）／ Oaksworn（格擋盾）／ Trenchtimbre（+1~2 召喚等級過渡鎚）',
+              slots: [
+                ['主手／副手', '+3～+4 召喚等級＋%精魂 黃權杖（用初階緋紅鐵標走廢詞博鎖神詞！）＋ Oaksworn 或高抗盾'],
+                ['胸甲／頭盔', '穿 Ghostwrithe 秒撐 ES，頭盔開始搵 +1～+2 召喚等級＋高 ES'],
+                ['首飾／鞋子', '項鍊追 +1～+2 召喚等級／精魂；25% 移速雙抗鞋']
+              ]
+            },
+            {
+              label: '階段 3：紅圖成型期（T11–T15｜中預算核心換裝）',
+              target: '三抗 75% · 混抗 40–75% · 血盾池 6,000+ · 主力 5–6 連齊全',
+              uniques: '逐步換走過渡傳奇 Ghostwrithe，全面改穿高階 ES＋精魂黃裝拉高上限。',
+              slots: [
+                ['主手／副手', '+4～+5 召喚等級＋高 %精魂＋盟友增傷／攻速光環權杖 ＋ 高 ES／格擋副手'],
+                ['胸甲／頭盔', '600+ ES 帶 50+ 精魂黃胸甲；+2 召喚技能等級高 ES 頭盔'],
+                ['首飾／塗油', '+2～+3 召喚等級＋精魂項鍊（塗油 Lord of Horrors）；雙戒補滿抗性與稀有度']
+              ]
+            },
+            {
+              label: '階段 4：終局畢業期（T16＋攻城王／終局 Pinnacles）',
+              target: '血盾池 10,000+ ES · 滿 75% 混抗 · 全 6 連 20/20 寶石 · 滿珠寶孔',
+              uniques: '高階 Forgemark 鎖 T1 前綴 ＋ 陣營終局 Bloodvials 血瓶替換專屬後綴！',
+              slots: [
+                ['主手權杖', '高階緋紅鐵鎖 +5 召喚等級／T1 %精魂 ＋ 終局 Bloodvial 特效後綴'],
+                ['防具／頭甲', '頂底純 ES 高精魂胸甲＋+2 召喚等級頂 ES 頭＋35% 移速滿抗鞋'],
+                ['首飾／珠寶', '+3 召喚精魂畢業項鍊＋滿配召喚傷／召喚攻速／最大 ES 珠寶，全自動融王']
+              ]
+            }
+          ]
+        },
+        demon: {
+          name: '⚡ 無上限惡魔形態植物流（Mastered Darkness + Entangle / Thrashing Vines）',
+          anoint: 'Pliable Flesh（核心 Recoup 加速！）或 Patient Barrier（省點撐 ES）',
+          notables: [
+            { name: 'Pliable Flesh', tip: '6% 受傷補償為生命＋25% 補償速度加快（惡魔續航神點！）' },
+            { name: 'Patient Barrier', tip: '+50% 最大 ES（大幅提高容錯血盾池）' },
+            { name: 'Altered Flesh (昇華)', tip: '20% 冰電轉火、20% 物理轉混沌，配最大火抗超硬' }
+          ],
+          tree: [
+            { lv: 'Lv 1–30（Act 1–3）', title: '法術傷害 ＋ 範圍 ＋ 施速', desc: '前期先唔急點惡魔續航，行法傷、施法速度同技能範圍（AoE），靠藤蔓順推前 3 章。' },
+            { lv: 'Lv 31–65（Act 4–6）', title: '全面轉攻 Recoup ＋ 續航', desc: '拿到 Mastered Darkness 後直衝 Pliable Flesh、生命秒回與北區大 ES 圈＋充能提前啟動。' },
+            { lv: 'Lv 66+（異界終局）', title: '百層 Demonflame 永動線', desc: '疊滿 Life/ES Recoup、藥劑回復、技能持續時間與範圍，輕鬆穩定維持 80–150+ 層無上限爆發！' }
+          ],
+          tiers: [
+            {
+              label: '階段 1：拓荒期（Act 1–6｜零成本／商店＋自撿）',
+              target: '三元素抗貼近 75% · 高生命秒回 · Act 4 廢棄監獄揀 +30% 血藥回復',
+              uniques: '無需傳奇！重點係學識「扣血快過回復就提早取消變身重置層數」。',
+              slots: [
+                ['主手／副手', '+1～+2 法術／物理／植物技能等級法杖或長杖（變身前過渡與撐屬性）'],
+                ['胸甲／防具', '最大生命＋生命秒回＋三抗黃裝；鞋子必備 15–25% 移速'],
+                ['首飾／藥劑', '戒指找生命秒回＋抗性；每章換最新基底即時回血藥劑']
+              ]
+            },
+            {
+              label: '階段 2：初入異界期（白～黃圖 T1–T10｜低預算 1–20 Exalted）',
+              target: '滿三抗 75% · 混抗 ≥ 0% · 血盾池 3,500+ · 開始疊高秒回／Recoup',
+              uniques: 'Ghostwrithe（平價快速拉高 ES 池，配 Beidat\'s Hand 與 Grim Feast 刷圖好穩）',
+              slots: [
+                ['胸甲／防具', 'Ghostwrithe 或 高 ES＋生命秒回黃胸甲；頭手鞋補滿三抗與混抗'],
+                ['項鍊／戒指', '項鍊優先塗油 Pliable Flesh；雙戒堆生命秒回、Recoup 與抗性'],
+                ['鍛造目標', '用初階猩紅皮革／朱紅黃金洗廢詞鎖高秒回或高 ES 詞綴']
+              ]
+            },
+            {
+              label: '階段 3：紅圖成型期（T11–T15｜中預算核心傳奇到位）',
+              target: '三抗 75%（追最大火抗）· 混抗 50–75% · 血盾池 6,500+ · 安全疊 80+ 層',
+              uniques: 'Sacrosanctum（核心畢業級 Recoup 胸甲！大幅拉高惡魔形態能安全維持嘅層數上限）',
+              slots: [
+                ['核心胸甲', '裝備 Sacrosanctum，配合天賦與戒指 Recoup 徹底壓住 Demonflame 掉血'],
+                ['頭／手／鞋', '純高 ES 底材＋混沌抗＋30–35% 移速鞋（打王走位更靈活）'],
+                ['首飾／珠寶', '高 ES／秒回／Recoup 首飾 ＋ 插入 Recoup／ES %／範圍珠寶']
+              ]
+            },
+            {
+              label: '階段 4：終局畢業期（T16＋攻城王／終局 Pinnacles）',
+              target: '10,000+ ES 兼極限 Recoup 永動 · 穩定破百層 Demonflame 秒全王',
+              uniques: '頂 roll Sacrosanctum（或高階猩紅皮革雙鎖 ES＋Recoup 黃甲）＋ 頂級珠寶群',
+              slots: [
+                ['防具畢業', '頂 roll Sacrosanctum ＋ 滿混抗／最大火抗（配合 Altered Flesh 減傷極致化）'],
+                ['首飾鍛造', '高階朱紅黃金鎖 T1 ES%／Recoup ＋ 終局 Bloodvials 專屬後綴'],
+                ['技能／珠寶', '全 6 連 20/20 品質 Thrashing Vines / Entangle ＋ 滿孔頂級 ES／法傷珠寶']
+              ]
+            }
+          ]
+        },
+        pyro: {
+          name: '💥 烈焰契約堆魔力流（新版 Pyromantic Pact 火系大法師）',
+          anoint: '高額最大魔力／回魔大點 或 Patient Barrier（+50% 最大 ES）',
+          notables: [
+            { name: 'Pyromantic Pact (1.0 新版)', tip: '按當前魔力附帶巨額火傷，High Mana 時雙倍！' },
+            { name: 'Beidat\'s Gaze (33% 血)', tip: '保留 33% 血換取海量最大魔力上限，直接放大核爆基數' },
+            { name: 'Patient Barrier', tip: '+50% 最大 ES，配 Everlasting Gaze 把魔力變厚盾' }
+          ],
+          tree: [
+            { lv: 'Lv 1–30（Act 1–3）', title: '法傷 ＋ 火傷 ＋ 魔力回魔', desc: '女巫出門掃蕩法傷、火焰傷與前期回魔圈；Act 3 毒藥必揀 +25% 魔力回復速度！' },
+            { lv: 'Lv 31–65（Act 4–6）', title: '全圖堆最大魔力與降魔耗', desc: '點出新版契約＋Beidat\'s Gaze 後狂掃最大魔力 %、智慧、回魔率與降魔耗；Act 4 必拿 +5% 最大魔力！' },
+            { lv: 'Lv 66+（異界終局）', title: '高 ES 轉盾流（死守 High Mana）', desc: '推薦走高 ES＋Everlasting Gaze 路線（魔力條專心維持 High Mana 雙倍火傷）；MoM 需 5,000+ 魔力先考慮。' }
+          ],
+          tiers: [
+            {
+              label: '階段 1：拓荒期（Act 1–6｜零成本／商店＋自撿）',
+              target: '三抗貼近 75% · Act 3 選 +25% 回魔 · Act 4 選 +5% 最大魔力 ＋ +30% 魔藥回復',
+              uniques: '無需傳奇！主力技能必串 Inspiration 降低耗魔，保住 High Mana 雙倍增傷。',
+              slots: [
+                ['主手／副手', '+1～+2 火焰／全法術等級法杖 ＋ 帶最大魔力／回魔率嘅法器'],
+                ['胸甲／防具', '高 ES＋最大魔力＋三抗黃裝；15–25% 移速鞋'],
+                ['首飾／藥劑', '藍玉戒指（Sapphire）或高魔力／回魔戒指；隨章升級大魔藥']
+              ]
+            },
+            {
+              label: '階段 2：初入異界期（白～黃圖 T1–T10｜低預算 1–20 Exalted）',
+              target: '滿三抗 75% · 魔力 2,200+ · 血盾池 3,500+ · 開始用初階緋紅鐵鎖法杖',
+              uniques: 'The Everlasting Gaze（必買神器項鍊！巨量魔力＋回魔＋按最大魔力附加額外最大 ES！）',
+              slots: [
+                ['核心項鍊', '第一筆預算直接買 The Everlasting Gaze，一次過解決魔力續航＋ES 防禦！'],
+                ['主手／副手', '+3～+4 火焰／法術等級＋高魔力法杖（用初階緋紅鐵標廢詞博鎖詞）'],
+                ['防具／戒指', '高 ES＋最大魔力黃裝，戒指狂堆最大魔力、回魔率與三抗']
+              ]
+            },
+            {
+              label: '階段 3：紅圖成型期（T11–T15｜中預算純 ES＋高魔力成型）',
+              target: '魔力 3,500+ · ES 7,000–8,000+ · 混抗 50–75% · 全程無壓力維持 High Mana',
+              uniques: '續穿高 roll The Everlasting Gaze（塗油 Patient Barrier 或高魔力大點）。',
+              slots: [
+                ['主手／副手', '+4～+5 火焰／法術等級＋高魔力＋法傷＋施速法杖；+2 法術等級高 ES 魔力法器'],
+                ['胸甲／頭／手／鞋', '全面換純高 ES 底材（頭 350+ ES、甲 700+ ES），必帶 T1–T2 最大魔力＋智慧'],
+                ['戒指／腰帶', '雙高魔力＋高回魔率＋抗性戒指；高魔力＋護符欄腰帶']
+              ]
+            },
+            {
+              label: '階段 4：終局畢業期（T16＋攻城王／終局 Pinnacles）',
+              target: '5,000+ 最大魔力 · 10,000+ ES · 100% 覆蓋 High Mana 雙倍核爆一輪秒王',
+              uniques: '頂 roll The Everlasting Gaze（或 +3 魔力 ES 畢業黃項鍊）＋ 高階鍛印／Bloodvials',
+              slots: [
+                ['主手武器', '高階緋紅鐵鎖 +5 火焰等級／T1 最大魔力 ＋ 終局 Bloodvial 特效後綴'],
+                ['防具畢業', '高階猩紅皮革鎖 T1 ES%＋最大魔力全套頂底 ES 裝，輕鬆破萬盾'],
+                ['寶石／珠寶', '全 6 連 20/20 Ember Fusillade ＋ 滿孔最大魔力／最大 ES／火焰穿透珠寶']
+              ]
+            }
+          ]
+        }
+      };
+
+      let tgState = (() => {
+        try { return JSON.parse(localStorage.getItem(STORAGE_KEY_TG) || '{"build":"minion","tier":0}'); }
+        catch (_) { return { build: 'minion', tier: 0 }; }
+      })();
+      if (!TG_DATA[tgState.build]) tgState.build = 'minion';
+      if (typeof tgState.tier !== 'number' || tgState.tier < 0 || tgState.tier > 3) tgState.tier = 0;
+
+      const tgTreeHeading = document.getElementById('tgTreeHeading');
+      const tgTreeStages = document.getElementById('tgTreeStages');
+      const tgNotables = document.getElementById('tgNotables');
+      const tgAnoint = document.getElementById('tgAnoint');
+      const tgGearPanel = document.getElementById('tgGearPanel');
+
+      function saveTgState() {
+        try { localStorage.setItem(STORAGE_KEY_TG, JSON.stringify(tgState)); } catch (_) {}
+      }
+
+      function renderTreeAndGear() {
+        const data = TG_DATA[tgState.build];
+        const tier = data.tiers[tgState.tier];
+
+        document.querySelectorAll('[data-tg-build]').forEach(btn => {
+          const active = btn.getAttribute('data-tg-build') === tgState.build;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        document.querySelectorAll('[data-tg-tier]').forEach(btn => {
+          const active = Number(btn.getAttribute('data-tg-tier')) === tgState.tier;
+          btn.classList.toggle('active', active);
+        });
+
+        tgTreeHeading.textContent = `🌳 天賦樹路線 — ${data.name}`;
+        tgTreeStages.innerHTML = data.tree.map(st => `
+          <div class="stat-box">
+            <div class="k">${st.lv}</div>
+            <div class="v" style="font-size:1rem;">${st.title}</div>
+            <p style="font-size:0.84rem;color:var(--text-muted);margin:0.35rem 0 0;">${st.desc}</p>
+          </div>
+        `).join('');
+
+        tgNotables.innerHTML = '<strong style="font-size:0.84rem;margin-right:0.2rem;">必點大點：</strong>' +
+          data.notables.map(n => `<span class="badge badge-purple" title="${n.tip}">✦ ${n.name}：${n.tip}</span>`).join('');
+        tgAnoint.innerHTML = `<strong>🧪 推薦項鍊塗油（Anoint）：</strong><code>${data.anoint}</code>`;
+
+        tgGearPanel.innerHTML = `
+          <div class="callout callout-ok" style="margin-top:0;">
+            <div class="callout-title">${tier.label}</div>
+            <div><strong>🎯 生存達標線：</strong>${tier.target}</div>
+            <div style="margin-top:0.25rem;"><strong>✨ 核心傳奇／關鍵轉折：</strong>${tier.uniques}</div>
+          </div>
+          <div class="grid-3">
+            ${tier.slots.map(([slot, detail]) => `
+              <div class="stat-box">
+                <div class="k">${slot}</div>
+                <p style="font-size:0.86rem;color:var(--text);margin:0.35rem 0 0;line-height:1.55;">${detail}</p>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      document.querySelectorAll('[data-tg-build]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          tgState.build = btn.getAttribute('data-tg-build');
+          saveTgState();
+          renderTreeAndGear();
+        });
+      });
+      document.querySelectorAll('[data-tg-tier]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          tgState.tier = Number(btn.getAttribute('data-tg-tier'));
+          saveTgState();
+          renderTreeAndGear();
+        });
+      });
+      renderTreeAndGear();
     })();
   </script>
 </body>
