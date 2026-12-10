@@ -1,0 +1,1624 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>POE2 1.0 煉獄使者 Infernalist 開荒互動攻略｜Conquerors of Wraeclast</title>
+  <meta name="description" content="Path of Exile 2 1.0 (Conquerors of Wraeclast) 煉獄使者 Infernalist 廣東話/繁體中文開荒互動攻略：昇華重製、三大流派、Act 1-6 可儲存 Checklist、商人 Regex 一鍵複製、緋紅鐵鎖詞鍛造與 75 點異界圖譜。" />
+  <style>
+    :root {
+      --bg: #0d0b0e;
+      --bg-elev: #161219;
+      --bg-card: #1d1721;
+      --bg-card-2: #251d2b;
+      --border: #35283d;
+      --border-strong: #543b5e;
+      --text: #f4eef6;
+      --text-muted: #b8a8c2;
+      --text-soft: #8d7c99;
+      --accent: #ff5e2b;
+      --accent-2: #ff9f43;
+      --accent-glow: rgba(255, 94, 43, 0.22);
+      --gold: #f5c451;
+      --danger: #ff4d6d;
+      --danger-bg: rgba(255, 77, 109, 0.14);
+      --ok: #2ecc71;
+      --ok-bg: rgba(46, 204, 113, 0.14);
+      --info: #56b4ff;
+      --info-bg: rgba(86, 180, 255, 0.14);
+      --purple: #b77cff;
+      --purple-bg: rgba(183, 124, 255, 0.15);
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+      --radius: 14px;
+      --radius-sm: 9px;
+      --font: -apple-system, BlinkMacSystemFont, "PingFang HK", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", "Segoe UI", Roboto, sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+
+    html[data-theme="light"] {
+      --bg: #faf6f1;
+      --bg-elev: #ffffff;
+      --bg-card: #ffffff;
+      --bg-card-2: #f4ece3;
+      --border: #e3d6c8;
+      --border-strong: #c9b49f;
+      --text: #22191c;
+      --text-muted: #5c4b52;
+      --text-soft: #7f6d74;
+      --accent: #d94111;
+      --accent-2: #c97208;
+      --accent-glow: rgba(217, 65, 17, 0.14);
+      --gold: #a66c00;
+      --danger: #c92041;
+      --danger-bg: rgba(201, 32, 65, 0.1);
+      --ok: #178a49;
+      --ok-bg: rgba(23, 138, 73, 0.1);
+      --info: #156cb5;
+      --info-bg: rgba(21, 108, 181, 0.1);
+      --purple: #6f35c7;
+      --purple-bg: rgba(111, 53, 199, 0.1);
+      --shadow: 0 8px 24px rgba(45, 25, 15, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    a { color: var(--accent-2); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: var(--mono);
+      font-size: 0.88em;
+      background: var(--bg-card-2);
+      border: 1px solid var(--border);
+      padding: 0.12em 0.42em;
+      border-radius: 6px;
+      color: var(--accent-2);
+    }
+
+    /* Sticky Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      background: color-mix(in srgb, var(--bg-elev) 88%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0.7rem 1.1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-weight: 800;
+      font-size: 1.02rem;
+      letter-spacing: 0.01em;
+      color: var(--text);
+    }
+    .brand-flame {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #fff;
+      font-size: 1rem;
+      box-shadow: 0 0 16px var(--accent-glow);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      font-weight: 600;
+      padding: 0.35rem 0.65rem;
+      border-radius: 8px;
+      transition: all 0.15s ease;
+    }
+    .nav-links a:hover {
+      color: var(--text);
+      background: var(--bg-card-2);
+      text-decoration: none;
+    }
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+    .progress-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.32rem 0.7rem;
+      border-radius: 999px;
+      background: var(--bg-card-2);
+      border: 1px solid var(--border);
+      color: var(--gold);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.38rem;
+      border: 1px solid var(--border);
+      background: var(--bg-card-2);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 0.42rem 0.78rem;
+      border-radius: 9px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .btn:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      border-color: transparent;
+      color: #fff;
+    }
+    .btn-primary:hover {
+      filter: brightness(1.08);
+      border-color: transparent;
+    }
+    .btn-danger {
+      color: var(--danger);
+      border-color: color-mix(in srgb, var(--danger) 40%, var(--border));
+    }
+    .btn-sm { padding: 0.28rem 0.62rem; font-size: 0.79rem; }
+
+    /* Container & Hero */
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 1.5rem 1.1rem 4rem;
+    }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      border-radius: 20px;
+      padding: 2rem 1.8rem;
+      background:
+        radial-gradient(circle at 85% 18%, rgba(255, 94, 43, 0.24), transparent 46%),
+        radial-gradient(circle at 12% 90%, rgba(183, 124, 255, 0.16), transparent 45%),
+        var(--bg-card);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      margin-bottom: 1.8rem;
+    }
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 0.85rem;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.24rem 0.62rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-card-2);
+      color: var(--text-muted);
+    }
+    .badge-fire { background: var(--accent-glow); border-color: color-mix(in srgb, var(--accent) 45%, transparent); color: var(--accent-2); }
+    .badge-danger { background: var(--danger-bg); border-color: color-mix(in srgb, var(--danger) 40%, transparent); color: var(--danger); }
+    .badge-ok { background: var(--ok-bg); border-color: color-mix(in srgb, var(--ok) 40%, transparent); color: var(--ok); }
+    .badge-info { background: var(--info-bg); border-color: color-mix(in srgb, var(--info) 40%, transparent); color: var(--info); }
+    .badge-purple { background: var(--purple-bg); border-color: color-mix(in srgb, var(--purple) 40%, transparent); color: var(--purple); }
+
+    .hero h1 {
+      margin: 0 0 0.55rem;
+      font-size: clamp(1.55rem, 3.2vw, 2.35rem);
+      line-height: 1.22;
+      letter-spacing: -0.01em;
+    }
+    .hero p {
+      margin: 0 0 1.25rem;
+      color: var(--text-muted);
+      max-width: 78ch;
+      font-size: 0.96rem;
+    }
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 0.75rem;
+    }
+    .stat-box {
+      background: color-mix(in srgb, var(--bg-elev) 78%, transparent);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.8rem 0.95rem;
+    }
+    .stat-box .k { font-size: 0.76rem; color: var(--text-soft); font-weight: 600; }
+    .stat-box .v { font-size: 1.15rem; font-weight: 800; color: var(--gold); margin-top: 0.15rem; }
+
+    /* Sections */
+    section {
+      margin-bottom: 2.3rem;
+      scroll-margin-top: 78px;
+    }
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 0.8rem;
+      flex-wrap: wrap;
+      margin-bottom: 1rem;
+      padding-bottom: 0.55rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: 1.38rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .section-sub {
+      color: var(--text-muted);
+      font-size: 0.88rem;
+      margin: 0.25rem 0 0;
+    }
+
+    /* Cards & Grids */
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 1rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.25rem;
+      box-shadow: var(--shadow);
+    }
+    .card h3 {
+      margin: 0 0 0.5rem;
+      font-size: 1.06rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+    .card p { margin: 0.35rem 0; color: var(--text-muted); font-size: 0.92rem; }
+    .card ul, .card ol { margin: 0.45rem 0 0; padding-left: 1.2rem; color: var(--text-muted); font-size: 0.92rem; }
+    .card li { margin-bottom: 0.32rem; }
+    .card li strong { color: var(--text); }
+
+    .callout {
+      border-radius: var(--radius-sm);
+      padding: 0.95rem 1.1rem;
+      border: 1px solid var(--border);
+      margin: 1rem 0;
+      font-size: 0.92rem;
+    }
+    .callout-danger { background: var(--danger-bg); border-color: color-mix(in srgb, var(--danger) 45%, transparent); }
+    .callout-info { background: var(--info-bg); border-color: color-mix(in srgb, var(--info) 45%, transparent); }
+    .callout-ok { background: var(--ok-bg); border-color: color-mix(in srgb, var(--ok) 45%, transparent); }
+    .callout-title { font-weight: 800; margin-bottom: 0.25rem; display: flex; align-items: center; gap: 0.4rem; }
+
+    /* Beidat Calculator */
+    .calc-box {
+      margin-top: 1rem;
+      background: linear-gradient(180deg, var(--bg-card), var(--bg-card-2));
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: 1.2rem;
+    }
+    .calc-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      align-items: center;
+      margin: 0.8rem 0;
+    }
+    .toggle-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.5rem 0.85rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 600;
+      user-select: none;
+      transition: all 0.15s ease;
+    }
+    .toggle-chip input { accent-color: var(--accent); width: 16px; height: 16px; }
+    .toggle-chip.active {
+      border-color: var(--accent);
+      background: var(--accent-glow);
+      color: var(--text);
+    }
+    .life-input-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.35rem 0.7rem;
+      font-size: 0.86rem;
+    }
+    .life-input-wrap input {
+      width: 92px;
+      background: transparent;
+      border: none;
+      color: var(--text);
+      font-family: var(--mono);
+      font-weight: 700;
+      font-size: 0.94rem;
+      outline: none;
+    }
+    .life-bar {
+      height: 16px;
+      border-radius: 999px;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      display: flex;
+      margin: 0.75rem 0 0.5rem;
+    }
+    .life-bar-unreserved {
+      background: linear-gradient(90deg, #c0392b, #ff5e2b);
+      transition: width 0.25s ease;
+    }
+    .life-bar-reserved {
+      background: repeating-linear-gradient(45deg, #4b234d, #4b234d 8px, #2f1735 8px, #2f1735 16px);
+      transition: width 0.25s ease;
+    }
+    .calc-result {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.9rem;
+    }
+
+    /* Tabs (3 Builds) */
+    .tabs {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 1rem;
+    }
+    .tab-btn {
+      flex: 1 1 220px;
+      text-align: left;
+      padding: 0.85rem 1rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text);
+      cursor: pointer;
+      transition: all 0.15s ease;
+      font-family: var(--font);
+    }
+    .tab-btn:hover { border-color: var(--accent-2); }
+    .tab-btn.active {
+      border-color: var(--accent);
+      background: linear-gradient(135deg, var(--accent-glow), var(--bg-card-2));
+      box-shadow: 0 0 0 1px var(--accent);
+    }
+    .tab-btn .t-title { font-weight: 800; font-size: 0.98rem; display: block; }
+    .tab-btn .t-sub { font-size: 0.8rem; color: var(--text-muted); margin-top: 0.18rem; display: block; }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; animation: fadeIn 0.2s ease; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+
+    .asc-flow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      margin: 0.65rem 0 1rem;
+    }
+    .asc-step {
+      padding: 0.38rem 0.72rem;
+      border-radius: 9px;
+      background: var(--bg-card-2);
+      border: 1px solid var(--border-strong);
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+    .asc-arrow { color: var(--accent-2); font-weight: 900; }
+
+    .gem-group {
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      border-radius: 10px;
+      padding: 0.7rem 0.85rem;
+      margin-bottom: 0.6rem;
+    }
+    .gem-main { font-weight: 800; color: var(--accent-2); font-size: 0.94rem; }
+    .gem-supports { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.4rem; }
+    .gem-pill {
+      font-size: 0.78rem;
+      padding: 0.18rem 0.55rem;
+      border-radius: 6px;
+      background: var(--bg-card-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-family: var(--mono);
+    }
+
+    /* Checklist */
+    .checklist-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.9rem;
+    }
+    .filter-group { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .filter-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .progress-track {
+      height: 11px;
+      border-radius: 999px;
+      background: var(--bg-card-2);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      margin-bottom: 1rem;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--gold), var(--ok));
+      transition: width 0.25s ease;
+    }
+    .act-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.15rem;
+      margin-bottom: 0.9rem;
+    }
+    .act-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      margin-bottom: 0.65rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 1px dashed var(--border);
+    }
+    .act-header h3 { margin: 0; font-size: 1.04rem; }
+    .act-count { font-size: 0.8rem; color: var(--text-soft); font-weight: 700; }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.7rem;
+      padding: 0.55rem 0.6rem;
+      border-radius: 9px;
+      transition: background 0.15s ease;
+      cursor: pointer;
+    }
+    .check-item:hover { background: var(--bg-card-2); }
+    .check-item input[type="checkbox"] {
+      margin-top: 0.22rem;
+      width: 18px;
+      height: 18px;
+      accent-color: var(--ok);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+    .check-body { flex: 1; min-width: 0; }
+    .check-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.93rem;
+    }
+    .check-item.done .check-title { text-decoration: line-through; opacity: 0.58; }
+    .check-desc { font-size: 0.84rem; color: var(--text-muted); margin-top: 0.16rem; }
+    .choice-select {
+      margin-top: 0.42rem;
+      padding: 0.34rem 0.6rem;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-elev);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 0.82rem;
+      max-width: 100%;
+    }
+
+    /* Regex Cards */
+    .regex-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.6rem;
+    }
+    .regex-code-row {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 0.55rem 0.7rem;
+    }
+    .regex-str {
+      flex: 1;
+      font-family: var(--mono);
+      font-size: 0.84rem;
+      color: var(--gold);
+      word-break: break-all;
+    }
+    .char-count { font-size: 0.75rem; color: var(--text-soft); white-space: nowrap; }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--bg-card);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.89rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 0.72rem 0.9rem;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--bg-card-2);
+      font-weight: 800;
+      color: var(--text);
+      white-space: nowrap;
+    }
+    tr:last-child td { border-bottom: none; }
+    td { color: var(--text-muted); }
+    td strong { color: var(--text); }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      right: 1.2rem;
+      bottom: 1.2rem;
+      z-index: 999;
+      background: var(--bg-card-2);
+      color: var(--text);
+      border: 1px solid var(--accent);
+      box-shadow: var(--shadow);
+      padding: 0.7rem 1rem;
+      border-radius: 11px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: all 0.22s ease;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    footer {
+      text-align: center;
+      color: var(--text-soft);
+      font-size: 0.84rem;
+      padding-top: 1.6rem;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 680px) {
+      .hero { padding: 1.35rem 1.1rem; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-flame" aria-hidden="true">🔥</span>
+        <span>POE2 1.0 煉獄使者開荒攻略</span>
+      </div>
+      <nav class="nav-links" aria-label="章節導覽">
+        <a href="#ascendancy">昇華重製</a>
+        <a href="#builds">三大流派</a>
+        <a href="#checklist">Act 1–6 Checklist</a>
+        <a href="#vendor-crafting">Regex &amp; 緋紅鐵</a>
+        <a href="#endgame">新賽季 &amp; 75 點異界</a>
+      </nav>
+      <div class="topbar-actions">
+        <a href="#checklist" class="progress-pill" id="topProgressPill">✅ 0 / 24</a>
+        <button type="button" class="btn" id="themeToggle" aria-label="切換深淺色主題">☀️ 淺色</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <div class="hero">
+      <div class="hero-badges">
+        <span class="badge badge-fire">🔥 Path of Exile 2 Version 1.0.0</span>
+        <span class="badge badge-purple">⚔️ Conquerors of Wraeclast</span>
+        <span class="badge badge-info">📅 2026-12-11 PST / HK 12-12 03:00</span>
+        <span class="badge badge-ok">💾 零外部依賴 · 支援離線儲存</span>
+      </div>
+      <h1>煉獄使者（Infernalist）1.0 廣東話／繁體中文開荒全攻略</h1>
+      <p>
+        針對 1.0 正式版全新昇華重製（<strong>Loyal Pack、Vassal of K'Tash、Infernal Covenant、火系大法師版 Pyromantic Pact、Beidat 33% 血保留</strong>）、<code>Undead</code> 標籤改動、三大開荒流派、Act 1–6 永久獎勵可儲存 Checklist、商人 Regex 一鍵複製、緋紅鐵鎖詞鍛造與 75 點異界圖譜一站式速查！
+      </p>
+      <div class="hero-stats">
+        <div class="stat-box">
+          <div class="k">劇情永久精魂總計</div>
+          <div class="v">+100 Spirit</div>
+        </div>
+        <div class="stat-box">
+          <div class="k">武器套組天賦點</div>
+          <div class="v">24 點</div>
+        </div>
+        <div class="stat-box">
+          <div class="k">1.0 護符欄位上限</div>
+          <div class="v">最多 6 格</div>
+        </div>
+        <div class="stat-box">
+          <div class="k">1.0 全新異界圖譜</div>
+          <div class="v">75 點精簡樹</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section 1: Ascendancy Rework -->
+    <section id="ascendancy">
+      <div class="section-head">
+        <div>
+          <h2>1. 1.0 煉獄使者昇華全面重製 &amp; <code>Undead</code> 標籤改動</h2>
+          <p class="section-sub">EA 舊功課幾乎全部過期！動手點昇華之前一定要睇清 1.0 新機制同被刪除節點。</p>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <h3>🐺 Loyal Pack <span class="badge badge-ok">純招神點</span></h3>
+          <p>前置需要 <strong>Loyal Hellhound</strong>，點出後額外給予 <strong>+2 隻 Infernal Hounds</strong>（合共 3 隻地獄犬）。</p>
+          <ul>
+            <li>地獄犬唔再計入一般 Companion 池。</li>
+            <li>新增<strong>手動衝鋒自爆指令</strong>，打精英同王可以手動引爆破盾補爆發。</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>🧙 Vassal of K'Tash <span class="badge badge-purple">自動炮台</span></h3>
+          <p>賦予全新技能 <strong>Summon Demon Magus（惡魔大法師）</strong>，陣亡後可自動復活。</p>
+          <ul>
+            <li>可直接<strong>施放你鑲嵌落去嘅法術</strong>！</li>
+            <li>最實用玩法：鑲入 <code>Flammability</code>（降火抗）、火曝露或 <code>Unearth</code>，解放雙手自動掛 Debuff。</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>🩸 Infernal Covenant <span class="badge badge-fire">三選一契約</span></h3>
+          <p>持續消耗資源換取範圍強力增益光環：</p>
+          <ul>
+            <li><strong>Covenant of Beidat：</strong>持續扣魔，施放時<strong>獻祭全部 Undead 召喚物</strong>換取法術增傷＋擊殺回魔。</li>
+            <li><strong>Covenant of Ghorr：</strong>持續扣血，召喚 Withering Bloatflies，加 DoT 傷＋範圍擊殺回血。</li>
+            <li><strong>Covenant of K'Tash：</strong>純召喚軍團暴力增傷路線。</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>🔥 新版 Pyromantic Pact <span class="badge badge-fire">火系大法師</span></h3>
+          <p>徹底刪除舊版自爆 Infernal Flame 條，重製為<strong>「Fire Archmage」</strong>！</p>
+          <ul>
+            <li>非引導法術按<strong>最大魔力</strong>增加額外魔耗，並按<strong>當前魔力</strong>附帶巨額額外火焰傷害。</li>
+            <li>處於 <strong>High Mana（高魔力）</strong> 狀態時，額外耗魔與額外火傷<strong>全部雙倍</strong>！</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>😈 Mastered Darkness <span class="badge badge-purple">無上限疊層</span></h3>
+          <p>承接 <strong>Demonic Possession（惡魔形態）</strong>，解除 Demonflame 層數上限。</p>
+          <ul>
+            <li>層數越高，More 法傷與施法速度越誇張，但持續掉血亦會幾何級飆升。</li>
+            <li>必須靠高秒回、<strong>生命／ES Recoup</strong> 同控場技巧撐起續航線。</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>❌ 已移除舊昇華節點 <span class="badge badge-danger">唔好再抄舊版</span></h3>
+          <ul>
+            <li><strong>Bringer of Flame（已移除）：</strong>再冇得靠全域傷害（冰／電／物）無腦全轉點燃。</li>
+            <li><strong>Grinning Immolation（已移除）</strong></li>
+            <li><strong>Seething Body（已移除）</strong></li>
+            <li>1.0 暴擊天賦亦大幅下調，開荒請優先行召喚、直傷魔力或高層惡魔形態。</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- Interactive Beidat 33% Calculator -->
+      <div class="calc-box">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;">
+          <div>
+            <strong>⚖️ Beidat 三件套 33% 血量保留試算器（1.0 由 25% 改為每點保留 33%！）</strong>
+            <div style="font-size:0.84rem;color:var(--text-muted);">點 2 個就會剩 34% 血直接踩中 Low Life（低血）；點 3 個剩 1% 血，開荒千祈咪亂點！</div>
+          </div>
+          <label class="life-input-wrap">
+            <span>最大生命：</span>
+            <input type="number" id="maxLifeInput" value="1800" min="100" max="30000" step="100" />
+          </label>
+        </div>
+
+        <div class="calc-controls">
+          <label class="toggle-chip" data-beidat="gaze">
+            <input type="checkbox" id="beidatGaze" />
+            <span>Beidat's Gaze（33% 血 ➔ 最大魔力）</span>
+          </label>
+          <label class="toggle-chip" data-beidat="hand">
+            <input type="checkbox" id="beidatHand" />
+            <span>Beidat's Hand（33% 血 ➔ 最大護盾 ES）</span>
+          </label>
+          <label class="toggle-chip" data-beidat="will">
+            <input type="checkbox" id="beidatWill" />
+            <span>Beidat's Will（33% 血 ➔ 最大精魂）</span>
+          </label>
+        </div>
+
+        <div class="life-bar" aria-label="血量保留比例條">
+          <div class="life-bar-unreserved" id="lifeBarUnreserved" style="width:100%;"></div>
+          <div class="life-bar-reserved" id="lifeBarReserved" style="width:0%;"></div>
+        </div>
+        <div class="calc-result" id="beidatResult"></div>
+      </div>
+
+      <div class="callout callout-danger">
+        <div class="callout-title">💀 1.0 <code>Undead</code> 標籤重大改動（必讀避坑！）</div>
+        1.0 正式為<strong>骷髏（Skeletons）、殭屍（Zombies）、幽魂（Spectres）、Unearth 骨魔</strong>加入嚴格 <code>Undead</code> 標籤；天賦樹好多舊有不死系大點（如 <em>Archon of Undeath</em>）只吃 <code>Undead</code>。<br />
+        <strong>重點：</strong><code>Infernal Hounds</code>（地獄犬）同 <code>Demon Magus</code>（惡魔大法師）<strong>唔屬於 Undead</strong>！所以開 <code>Covenant of Beidat</code> 獻祭唔會炸死你隻地獄犬同大法師，但點召喚天賦時亦要睇清係「通用 Minion」定「Undead 限定」！
+      </div>
+    </section>
+
+    <!-- Section 2: Three Starter Builds -->
+    <section id="builds">
+      <div class="section-head">
+        <div>
+          <h2>2. 三大 1.0 開荒流派：技能連線、昇華順序與操作循環</h2>
+          <p class="section-sub">撳下面分頁即時切換比較三條主流路線，按你手勢同開荒偏好揀一條直衝 Act 6！</p>
+        </div>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button type="button" class="tab-btn active" data-tab="build-minion" role="tab" aria-selected="true">
+          <span class="t-title">⭐ 流派 A：純召喚軍團（Loyal Pack + Demon Magus）</span>
+          <span class="t-sub">最穩陣開荒首選 · 低造價 · 一邊行一邊過王</span>
+        </button>
+        <button type="button" class="tab-btn" data-tab="build-demon" role="tab" aria-selected="false">
+          <span class="t-title">⚡ 流派 B：無上限惡魔形態植物流（Mastered Darkness）</span>
+          <span class="t-sub">全畫面藤蔓爆破 · 極速位移 · 天花板極高</span>
+        </button>
+        <button type="button" class="tab-btn" data-tab="build-pyro" role="tab" aria-selected="false">
+          <span class="t-title">💥 流派 C：烈焰契約堆魔力流（新版 Pyromantic Pact）</span>
+          <span class="t-sub">1.0 新版火系大法師 · High Mana 雙倍核彈火傷</span>
+        </button>
+      </div>
+
+      <!-- Build A -->
+      <div class="tab-panel active" id="build-minion">
+        <div class="card">
+          <h3>純召喚軍團：3 隻自爆地獄犬 ＋ 自動炮台大法師 ＋ 骷髏海 <span class="badge badge-ok">開荒推薦度 ★★★★★</span></h3>
+          <p><strong>昇華點法順序：</strong></p>
+          <div class="asc-flow">
+            <span class="asc-step">1. Loyal Hellhound</span><span class="asc-arrow">➜</span>
+            <span class="asc-step">2. Loyal Pack (+2 狗)</span><span class="asc-arrow">➜</span>
+            <span class="asc-step">3. Vassal of K'Tash (大法師)</span><span class="asc-arrow">➜</span>
+            <span class="asc-step">4. Covenant of K'Tash 或 Beidat's Will (33% 血換精魂)</span>
+          </div>
+
+          <div class="grid-2">
+            <div>
+              <h4 style="margin:0 0 0.5rem;">核心技能連線</h4>
+              <div class="gem-group">
+                <div class="gem-main">主力軍團：Skeletal Arsonists（縱火骷髏）或 Frost Mages</div>
+                <div class="gem-supports">
+                  <span class="gem-pill">Scattershot</span>
+                  <span class="gem-pill">Martial Tempo</span>
+                  <span class="gem-pill">Minion Pact</span>
+                  <span class="gem-pill">Fire Infusion</span>
+                </div>
+              </div>
+              <div class="gem-group">
+                <div class="gem-main">自動炮台：Summon Demon Magus（Vassal of K'Tash）</div>
+                <div class="gem-supports">
+                  <span class="gem-pill">鑲嵌 Flammability</span>
+                  <span class="gem-pill">鑲嵌 Unearth / 火曝露</span>
+                  <span class="gem-pill">Magnified Effect</span>
+                </div>
+              </div>
+              <div class="gem-group">
+                <div class="gem-main">三隻地獄犬：Infernal Hounds（Loyal Pack）</div>
+                <div class="gem-supports">
+                  <span class="gem-pill">Elemental Army</span>
+                  <span class="gem-pill">Meat Shield</span>
+                  <span class="gem-pill">Ignite Proliferation</span>
+                </div>
+              </div>
+              <div class="gem-group">
+                <div class="gem-main">輔助爆發：Flame Wall + Raging Spirits + Pain Offering</div>
+                <div class="gem-supports">
+                  <span class="gem-pill">Fortress (火牆)</span>
+                  <span class="gem-pill">Feeding Frenzy (SRS)</span>
+                  <span class="gem-pill">Persistence (奉獻)</span>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h4 style="margin:0 0 0.5rem;">實戰操作循環 &amp; 避坑</h4>
+              <ol>
+                <li>見怪落 <strong>Flame Wall</strong>（即時拉滿 <strong>Raging Spirits</strong> 並幫骷髏投射物上點火傷）。</li>
+                <li><strong>Demon Magus</strong> 自動幫你丟詛咒同造骨怪，完全唔使手忙腳亂。</li>
+                <li>遇到精英／Boss 插 <strong>Pain Offering</strong> 全軍團爆發。</li>
+                <li>按下<strong>地獄犬衝鋒自爆指令</strong>炸穿精英護盾，本體專心行位躲大招！</li>
+              </ol>
+              <div class="callout callout-danger" style="margin-top:0.8rem;">
+                <strong>⚠️ 切忌點錯：</strong>純召喚千祈咪揀 <code>Covenant of Beidat</code>，否則一開即刻獻祭殺晒你自己所有骷髏同幽魂！
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Build B -->
+      <div class="tab-panel" id="build-demon">
+        <div class="card">
+          <h3>無上限惡魔形態植物流：Mastered Darkness ＋ Entangle ／ Thrashing Vines <span class="badge badge-purple">刷圖速度 ★★★★★</span></h3>
+          <p><strong>昇華點法順序：</strong></p>
+          <div class="asc-flow">
+            <span class="asc-step">1. Demonic Possession</span><span class="asc-arrow">➜</span>
+            <span class="asc-step">2. Mastered Darkness (解除層數上限)</span><span class="asc-arrow">➜</span>
+            <span class="asc-step">3. Altered Flesh (轉傷減傷)</span><span class="asc-arrow">➜</span>
+            <span class="asc-step">4. Beidat's Hand (33% 血轉高 ES)</span>
+          </div>
+
+          <div class="grid-2">
+            <div>
+              <h4 style="margin:0 0 0.5rem;">核心技能連線</h4>
+              <div class="gem-group">
+                <div class="gem-main">核心變身：Demon Form（惡魔形態）</div>
+                <div class="gem-supports">
+                  <span class="gem-pill">Second Wind</span>
+                  <span class="gem-pill">Ingenuity</span>
+                </div>
+              </div>
+              <div class="gem-group">
+                <div class="gem-main">鋪地控場：Entangle（纏繞藤蔓）</div>
+                <div class="gem-supports">
+                  <span class="gem-pill">Magnified Effect</span>
+                  <span class="gem-pill">Persistence</span>
+                  <span class="gem-pill">Arcane Tempo</span>
+                </div>
+              </div>
+              <div class="gem-group">
+                <div class="gem-main">主力爆破：Thrashing Vines（鞭笞藤蔓）</div>
+                <div class="gem-supports">
+                  <span class="gem-pill">Unleash</span>
+                  <span class="gem-pill">Controlled Destruction</span>
+                  <span class="gem-pill">Concentrated Effect (打王)</span>
+                </div>
+              </div>
+              <div class="gem-group">
+                <div class="gem-main">生存續航：Grim Feast + Vitality + Temporal Chains</div>
+                <div class="gem-supports">
+                  <span class="gem-pill">Clarity</span>
+                  <span class="gem-pill">Herbalism</span>
+                  <span class="gem-pill">Heightened Curse</span>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h4 style="margin:0 0 0.5rem;">實戰操作循環 &amp; 續航秘訣</h4>
+              <ol>
+                <li>進圖開 <strong>Demon Form</strong> 開始疊 Demonflame 層數（享受超高 More 法傷＋極速施法＋長距離魔閃避）。</li>
+                <li>用 <strong>Entangle</strong> 鋪地鎖怪減速，即刻接 <strong>Thrashing Vines</strong> 鋪滿全畫面重疊鞭爆。</li>
+                <li>1.0 暴擊天賦同 CoC 被砍，開荒期改走<strong>純法術等級＋高層數倍率＋Unleash 爆發</strong>最穩妥。</li>
+                <li><strong>核心續航：</strong>撐高<strong>生命秒回</strong>與<strong>生命／ES Recoup</strong>（終局神器胸甲 <em>Sacrosanctum</em>）。當層數扣血快過回復時，<strong>提早手動取消變身</strong>飲水重置再變身，唔好貪疊到燒死自己！</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Build C -->
+      <div class="tab-panel" id="build-pyro">
+        <div class="card">
+          <h3>烈焰契約堆魔力流：1.0 重製火系大法師（Pyromantic Pact） <span class="badge badge-fire">1.0 新版本答案 ★★★★★</span></h3>
+          <p><strong>昇華點法順序：</strong></p>
+          <div class="asc-flow">
+            <span class="asc-step">1. Pyromantic Pact (火系大法師)</span><span class="asc-arrow">➜</span>
+            <span class="asc-step">2. Beidat's Gaze (33% 血換巨量魔力)</span><span class="asc-arrow">➜</span>
+            <span class="asc-step">3. Covenant of Beidat (獻祭回魔＋法傷)</span><span class="asc-arrow">➜</span>
+            <span class="asc-step">4. Altered Flesh 或 Beidat's Hand</span>
+          </div>
+
+          <div class="grid-2">
+            <div>
+              <h4 style="margin:0 0 0.5rem;">核心技能連線</h4>
+              <div class="gem-group">
+                <div class="gem-main">主力核彈：Ember Fusillade（餘燼齊射）或 Fireball</div>
+                <div class="gem-supports">
+                  <span class="gem-pill">Inspiration (必串保 High Mana!)</span>
+                  <span class="gem-pill">Unleash</span>
+                  <span class="gem-pill">Wildshards / Scattershot</span>
+                  <span class="gem-pill">Fire Penetration</span>
+                </div>
+              </div>
+              <div class="gem-group">
+                <div class="gem-main">降抗組合：Solar Orb（火曝露）+ Flammability</div>
+                <div class="gem-supports">
+                  <span class="gem-pill">Fire Exposure</span>
+                  <span class="gem-pill">Font of Mana</span>
+                  <span class="gem-pill">Heightened Curse</span>
+                </div>
+              </div>
+              <div class="gem-group">
+                <div class="gem-main">契約燃料＆精魂：Unearth + Clarity + Grim Feast</div>
+                <div class="gem-supports">
+                  <span class="gem-pill">Unearth 造骨魔供 Beidat 獻祭</span>
+                  <span class="gem-pill">Clarity (必開回魔)</span>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h4 style="margin:0 0 0.5rem;">實戰操作循環 &amp; High Mana 鐵律</h4>
+              <ol>
+                <li><strong>死守 High Mana 雙倍線：</strong>新版 Pyromantic Pact 喺高魔力下附加火傷翻倍，唔好盲按技能打乾藍條！</li>
+                <li>刷圖靠 <strong>Covenant of Beidat</strong> 獻祭骨魔換取高額法傷＋<strong>擊殺回魔</strong>維持滿魔永動。</li>
+                <li>打王先放 <strong>Solar Orb + Flammability</strong>，確定滿魔狀態再傾瀉全套 <strong>Ember Fusillade</strong> 核爆。</li>
+                <li>劇情必拿：<strong>Act 3 毒藥必揀 +25% 魔力回復率</strong>、<strong>Act 4 海尼科拉之眼必拿 +5% 最大魔力</strong>、<strong>廢棄監獄揀 +30% 魔藥回復</strong>！</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Act 1-6 Interactive Checklist -->
+    <section id="checklist">
+      <div class="section-head">
+        <div>
+          <h2>3. Act 1–6 全章節永久獎勵互動 Checklist</h2>
+          <p class="section-sub">打剔即刻自動儲存在瀏覽器 <code>localStorage</code>，下次開機繼續打！灰色未剔嘅地圖骷髏記得清晒。</p>
+        </div>
+      </div>
+
+      <div class="checklist-toolbar">
+        <div class="filter-group">
+          <button type="button" class="btn btn-sm filter-btn active" data-filter="all">全部項目</button>
+          <button type="button" class="btn btn-sm filter-btn" data-filter="todo">只看未完成</button>
+          <button type="button" class="btn btn-sm filter-btn" data-filter="irreversible">⚠️ 只看不可逆選擇</button>
+        </div>
+        <div class="filter-group">
+          <button type="button" class="btn btn-sm" id="exportChecklistBtn">📋 複製進度摘要</button>
+          <button type="button" class="btn btn-sm btn-danger" id="resetChecklistBtn">🗑️ 重設進度</button>
+        </div>
+      </div>
+
+      <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+
+      <div id="checklistContainer"></div>
+    </section>
+
+    <!-- Section 4: Vendor Regex, Affixes, Currency & Crimson Iron -->
+    <section id="vendor-crafting">
+      <div class="section-head">
+        <div>
+          <h2>4. 開荒商人 Regex、詞綴優先順序、通貨守則 &amp; 1.0 緋紅鐵鍛造</h2>
+          <p class="section-sub">全部 Regex 控制喺 PoE 2 商店搜尋框 50 字元內，撳一下即刻複製入 Game 貼上！</p>
+        </div>
+      </div>
+
+      <div class="grid-2" id="regexGrid" style="margin-bottom:1.25rem;"></div>
+
+      <div class="table-wrap" style="margin-bottom:1.25rem;">
+        <table>
+          <thead>
+            <tr>
+              <th>裝備部位</th>
+              <th>⭐ 純召喚軍團</th>
+              <th>⚡ 惡魔形態植物流</th>
+              <th>💥 烈焰契約堆魔力流</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>主手／副手</strong></td>
+              <td>權杖：<code>+召喚技能等級</code> &gt; <code>%精魂</code> &gt; <code>盟友傷害/攻速</code>；副手盾/法器補抗＋ES</td>
+              <td>法杖/長杖：<code>+法術/植物等級</code> &gt; <code>法術傷害</code> &gt; <code>施法速度</code></td>
+              <td>法杖＋法器：<code>+火焰/全法術等級</code> &gt; <code>最大魔力</code> &gt; <code>回魔率</code> &gt; <code>法傷</code></td>
+            </tr>
+            <tr>
+              <td><strong>胸甲／頭／手</strong></td>
+              <td>高 ES／護甲基底 &gt; 精魂（胸甲）&gt; 最大生命 &gt; 三元素抗性</td>
+              <td>高 ES＋<strong>秒回／Recoup</strong> &gt; 生命 &gt; 三抗 &gt; 混沌抗</td>
+              <td>高 ES＋<strong>最大魔力</strong> &gt; 回魔率 &gt; 三抗 &gt; 混沌抗</td>
+            </tr>
+            <tr>
+              <td><strong>鞋子</strong></td>
+              <td><strong>移動速度（必備）</strong> &gt; 三抗 &gt; 生命／ES</td>
+              <td><strong>移動速度</strong> &gt; 秒回 &gt; 三抗 &gt; ES</td>
+              <td><strong>移動速度</strong> &gt; 最大魔力 &gt; 三抗 &gt; ES</td>
+            </tr>
+            <tr>
+              <td><strong>項鍊／戒指</strong></td>
+              <td>項鍊必追 <code>+召喚等級</code>／<code>精魂</code>；戒指補抗性、屬性、稀有度</td>
+              <td>秒回、生命／ES Recoup、最大生命、三抗</td>
+              <td><code>+法術等級</code>、<strong>最大魔力</strong>、<strong>回魔率</strong>、三抗</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <h3>💰 開荒通貨守則（唔好亂燒錢）</h3>
+          <ul>
+            <li><strong>蛻變石＋增幅石：</strong>劇情期放心點高移速鞋白底、權杖／法杖白底，唔中直接賣換金幣。</li>
+            <li><strong>富豪石＋崇高石：</strong>劇情期極度稀缺！只喺已經有<strong>兩條神詞</strong>（如 <code>+2 等級＋高法傷/精魂</code>）先好點，其餘留去<strong>通貨交易所</strong>直接買成品過渡裝最抵！</li>
+            <li><strong>工匠石＆抗性符文：</strong>拆帶孔垃圾裝備儲碎片，早早幫胸甲／武器開孔插抗性符文撐滿 75% 抗。</li>
+            <li><strong>金幣優先順序：</strong>洗點容錯（兜帽人） &gt; Varric 軍隊／要塞建設 &gt; 商店買 Regex 篩出嘅神裝 &gt; 賭裝。</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>⚒️ 1.0 緋紅鐵（Crimson Iron）鎖詞鍛造全解</h3>
+          <p>來自攻城要塞寶庫嘅 <strong>Forgemark（鍛印）重鑄系統</strong>：</p>
+          <ul>
+            <li><strong>三大鍛印：</strong><code>Crimson Iron</code>（武器／箭袋）、<code>Scarlet Hide</code>（防具／腰帶）、<code>Vermilion Gold</code>（項鍊／戒指）。初階版支援至 <strong>ilvl 64</strong>。</li>
+            <li><strong>鍛造流程：</strong>右鍵點鍛印標記裝備上 1～2 條<strong>廢詞</strong> ➔ 放上<strong>重鑄台（Reforging Bench）</strong> ➔ 刪除廢詞並生成<strong>隨機新詞綴且永久鎖定（Fractured）</strong>！</li>
+            <li><strong>⚠️ 鐵律：</strong>每件裝備一世只可以 Forgemark <strong>一次</strong>！最抵係搵有 <code>+技能等級</code> 但帶垃圾詞嘅武器博鎖神詞，翻車都保住原本條等級詞。</li>
+            <li><strong>vs. 血瓶（Bloodvials）：</strong>想換取特定陣營／職業專屬特殊後綴（如 <em>Bloodvial of Komaki</em>），終局就要改農血瓶。</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 5: Conquerors of Wraeclast & 75-Point Atlas -->
+    <section id="endgame">
+      <div class="section-head">
+        <div>
+          <h2>5. Conquerors of Wraeclast 攻城／陣營／NPC 指揮官 &amp; 75 點異界圖譜</h2>
+          <p class="section-sub">1.0 正式移除道具型石板（Tablets），結合全服 100 城堡攻城戰同 3 位掛機代刷指揮官！</p>
+        </div>
+      </div>
+
+      <div class="grid-3" style="margin-bottom:1rem;">
+        <article class="card">
+          <h3>🛡️ 三大陣營（8 小時冷卻可換）</h3>
+          <ul>
+            <li><strong>卡魯（Karui）：</strong>狂暴近戰突擊、高爆發進攻風格。</li>
+            <li><strong>艾茲麥（Ezomyte）：</strong>厚血前線防禦、堅固要塞工事。</li>
+            <li><strong>馬拉克斯（Maraketh）：</strong>沙漠高機動騎兵與紀律遠程部隊。</li>
+          </ul>
+          <p><strong>💡 開荒揀陣營秘訣：</strong>睇全服邊個陣營喺你想刷嘅區域佔最多城堡——同陣營城堡直接係你嘅免費異界傳送起點！</p>
+        </article>
+
+        <article class="card">
+          <h3>🏰 100 座全服城堡 ＋ 個人要塞</h3>
+          <ul>
+            <li><strong>劇情打底：</strong>Act 1 救出 <strong>Varric</strong>，打通 20+ 場戰役儲金幣同物資（Supplies），養好盾兵、弓手、騎士與戰象。</li>
+            <li><strong>個人要塞：</strong>終局可建 <strong>20+ 種要塞建築</strong>強化兵種與獎勵。</li>
+            <li><strong>攻城紅利：</strong>親手攻下敵對城堡獲得巨額個人<strong>物品稀有度（IIR）加成</strong>＋特化高獎勵圖；全陣營亦共享被動光環。</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3>🤖 3 位 NPC 指揮官（即時自動代刷）</h3>
+          <ul>
+            <li>最多指派 <strong>3 位 Atlas Commanders</strong>，配給部隊同多餘嘅<strong>換界石（Waystones）</strong>。</li>
+            <li>指揮官會<strong>即時幫你自動清圖、推高塔同農資源</strong>！</li>
+            <li><strong>煉獄使者建議：</strong>自己專攻高階圖同 Boss，低中階換界石全塞俾 3 位指揮官跑腿印鈔。</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="card">
+        <h3>🗺️ 1.0 全新 75 點異界圖譜（Atlas Passive Tree）開荒路線</h3>
+        <div class="callout callout-info" style="margin-top:0.6rem;">
+          <strong>核心改動：</strong>道具型<strong>石板（Tablets）已完全移除</strong>！異界點數透過擊殺 <strong>Precursor Fortress</strong> Boss 並啟動 <strong>Precursor Relays</strong> 取得；解鎖 <strong>Mechanic Hubs（機制樞紐）</strong> 可直接飛去目標機制，且核心 <strong>Keystones</strong> 支援隨時自由切換選項！
+        </div>
+        <div class="grid-3">
+          <div class="stat-box">
+            <div class="k">階段 1：前 20 點（斷圖預防期）</div>
+            <div class="v" style="font-size:1rem;">換界石掉落 ＋ 攻城物資</div>
+            <p style="font-size:0.84rem;color:var(--text-muted);margin:0.35rem 0 0;">先點滿 Waystone 掉落量、階級升級機率同 Conquerors 軍需／寶庫收益，確保永不斷圖。</p>
+          </div>
+          <div class="stat-box">
+            <div class="k">階段 2：21–50 點（直衝機制樞紐）</div>
+            <div class="v" style="font-size:1rem;">鎖定流派強項 Hub</div>
+            <p style="font-size:0.84rem;color:var(--text-muted);margin:0.35rem 0 0;">純召喚／魔力流推 <strong>Ritual／Breach／攻城寶庫</strong>；惡魔形態清圖怪獸直衝 <strong>Delirium／Breach</strong>。</p>
+          </div>
+          <div class="stat-box">
+            <div class="k">階段 3：51–75 點（終局印鈔期）</div>
+            <div class="v" style="font-size:1rem;">詞綴放大 ＋ 高階鍛印／血瓶</div>
+            <p style="font-size:0.84rem;color:var(--text-muted);margin:0.35rem 0 0;">拉滿地圖詞綴效果放大、Boss 掉落與高階 Forgemark／Bloodvials 產出，切換 Keystones 衝最大收益！</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>🔥 Path of Exile 2 (1.0 Conquerors of Wraeclast) 煉獄使者 Infernalist 開荒互動攻略｜純原生 HTML/CSS/JS · 支援 GitHub Pages</p>
+      <p><a href="README.md">📄 閱讀完整 Markdown 文件（README.md）</a> · <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">⬆️ 返回頂部</a></p>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const STORAGE_KEY_CHECKS = 'poe2_1_0_infernalist_checklist_v1';
+      const STORAGE_KEY_CHOICES = 'poe2_1_0_infernalist_choices_v1';
+      const STORAGE_KEY_THEME = 'poe2_1_0_infernalist_theme_v1';
+
+      // ---------- Toast ----------
+      const toastEl = document.getElementById('toast');
+      let toastTimer = null;
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2200);
+      }
+
+      // ---------- Theme Toggle ----------
+      const themeToggle = document.getElementById('themeToggle');
+      function applyTheme(theme) {
+        document.documentElement.setAttribute('data-theme', theme);
+        themeToggle.textContent = theme === 'dark' ? '☀️ 淺色' : '🌙 深色';
+        try { localStorage.setItem(STORAGE_KEY_THEME, theme); } catch (_) {}
+      }
+      const savedTheme = (() => {
+        try { return localStorage.getItem(STORAGE_KEY_THEME); } catch (_) { return null; }
+      })();
+      if (savedTheme === 'light' || savedTheme === 'dark') {
+        applyTheme(savedTheme);
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+        applyTheme('light');
+      } else {
+        applyTheme('dark');
+      }
+      themeToggle.addEventListener('click', () => {
+        const cur = document.documentElement.getAttribute('data-theme');
+        applyTheme(cur === 'dark' ? 'light' : 'dark');
+      });
+
+      // ---------- Beidat 33% Life Reservation Calculator ----------
+      const beidatCheckboxes = [
+        document.getElementById('beidatGaze'),
+        document.getElementById('beidatHand'),
+        document.getElementById('beidatWill')
+      ];
+      const maxLifeInput = document.getElementById('maxLifeInput');
+      const lifeBarUnreserved = document.getElementById('lifeBarUnreserved');
+      const lifeBarReserved = document.getElementById('lifeBarReserved');
+      const beidatResult = document.getElementById('beidatResult');
+
+      function updateBeidatCalc() {
+        const count = beidatCheckboxes.filter(cb => cb.checked).length;
+        beidatCheckboxes.forEach(cb => {
+          cb.closest('.toggle-chip').classList.toggle('active', cb.checked);
+        });
+        const maxLife = Math.max(100, parseInt(maxLifeInput.value, 10) || 1800);
+        const reservedPct = count * 33;
+        const remainPct = Math.max(1, 100 - reservedPct);
+        const remainLife = Math.max(1, Math.round(maxLife * remainPct / 100));
+
+        lifeBarUnreserved.style.width = remainPct + '%';
+        lifeBarReserved.style.width = reservedPct + '%';
+
+        let statusBadge = '<span class="badge badge-ok">滿血安全</span>';
+        let advice = '未保留生命，容錯最高。';
+        if (count === 1) {
+          statusBadge = '<span class="badge badge-info">保留 33% · 穩健開荒</span>';
+          advice = '剩餘 67% 血，最推薦開荒單點（魔力流揀 Gaze / 純招揀 Will / 惡魔揀 Hand）。';
+        } else if (count === 2) {
+          statusBadge = '<span class="badge badge-fire">⚠️ 保留 66% · 已觸發 Low Life（低血！）</span>';
+          advice = '剩餘 34% 血直接觸發低血（≤35%）！必須配高 ES＋Grim Feast，否則食一招物理／混沌即秒。';
+        } else if (count === 3) {
+          statusBadge = '<span class="badge badge-danger">☠️ 保留 99% · 僅剩 1% 血（極限終局）</span>';
+          advice = '任何穿透護盾嘅流血／混沌傷都會秒殺！除非終局神裝 ES 流，開荒嚴禁三點齊開。';
+        }
+
+        beidatResult.innerHTML =
+          `<div>剩餘可用血量：<strong>${remainLife.toLocaleString()} / ${maxLife.toLocaleString()}（${remainPct}%）</strong> ｜ 已保留：<strong>${reservedPct}%</strong></div>` +
+          `<div>${statusBadge}</div>` +
+          `<div style="flex-basis:100%;color:var(--text-muted);font-size:0.84rem;">${advice}</div>`;
+      }
+      beidatCheckboxes.forEach(cb => cb.addEventListener('change', updateBeidatCalc));
+      maxLifeInput.addEventListener('input', updateBeidatCalc);
+      updateBeidatCalc();
+
+      // ---------- Build Tabs ----------
+      const tabBtns = document.querySelectorAll('.tab-btn');
+      const tabPanels = document.querySelectorAll('.tab-panel');
+      tabBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const targetId = btn.getAttribute('data-tab');
+          tabBtns.forEach(b => {
+            const active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-selected', active ? 'true' : 'false');
+          });
+          tabPanels.forEach(p => p.classList.toggle('active', p.id === targetId));
+        });
+      });
+
+      // ---------- Checklist Data ----------
+      const CHECKLIST_ACTS = [
+        {
+          act: 'Act 1｜奧格姆（Ogham）',
+          items: [
+            { id: 'a1-beira', title: 'Clearfell — 擊殺 Beira of the Rotten Pack', reward: '+10% 冰冷抗性', tag: 'ok', desc: '清林野外支線王，打完即加永久冰抗。' },
+            { id: 'a1-crowbell', title: 'Hunting Grounds — 擊殺 The Crowbell', reward: '+2 武器套組天賦點', tag: 'info', desc: '掉落天賦書，記得喺背包右鍵食咗佢！' },
+            { id: 'a1-king', title: 'Freythorn — 擊殺迷霧之王 The King in the Mists', reward: '+30 最大精魂', tag: 'fire', desc: '煉獄使者開荒第一要務！打完使用 Gembloom Skull 拎精魂。' },
+            { id: 'a1-una', title: 'Ogham Farmlands — 搵 Una\'s Lute 交任務', reward: '+2 武器套組天賦點', tag: 'info', desc: '農地搵魯特琴回營地交俾 Una。' },
+            { id: 'a1-candlemass', title: 'Ogham Manor — 擊殺 Candlemass, The Living Rite', reward: '+20 最大生命', tag: 'ok', desc: '莊園支線王，拎額外最大生命。' },
+            { id: 'a1-varric', title: '★ 新賽季必做 — 救出 Varric 解鎖軍隊系統', reward: 'Conquerors 軍隊戰役', tag: 'purple', desc: 'Act 1 早期救出 Varric，開始儲軍需物資同打劇情戰役。' }
+          ]
+        },
+        {
+          act: 'Act 2｜瓦斯提里（Vastiri）',
+          items: [
+            { id: 'a2-kabala', title: 'Keth — 擊殺 Kabala, Constrictor Queen', reward: '+2 武器套組天賦點', tag: 'info', desc: '凱斯地圖內支線蛇女王。' },
+            {
+              id: 'a2-relics', title: 'Valley of the Titans — 放入兩個部族遺物（Ancient Vows）',
+              reward: '+1 護符欄 ＋ 可切換護符增益', tag: 'info', swappable: true,
+              desc: '集齊 Kabala Clan Relic（Keth）＋ Sun Clan Relic（Bone Pits）放入祭壇，日後可返嚟切換。',
+              choiceKey: 'a2_relic_choice',
+              choices: ['未決定', '+30% 護符充能獲取（推：刷圖高頻解冰/流血）', '+30% 護符持續時間（打王防異常）']
+            },
+            { id: 'a2-letter', title: 'Deshar — 搵 Final Letter 交俾 Shambrin（Tradition\'s Toll）', reward: '+2 武器套組天賦點', tag: 'info', desc: '拾取遺書後返 Ardura Caravan 交任務。' },
+            { id: 'a2-garukhan', title: 'The Spires of Deshar — 互動 Sisters of Garukhan 祭壇', reward: '+10% 閃電抗性', tag: 'ok', desc: '探索尖塔角落搵神龕，免費永久電抗。' }
+          ]
+        },
+        {
+          act: 'Act 3｜瓦爾叢林（Utzaal / Vaal）',
+          items: [
+            { id: 'a3-silverfist', title: 'Jungle Ruins — 擊殺 Mighty Silverfist', reward: '+2 武器套組天賦點', tag: 'info', desc: '叢林遺跡大猩猩，小心翻滾重擊！' },
+            { id: 'a3-ignagduk', title: 'The Azak Bog — 擊殺 Ignagduk, the Bog Witch', reward: '+30 最大精魂', tag: 'fire', desc: '沼澤高機動女巫，打贏再加 30 精魂（累計 60+）！' },
+            {
+              id: 'a3-venom', title: 'Venom Crypts — 毒液藥劑三選一（Venom Draught）',
+              reward: '永久被動三選一', tag: 'danger', irreversible: true,
+              desc: '⚠️ 揀完永久無法更改！烈焰契約魔力流必揀回魔；召喚／惡魔流首推元素異常門檻。',
+              choiceKey: 'a3_venom_choice',
+              choices: ['尚未選擇（不可逆！）', '+25% 魔力回復速度（烈焰契約魔力流必揀）', '+30% 元素異常門檻（召喚／惡魔形態防冰凍推）', '+25% 暈眩門檻（護甲／低血防暈）']
+            },
+            { id: 'a3-blackjaw', title: 'Jiquani\'s Machinarium — 擊殺 Blackjaw, the Remnant', reward: '+10% 火焰抗性', tag: 'ok', desc: '機械廠深處支線王，打完永久 +10% 火抗。' },
+            { id: 'a3-heart', title: 'Aggorat — 獻祭 Sacrificial Heart', reward: '+2 武器套組天賦點', tag: 'info', desc: '執到獻祭之心後喺阿戈拉特祭壇插刀領點數。' }
+          ]
+        },
+        {
+          act: 'Act 4｜卡魯群島（Ngamakanui）',
+          items: [
+            { id: 'a4-blindbeast', title: 'Isle of Kin — 擊殺 The Blind Beast（盲眼巨獸）', reward: '+2 武器套組天賦點', tag: 'info', desc: '親族之島支線巨獸，穩定拿 2 點天賦。' },
+            { id: 'a4-whakapanu', title: 'Whakapanu Island — 殺 Great White One 交 Shark Fin 俾 Kaimana', reward: '部落藥劑永久防禦 Buff', tag: 'ok', desc: '完任務 Tribal Medicine，按流派揀全域防禦／元素減傷。' },
+            { id: 'a4-hinekora', title: 'Eye of Hinekora — Silent Hall 對 Navali 遺體致敬', reward: '+5% 最大魔力', tag: 'fire', desc: '行到靜謐大廳揀 Pay Respects，烈焰契約堆魔流神級必拿！' },
+            {
+              id: 'a4-halls-ngamahu', title: 'Halls of the Dead — Ngamahu\'s Test 紋身選擇',
+              reward: '+5 力量 或 +5% 火抗', tag: 'danger', irreversible: true,
+              desc: '⚠️ 不可逆選擇！開荒缺抗建議優先揀 +5% 火抗。',
+              choiceKey: 'a4_ngamahu',
+              choices: ['尚未選擇（不可逆！）', '+5% 火焰抗性（開荒推薦）', '+5 力量']
+            },
+            {
+              id: 'a4-halls-tasalio', title: 'Halls of the Dead — Tasalio\'s Test 紋身選擇',
+              reward: '+5 敏捷 或 +5% 冰抗', tag: 'danger', irreversible: true,
+              desc: '⚠️ 不可逆選擇！煉獄使者通常唔缺敏，推薦 +5% 冰抗。',
+              choiceKey: 'a4_tasalio',
+              choices: ['尚未選擇（不可逆！）', '+5% 冰冷抗性（開荒推薦）', '+5 敏捷']
+            },
+            {
+              id: 'a4-halls-tawhoa', title: 'Halls of the Dead — Tawhoa\'s Test 紋身選擇',
+              reward: '+5 智慧 或 +5% 電抗', tag: 'danger', irreversible: true,
+              desc: '⚠️ 不可逆選擇！缺抗揀 +5% 電抗；魔力／ES 流唔缺抗可揀 +5 智慧。',
+              choiceKey: 'a4_tawhoa',
+              choices: ['尚未選擇（不可逆！）', '+5% 閃電抗性（缺抗推薦）', '+5 智慧（魔力／ES 流可選）']
+            },
+            {
+              id: 'a4-prison', title: 'Abandoned Prison — 正義女神祭壇（Goddess of Justice）',
+              reward: '+30% 血藥 或 魔藥回復（可切換）', tag: 'info', swappable: true,
+              desc: '隨時可傳送返嚟切換！惡魔形態揀血藥回復，烈焰契約揀魔藥回復。',
+              choiceKey: 'a4_prison_choice',
+              choices: ['未決定', '+30% 生命藥劑回復量（惡魔形態／召喚推）', '+30% 魔力藥劑回復量（烈焰契約魔力流推）']
+            }
+          ]
+        },
+        {
+          act: 'Act 5–6｜奧瑞亞斯終章（Oriath · 1.0 全新內容須知）',
+          items: [
+            { id: 'a56-res-charms', title: '進 Act 5 前檢查：三元素抗貼近 75% ＋ 配齊 6 格護符', reward: '防暴斃底線', tag: 'fire', desc: '1.0 已移除 Interludes 並整合至 Act 5–6（24 張新圖、18 隻多階段 Boss）；暴斃即睇死亡回放（Death Recap）補洞！' },
+            { id: 'a56-icons-varric', title: '通關 Act 6 前掃圖檢查：補齊 +100 精魂 / 24 天賦點 ＋ 清 Varric 戰役', reward: '無縫入 75 點異界', tag: 'purple', desc: '按 U 睇世界地圖有冇漏任何灰色骷髏／加號，順手收齊 Varric 軍需同金幣迎接陣營要塞！' }
+          ]
+        }
+      ];
+
+      let checkState = (() => {
+        try { return JSON.parse(localStorage.getItem(STORAGE_KEY_CHECKS) || '{}'); } catch (_) { return {}; }
+      })();
+      let choiceState = (() => {
+        try { return JSON.parse(localStorage.getItem(STORAGE_KEY_CHOICES) || '{}'); } catch (_) { return {}; }
+      })();
+      let activeFilter = 'all';
+
+      const checklistContainer = document.getElementById('checklistContainer');
+      const progressFill = document.getElementById('progressFill');
+      const progressBar = document.getElementById('progressBar');
+      const topProgressPill = document.getElementById('topProgressPill');
+
+      function saveCheckState() {
+        try { localStorage.setItem(STORAGE_KEY_CHECKS, JSON.stringify(checkState)); } catch (_) {}
+      }
+      function saveChoiceState() {
+        try { localStorage.setItem(STORAGE_KEY_CHOICES, JSON.stringify(choiceState)); } catch (_) {}
+      }
+
+      function renderChecklist() {
+        const allItems = CHECKLIST_ACTS.flatMap(g => g.items);
+        const total = allItems.length;
+        const done = allItems.filter(it => !!checkState[it.id]).length;
+        const pct = total ? Math.round((done / total) * 100) : 0;
+
+        progressFill.style.width = pct + '%';
+        progressBar.setAttribute('aria-valuenow', String(pct));
+        topProgressPill.textContent = `✅ ${done} / ${total} (${pct}%)`;
+
+        checklistContainer.innerHTML = '';
+
+        CHECKLIST_ACTS.forEach(group => {
+          const filtered = group.items.filter(item => {
+            if (activeFilter === 'todo') return !checkState[item.id];
+            if (activeFilter === 'irreversible') return !!item.irreversible;
+            return true;
+          });
+          if (!filtered.length) return;
+
+          const groupDone = group.items.filter(it => !!checkState[it.id]).length;
+          const card = document.createElement('div');
+          card.className = 'act-card';
+          card.innerHTML = `
+            <div class="act-header">
+              <h3>${group.act}</h3>
+              <span class="act-count">${groupDone} / ${group.items.length} 完成</span>
+            </div>
+          `;
+
+          filtered.forEach(item => {
+            const isChecked = !!checkState[item.id];
+            const row = document.createElement('div');
+            row.className = 'check-item' + (isChecked ? ' done' : '');
+
+            const badges = [];
+            badges.push(`<span class="badge badge-${item.tag}">${item.reward}</span>`);
+            if (item.irreversible) badges.push('<span class="badge badge-danger">⚠️ 不可逆</span>');
+            if (item.swappable) badges.push('<span class="badge badge-info">🔄 可切換</span>');
+
+            row.innerHTML = `
+              <input type="checkbox" id="chk-${item.id}" ${isChecked ? 'checked' : ''} />
+              <div class="check-body">
+                <div class="check-top">
+                  <label for="chk-${item.id}" class="check-title" style="font-weight:700;cursor:pointer;">${item.title}</label>
+                  ${badges.join('')}
+                </div>
+                <div class="check-desc">${item.desc}</div>
+              </div>
+            `;
+
+            const checkbox = row.querySelector('input[type="checkbox"]');
+            checkbox.addEventListener('change', () => {
+              checkState[item.id] = checkbox.checked;
+              saveCheckState();
+              renderChecklist();
+            });
+
+            if (item.choices && item.choiceKey) {
+              const sel = document.createElement('select');
+              sel.className = 'choice-select';
+              sel.setAttribute('aria-label', item.title + ' 選項紀錄');
+              item.choices.forEach((optText, idx) => {
+                const opt = document.createElement('option');
+                opt.value = String(idx);
+                opt.textContent = optText;
+                if (String(choiceState[item.choiceKey] || '0') === String(idx)) opt.selected = true;
+                sel.appendChild(opt);
+              });
+              sel.addEventListener('change', (e) => {
+                choiceState[item.choiceKey] = e.target.value;
+                saveChoiceState();
+                showToast('💾 已儲存你的獎勵選擇紀錄');
+              });
+              sel.addEventListener('click', (e) => e.stopPropagation());
+              row.querySelector('.check-body').appendChild(sel);
+            }
+
+            row.addEventListener('click', (e) => {
+              if (e.target.tagName === 'INPUT' || e.target.tagName === 'LABEL' || e.target.tagName === 'SELECT') return;
+              checkbox.checked = !checkbox.checked;
+              checkbox.dispatchEvent(new Event('change'));
+            });
+
+            card.appendChild(row);
+          });
+
+          checklistContainer.appendChild(card);
+        });
+
+        if (!checklistContainer.children.length) {
+          checklistContainer.innerHTML = '<div class="card" style="text-align:center;">🎉 太強啦！此篩選條件下冇剩餘未完成項目！</div>';
+        }
+      }
+
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeFilter = btn.getAttribute('data-filter');
+          document.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b === btn));
+          renderChecklist();
+        });
+      });
+
+      document.getElementById('resetChecklistBtn').addEventListener('click', () => {
+        if (!confirm('確定要重設全部 Act 1–6 Checklist 同選項紀錄嗎？')) return;
+        checkState = {};
+        choiceState = {};
+        saveCheckState();
+        saveChoiceState();
+        renderChecklist();
+        showToast('🗑️ 已清空所有 Checklist 紀錄');
+      });
+
+      document.getElementById('exportChecklistBtn').addEventListener('click', () => {
+        const allItems = CHECKLIST_ACTS.flatMap(g => g.items);
+        const done = allItems.filter(it => !!checkState[it.id]).length;
+        const remaining = allItems.filter(it => !checkState[it.id]).map(it => `- [ ] ${it.title} (${it.reward})`);
+        const summary = `POE2 1.0 煉獄使者開荒進度：${done}/${allItems.length}\n` +
+          (remaining.length ? `未完成項目：\n${remaining.join('\n')}` : '全部永久獎勵已集齊！');
+        copyText(summary, '📋 已複製進度摘要！');
+      });
+
+      renderChecklist();
+
+      // ---------- Vendor Regex Cards & One-Click Copy ----------
+      const REGEX_LIST = [
+        {
+          title: '🏃 通用開荒（移速鞋＋生命＋抗性）',
+          badge: '全流派必備',
+          badgeType: 'ok',
+          regex: '"movement speed|maximum life|resistance"',
+          note: '每次升級必掃商店，見到 15%+ 移速鞋同雙抗血裝直接買。'
+        },
+        {
+          title: '🐺 純召喚軍團（權杖精魂＋召喚等級）',
+          badge: '流派 A',
+          badgeType: 'fire',
+          regex: '"minion|spirit|allies"',
+          note: '專篩 +召喚技能等級權杖、%增加精魂、盟友傷／攻速光環。'
+        },
+        {
+          title: '💥 魔力法師／惡魔植物（法杖等級＋魔力）',
+          badge: '流派 B / C',
+          badgeType: 'purple',
+          regex: '"level of all|maximum mana|cast speed"',
+          note: '專篩 +火焰/法術等級法杖與法器、高最大魔力同施法速度。'
+        },
+        {
+          title: '🛡️ 進 Act 5–6 保命防禦（高 ES＋生命＋混抗）',
+          badge: '防暴斃',
+          badgeType: 'info',
+          regex: '"energy shield|maximum life|chaos res"',
+          note: '點咗 Beidat 33% 血保留之後，急需補高護盾甲同混沌抗性！'
+        },
+        {
+          title: '⚒️ 拆通貨必掃（品質／插槽分解貨）',
+          badge: '換工匠石',
+          badgeType: 'info',
+          regex: '"superior|socket"',
+          note: '平價買商店帶孔或品質裝備去分解，快速儲工匠石碎片開孔插符文。'
+        }
+      ];
+
+      function copyText(text, successMsg) {
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
+        } else {
+          fallbackCopy(text, successMsg);
+        }
+      }
+      function fallbackCopy(text, successMsg) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast(successMsg);
+        } catch (_) {
+          showToast('⚠️ 瀏覽器阻擋自動複製，請手動選取文字複製');
+        }
+        document.body.removeChild(ta);
+      }
+
+      const regexGrid = document.getElementById('regexGrid');
+      REGEX_LIST.forEach(item => {
+        const card = document.createElement('div');
+        card.className = 'regex-card';
+        card.innerHTML = `
+          <div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.4rem;flex-wrap:wrap;margin-bottom:0.35rem;">
+              <strong>${item.title}</strong>
+              <span class="badge badge-${item.badgeType}">${item.badge}</span>
+            </div>
+            <div style="font-size:0.84rem;color:var(--text-muted);">${item.note}</div>
+          </div>
+          <div class="regex-code-row">
+            <span class="regex-str"></span>
+            <span class="char-count">${item.regex.length}/50 字元</span>
+            <button type="button" class="btn btn-primary btn-sm">複製</button>
+          </div>
+        `;
+        card.querySelector('.regex-str').textContent = item.regex;
+        card.querySelector('button').addEventListener('click', () => {
+          copyText(item.regex, `✅ 已複製 Regex：${item.regex}`);
+        });
+        regexGrid.appendChild(card);
+      });
+    })();
+  </script>
+</body>
+</html>
