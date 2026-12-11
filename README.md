@@ -2,6 +2,7 @@
 
 > **適用版本：** Path of Exile 2 Version **1.0.0 — Conquerors of Wraeclast（瓦爾克拉斯征服者）**
 > **開服時間：** 2026-12-11 11:00 AM PST（**香港／台灣時間 2026-12-12 凌晨 3:00 UTC+8**）
+> **主要追蹤來源：** [Mobalytics PoE 2](https://mobalytics.gg/poe-2)（[Infernalist Builds Hub](https://mobalytics.gg/poe-2/builds/infernalist)）｜**最後同步：** 2026-12-11
 > **互動網頁版（GitHub Pages）：** 直接打開 `index.html`（零外部依賴，支援深淺色切換、自動儲檔 Act 1–6 Checklist 同商人 Regex 一鍵複製！）
 
 ---
@@ -42,7 +43,13 @@
 
 ## 2. 三大開荒流派：技能連線、昇華順序與操作循環
 
-> 💡 **1.0 大環境提醒：** 天賦樹上幾乎所有通用「增加暴擊率」同 CoC 都被大砍，但**流血、毒、異常狀態、召喚與魔力直傷**表現非常強勢。以下三套係 1.0 煉獄使者最穩妥嘅開荒路線：
+> 💡 **1.0 大環境 & Mobalytics 1.0 即時風向（2026-12-11 同步）：**
+> * **Mobalytics 1.0 開荒評價：** 煉獄使者（Infernalist）於 *Conquerors of Wraeclast* 開荒榜位列 **A-Tier**（劇情開荒極穩、終局上限優秀）。
+> * **Mobalytics 熱門變體補充：**
+>   * **惡魔形態植物流（FunkehChicken）：** 除咗 `Entangle` + `Thrashing Vines` 清圖，單體打王強烈推薦補串 **`Bonestorm（骨刺風暴）`** 補爆發！
+>   * **純召喚軍團（GL1TCH3D / AaronActionRPG）：** 除咗縱火骷髏／冰法，**`Skeletal Snipers（骷髏狙擊手）`** 亦係 1.0 Mobalytics 熱門開荒起手之一。
+>   * **其他進階變體：** **`Beira's Anguish` 正義之火（Righteous Fire）燃燒流**（刷密集圖極爽），以及終局高造價 **`Auto Spark CoA Comet`**（kingkongor）。
+> * 天賦樹上幾乎所有通用「增加暴擊率」同 CoC 都被大砍，開荒優先行召喚、魔力直傷或無上限惡魔形態。
 
 ---
 
@@ -56,7 +63,7 @@
   4. `Infernal Covenant (K'Tash)`（強化全團召喚物）*或* `Beidat's Will`（保留 33% 血量換巨量精魂塞更多骷髏）
 
 * **核心技能連線：**
-  * **主力清圖／打王：** `Skeletal Arsonists`（縱火骷髏）*或* `Skeletal Frost Mages` — 串 `Scattershot`（散射）/ `Martial Tempo`（攻速）/ `Minion Pact` / `Fire Infusion`（火轉）
+  * **主力清圖／打王：** `Skeletal Arsonists`（縱火骷髏）*或* `Skeletal Snipers`（骷髏狙擊手，Mobalytics 1.0 熱門開荒起手）*或* `Skeletal Frost Mages` — 串 `Scattershot`（散射）/ `Martial Tempo`（攻速）/ `Minion Pact` / `Fire Infusion`（火轉）
   * **前排＋爆發：** `Raging Spirits (SRS)`（狂怒之靈）— 串 `Feeding Frenzy` / `Minion Instability`（後期可轉純直傷）
   * **觸發火牆：** `Flame Wall`（烈焰之牆）— 串 `Fortress`（圓環圍牆）/ `Spell Cascade`
   * **召喚大法師（Vassal of K'Tash）：** 鑲嵌 `Flammability`（易燃詛咒）+ `Unearth`（造骨怪補兵）*或* `Fire Exposure` 技能，完全自動化！
@@ -84,6 +91,7 @@
   * **核心變身：** `Demon Form` — 串 `Second Wind` / `Ingenuity`（減冷卻，萬一斷層即刻再開）
   * **控場鋪地：** `Entangle`（纏繞藤蔓）— 串 `Magnified Effect`（範圍）/ `Persistence`（持續時間）/ `Arcane Tempo`（施法速度）
   * **主力爆破：** `Thrashing Vines`（鞭笞藤蔓）— 串 `Unleash`（釋放）/ `Concentrated Effect`（打王換）/ `Controlled Destruction`（1.0 暴擊大砍，改行純法傷＋高層數倍增最穩！）
+  * **單體打王補強（Mobalytics FunkehChicken 推薦）：** `Bonestorm`（骨刺風暴）— 配合高層 Demonflame 施法速度，專門針對多階段單體 Boss 灌爆傷！
   * **生存輔助：** `Grim Feast`（收集殘片補 ES）/ `Vitality`（固定回血）/ `Temporal Chains`（減速怪物保命）
 
 * **實戰操作循環 & 續航核心：**
