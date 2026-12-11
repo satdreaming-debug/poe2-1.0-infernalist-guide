@@ -9,12 +9,26 @@
 
 ## 目錄
 
+0. [🎮 PS5 玩家專屬快速上手指南（手把鍵位／中文商店／同步過濾器）](#0--ps5-玩家專屬快速上手指南手把鍵位中文商店同步過濾器)
 1. [1.0 煉獄使者昇華全面重製 & Undead 標籤改動](#1-10-煉獄使者昇華全面重製--undead-標籤改動)
 2. [三大開荒流派：技能連線、昇華順序與操作循環](#2-三大開荒流派技能連線昇華順序與操作循環)
 3. [Act 1–6 全章節永久獎勵 Checklist](#3-act-16-全章節永久獎勵-checklist)
 4. [開荒商人 Regex、詞綴優先順序、通貨守則與 1.0 緋紅鐵鍛造](#4-開荒商人-regex詞綴優先順序通貨守則與-10-緋紅鐵鍛造)
 5. [Conquerors of Wraeclast 攻城／陣營／NPC 指揮官 & 75 點異界圖譜](#5-conquerors-of-wraeclast-攻城陣營npc-指揮官--75-點異界圖譜)
 6. [1.0 天賦樹點法路線 & 四階段裝備升級建議（拓荒 ➔ 畢業）](#6-10-天賦樹點法路線--四階段裝備升級建議拓荒--畢業)
+
+---
+
+## 0. 🎮 PS5 玩家專屬快速上手指南（手把鍵位／中文商店／同步過濾器）
+
+* **手把最啱流派：** **流派 A（純召喚軍團）** 係 PS5 DualSense 開荒體驗最舒服嘅選擇——3 隻地獄犬＋骷髏＋惡魔大法師會自動鎖怪同自動丟詛咒，你只需推左菇走位＋按 `○` 翻滾閃招！
+* **點開技能欄塞輔助寶石：** 按 PS5 手把 `Options` ➔ 揀「**技能**」，先裝主動技能，再喺右邊圓形插槽放入攻略入面嘅輔助寶石。
+* **點睇永久獎勵地圖：** 按手把**觸控板**打開世界地圖，見到灰色未打剔嘅骷髏／加號就代表仲有精魂或天賦點未執。
+* **PS5 同步 FilterBlade 掉落過濾器（3 步搞掂）：**
+  1. 用手機或電腦去 `pathofexile.com`，揀 **PlayStation 帳號**登入。
+  2. 去 **Item Filters**（或 FilterBlade）追蹤 **NeverSink** 嘅 PoE 2 過濾器（開荒揀 Semi-Strict，異界改 Strict）。
+  3. 返 PS5 遊戲內「**設定 ➔ 遊戲 ➔ 物品過濾器**」揀番佢就會自動同步！
+* **PS5 中文介面商店搜尋：** 玩繁體中文版時商店只認**中文詞**（英文 Regex 搜唔到），直接打 2–4 個字最快：`移動速度`、`精魂`、`召喚物`、`技能等級`、`最大魔力`、`抗性`、`品質`。屋企有 USB／藍牙鍵盤亦可以直接插 PS5 打字逛市集！
 
 ---
 
@@ -62,13 +76,13 @@
   3. `Vassal of K'Tash`（三昇，招出惡魔大法師幫手甩輔助法術）
   4. `Infernal Covenant (K'Tash)`（強化全團召喚物）*或* `Beidat's Will`（保留 33% 血量換巨量精魂塞更多骷髏）
 
-* **核心技能連線：**
-  * **主力清圖／打王：** `Skeletal Arsonists`（縱火骷髏）*或* `Skeletal Snipers`（骷髏狙擊手，Mobalytics 1.0 熱門開荒起手）*或* `Skeletal Frost Mages` — 串 `Scattershot`（散射）/ `Martial Tempo`（攻速）/ `Minion Pact` / `Fire Infusion`（火轉）
-  * **前排＋爆發：** `Raging Spirits (SRS)`（狂怒之靈）— 串 `Feeding Frenzy` / `Minion Instability`（後期可轉純直傷）
-  * **觸發火牆：** `Flame Wall`（烈焰之牆）— 串 `Fortress`（圓環圍牆）/ `Spell Cascade`
-  * **召喚大法師（Vassal of K'Tash）：** 鑲嵌 `Flammability`（易燃詛咒）+ `Unearth`（造骨怪補兵）*或* `Fire Exposure` 技能，完全自動化！
-  * **地獄犬群（Loyal Pack）：** 串 `Elemental Army`（降抗）／`Meat Shield`／`Ignite Proliferation`（點燃擴散）
-  * **增傷奉獻：** `Pain Offering`（苦痛奉獻）— 串 `Persistence`（延時）+ `Font of Rage / Inspiration`
+* **核心技能連線（中文＋英文對照）：**
+  * **主力清圖／打王（三揀一）：** 骷髏縱火者 `Skeletal Arsonists` *或* 骷髏狙擊手 `Skeletal Snipers`（Mobalytics 1.0 熱門開荒起手）*或* 骷髏冰霜法師 `Skeletal Frost Mages` — 串 **散射** `Scattershot` / **武術節奏** `Martial Tempo` / **狂噬（豢養狂熱）** `Feeding Frenzy` / **火焰灌注** `Fire Infusion`（冰法改冰霜灌注）
+  * **前排＋爆發：** 狂怒之靈 `Raging Spirits (SRS)` — 串 **狂噬** `Feeding Frenzy` / `Minion Instability`（後期可轉純直傷）
+  * **觸發火牆：** 烈焰之牆 `Flame Wall` — 串 **堡壘** `Fortress`（圓環圍牆）/ `Spell Cascade`
+  * **召喚大法師（Vassal of K'Tash）：** 鑲嵌 **易燃詛咒** `Flammability` + **挖掘** `Unearth`（造骨怪補兵）*或* 火焰曝露，完全自動化！
+  * **地獄犬群（Loyal Pack）：** 串 **元素軍隊** `Elemental Army`（降抗）／**肉盾** `Meat Shield`／**點燃擴散** `Ignite Proliferation`
+  * **增傷奉獻：** 苦痛奉獻 `Pain Offering` — 串 **持續時間延長** `Persistence` + `Font of Rage / Inspiration`
 
 * **實戰操作循環：**
   1. 見怪即落 **`Flame Wall`**（同時自動叫出滿頭 SRS 並幫骷髏投射物附加點火傷）。
@@ -179,16 +193,16 @@
 
 ## 4. 開荒商人 Regex、詞綴優先順序、通貨守則與 1.0 緋紅鐵鍛造
 
-### 4.1 開荒商人快速篩選 Regex（每次升級必逛商店！）
-> 💡 PoE 2 商店搜尋欄字數有限（約 50 字元以內），建議直接用 `index.html` 一鍵複製，或者按你目前流派貼入商店搜尋框：
+### 4.1 開荒商人快速篩選（PS5 繁中短詞 ＋ PC 英文 Regex）
+> 💡 **PS5 繁中玩家**直接打「PS5 繁中短詞」嗰欄（只需 2–4 個中文字）；**PC／英文介面玩家**可直接用 `index.html` 一鍵複製 50 字元以內 Regex：
 
-| 用途 | 商人搜尋 Regex（直接複製貼上） | 搵緊乜？ |
-| :--- | :--- | :--- |
-| **通用開荒（移速鞋＋抗性／生命）** | `"movement speed\|to maximum life\|resistance"` | 10%–30% 移速鞋、血量／抗性裝 |
-| **純召喚（權杖精魂＋召喚等級）** | `"minion\|spirit\|ally\|allies"` | 加召喚寶石等級權杖、額外精魂%、盟友傷 |
-| **惡魔形態／魔力法師（法杖＋魔力）** | `"spell\|level of all\|maximum mana\|cast speed"` | +技能等級法杖／法器、施法速度、高魔力 |
-| **保命防禦（ES＋血＋抗）** | `"energy shield\|maximum life\|chaos res"` | 高護盾胸甲／頭盔、血量、混沌抗 |
-| **執垃圾換通貨（插槽／品質分解）** | `"superior\|socket"` | 買品質裝／帶孔裝去分解拿磨刀石、護甲片、工匠石碎片 |
+| 用途 | 🎮 PS5 繁中超短詞 | 💻 PC 英文 Regex | 搵緊乜？ |
+| :--- | :--- | :--- | :--- |
+| **通用開荒（移速鞋＋抗性／生命）** | `移動速度` / `最大生命` / `抗性` | `"movement speed\|maximum life\|resistance"` | 10%–30% 移速鞋、血量／抗性裝 |
+| **純召喚（權杖精魂＋召喚等級）** | `精魂` / `召喚物` / `盟友` | `"minion\|spirit\|allies"` | 加召喚寶石等級權杖、額外精魂%、盟友傷 |
+| **惡魔形態／魔力法師（法杖＋魔力）** | `技能等級` / `最大魔力` / `施法速度` | `"level of all\|maximum mana\|cast speed"` | +技能等級法杖／法器、施法速度、高魔力 |
+| **保命防禦（ES＋血＋抗）** | `能量護盾` / `混沌抗性` | `"energy shield\|maximum life\|chaos res"` | 高護盾胸甲／頭盔、血量、混沌抗 |
+| **執垃圾換通貨（插槽／品質分解）** | `品質`（或見帶孔白藍裝即買） | `"superior\|socket"` | 買品質裝／帶孔裝去分解拿磨刀石、護甲片、工匠石碎片 |
 
 ### 4.2 裝備詞綴優先順序對照表
 
@@ -265,7 +279,7 @@
 | **Lv 1–30<br>(Act 1–3)** | 女巫出門行純召喚傷＋召喚血量線，直衝 **`Relentless Fallen`**（召喚攻／施／跑速＋自己 +3% 移速）同復活加速圈。 | 出門行法術傷害＋施法速度＋範圍（AoE）線，用 Entangle + Thrashing Vines 順暢推圖。 | 出門行法術傷害＋火焰傷害＋最大魔力／回魔線，確保前期不斷藍。 |
 | **Lv 31–65<br>(Act 4–6)** | 必點 **`Lord of Horrors`**（12% 召喚精魂保留效率）＋ **`Living Death`**（召喚物 +22% 全抗／+3% 最大抗），同步補北區大 ES 圈（**`Patient Barrier`**）。 | 拿到 `Mastered Darkness` 後全力轉點**續航與 Recoup**，必拿 **`Pliable Flesh`**（6% 受傷補償生命＋25% 補償加速）＋大量 ES 百分比與充能提前啟動。 | 拿到新版契約＋`Beidat's Gaze` 後，掃蕩全區**最大魔力 %、回魔率 %、智慧、降魔耗**節點，死守 **High Mana 雙倍火傷**。 |
 | **Lv 66+<br>(異界終局)** | 補齊召喚攻速／傷害大點＋召喚珠寶；點 `Beidat's Will` 後全力衝高 ES 池（留意若轉 CI 唔好亂疊多點 Beidat 血保留）。 | 撐高 Life/ES Recoup、秒回、藥劑回復與技能持續／範圍，安全維持 80–150+ 層 Demonflame。 | 推薦走**高 ES＋雙保留流**（`Beidat's Hand`＋`Patient Barrier`＋`The Everlasting Gaze` 轉魔為 ES），魔力條留嚟維持 High Mana 核爆；若走 MoM 必須 5,000+ 魔力先考慮。 |
-| **項鍊塗油<br>(Anoint)** | **`Lord of Horrors`** 或 **`Living Death`** | **`Pliable Flesh`** 或 **`Patient Barrier`** | 高額最大魔力／回魔大點 或 **`Patient Barrier`** |
+| **項鍊塗油<br>(Anoint)** | **恐懼領主** `Lord of Horrors`（孤立＋孤立＋怒意）或 **行屍走肉** `Living Death`（貪婪＋苦難＋厭惡） | **柔韌血肉** `Pliable Flesh`（貪婪＋厭惡＋孤立）或 **堅忍屏障** `Patient Barrier`（苦難＋孤立＋恐懼） | **堅忍屏障** `Patient Barrier`（苦難＋孤立＋恐懼）或高額魔力／回魔大點 |
 
 ---
 
@@ -279,15 +293,15 @@
 
 #### 階段 2：初入異界期（白～黃圖 T1–T10｜低預算 1–20 Exalted ＋ 初階緋紅鐵 ilvl ≤ 64）
 * **生存底線：** 滿三元素抗 75%、混沌抗 **≥ 0%**、有效血盾池 **3,000+**；善用攻城寶庫跌嘅初階鍛印鎖神詞！
-* **純召喚：** **`+3～+4 召喚等級`** ＋ `%精魂` 黃權杖（或過渡用 **`Trenchtimbre`** 鎚）；防禦神衣 **`Ghostwrithe`**（50% 血轉海量 ES＋混抗，前期極平又硬）或 **`Oaksworn`** 盾牌。
-* **惡魔植物：** 過渡用 **`Ghostwrithe`** 秒撐 ES，或高 ES＋秒回黃甲；戒指優先補秒回、血量、三抗。
-* **烈焰契約：** 核心神項鍊 **`The Everlasting Gaze`**（大量魔力＋回魔＋**按最大魔力附加額外最大 ES**）；配 **`+3～+4 火焰／法術等級`** ＋ 高魔力法杖。
+* **純召喚：** **`+3～+4 召喚等級`** ＋ `%精魂` 黃權杖（或過渡用 **壕溝之音 `Trenchtimbre`** 鎚）；防禦神衣 **鬧鬼 殘破長袍 `Ghostwrithe`**（轉血為海量 ES＋混抗，前期極平又硬）或 **橡誓者 `Oaksworn`** 盾牌。
+* **惡魔植物：** 過渡用 **鬧鬼 `Ghostwrithe`** 秒撐 ES，或高 ES＋秒回黃甲；戒指優先補秒回、血量、三抗。
+* **烈焰契約：** 核心神項鍊 **永恆凝視 `The Everlasting Gaze`**（大量魔力＋回魔＋強化 ES 防禦）；配 **`+3～+4 火焰／法術等級`** ＋ 高魔力法杖。
 
 #### 階段 3：紅圖成型期（T11–T15｜中預算：核心傳奇到位 ＋ 高階黃裝）
 * **生存底線：** 三抗 75%（配 `Altered Flesh` 可拉高最大火抗）、混沌抗 **40%–75%**、有效血盾池 **6,000+**、雙 5 連／6 連齊全。
-* **純召喚：** **`+4～+5 召喚等級`** ＋ `%精魂` ＋ 盟友光環權杖；換走 Ghostwrithe 改穿 **高 ES（600+）＋ 高精魂（50+）** 黃胸甲；頭盔追 **`+2 召喚等級`**、項鍊追 **`+2～+3 召喚等級`**＋精魂＋塗油。
-* **惡魔植物：** 核心成型傳奇胸甲 **`Sacrosanctum`**（**Recoup 機制核心**，大幅推高安全 Demonflame 層數！）；頭手鞋追高 ES 底材＋30%–35% 移速＋混抗，戒指堆 Recoup 與秒回。
-* **烈焰契約：** 法杖追 **`+4～+5 火焰／法術等級`＋高魔力＋法傷＋施速**；法器追 **`+2 法術等級`＋高 ES＋高魔力＋回魔**；防具全換純高 ES 底材（頭 350+ ES、甲 700+ ES）帶 T1–T2 魔力＋智慧，配合 `The Everlasting Gaze` 輕鬆 8,000+ ES。
+* **純召喚：** **`+4～+5 召喚等級`** ＋ `%精魂` ＋ 盟友光環權杖；換走鬧鬼改穿 **高 ES（600+）＋ 高精魂（50+）** 黃胸甲；頭盔追 **`+2 召喚等級`**、項鍊追 **`+2～+3 召喚等級`**＋精魂＋塗油 **恐懼領主**。
+* **惡魔植物：** 核心成型傳奇胸甲 **神聖殿堂 烏鴉披肩 `Sacrosanctum`**（**Recoup 機制核心**，大幅推高安全 Demonflame 層數！）；頭手鞋追高 ES 底材＋30%–35% 移速＋混抗，戒指堆 Recoup 與秒回。
+* **烈焰契約：** 法杖追 **`+4～+5 火焰／法術等級`＋高魔力＋法傷＋施速**；法器追 **`+2 法術等級`＋高 ES＋高魔力＋回魔**；防具全換純高 ES 底材（頭 350+ ES、甲 700+ ES）帶 T1–T2 魔力＋智慧，配合 **永恆凝視 `The Everlasting Gaze`** 輕鬆 8,000+ ES。
 
 #### 階段 4：終局畢業期（T16＋攻城要塞王／終局 Boss｜高階鍛印 ＋ Bloodvials 血瓶）
 * **生存底線：** 有效血盾池 **10,000+ ES**（或極限 Recoup 永動）、滿 75% 混抗／CI、全 6 連 20/20 寶石＋滿珠寶孔。
