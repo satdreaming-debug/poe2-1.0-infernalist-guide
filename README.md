@@ -1,4 +1,4 @@
-# 🔥 Path of Exile 2 (1.0) 煉獄使者 Infernalist 開荒全攻略
+# 🔥 Path of Exile 2 (1.0) 獄火師（Infernalist）PS5 官方繁中開荒全攻略
 
 > **適用版本：** Path of Exile 2 Version **1.0.0 — Conquerors of Wraeclast（瓦爾克拉斯征服者）**
 > **開服時間：** 2026-12-11 11:00 AM PST（**香港／台灣時間 2026-12-12 凌晨 3:00 UTC+8**）
@@ -76,13 +76,13 @@
   3. `Vassal of K'Tash`（三昇，招出惡魔大法師幫手甩輔助法術）
   4. `Infernal Covenant (K'Tash)`（強化全團召喚物）*或* `Beidat's Will`（保留 33% 血量換巨量精魂塞更多骷髏）
 
-* **核心技能連線（中文＋英文對照）：**
-  * **主力清圖／打王（三揀一）：** 骷髏縱火者 `Skeletal Arsonists` *或* 骷髏狙擊手 `Skeletal Snipers`（Mobalytics 1.0 熱門開荒起手）*或* 骷髏冰霜法師 `Skeletal Frost Mages` — 串 **散射** `Scattershot` / **武術節奏** `Martial Tempo` / **狂噬（豢養狂熱）** `Feeding Frenzy` / **火焰灌注** `Fire Infusion`（冰法改冰霜灌注）
-  * **前排＋爆發：** 狂怒之靈 `Raging Spirits (SRS)` — 串 **狂噬** `Feeding Frenzy` / `Minion Instability`（後期可轉純直傷）
-  * **觸發火牆：** 烈焰之牆 `Flame Wall` — 串 **堡壘** `Fortress`（圓環圍牆）/ `Spell Cascade`
-  * **召喚大法師（Vassal of K'Tash）：** 鑲嵌 **易燃詛咒** `Flammability` + **挖掘** `Unearth`（造骨怪補兵）*或* 火焰曝露，完全自動化！
-  * **地獄犬群（Loyal Pack）：** 串 **元素軍隊** `Elemental Army`（降抗）／**肉盾** `Meat Shield`／**點燃擴散** `Ignite Proliferation`
-  * **增傷奉獻：** 苦痛奉獻 `Pain Offering` — 串 **持續時間延長** `Persistence` + `Font of Rage / Inspiration`
+* **核心技能連線（1.0 PS5 官方繁中名稱）：**
+  * **主力清圖／打王（三揀一）：** `骷髏縱火者召喚物`（Skeletal Arsonists）*或* `骷髏狙擊手召喚物`（Skeletal Snipers）*或* `骷髏冰霜法師`（Frost Mages） — 串 **`多重射擊 I`**（Multishot I） / **`疾速攻擊 I`**（Rapid Attacks I） / **`元素武裝 I`**（Elemental Armament I） / **`火焰同調`**（Fire Attunement） / **`豢養狂熱 I`**（Feeding Frenzy I）
+  * **前排＋爆發：** `憤怒狂靈`（Raging Spirits / SRS）— 串 **`豢養狂熱 I`** / `Minion Instability`（後期可轉純直傷）
+  * **觸發火牆：** `烈焰之牆`（Flame Wall）— 串 **`堡壘`**（圓環圍牆）/ `Spell Cascade`
+  * **降抗詛咒／自動炮台（Vassal of K'Tash）：** **`元素要害`**（Elemental Weakness，新版已整合降火／冰／電三抗！）+ **`屍術矢`**（Unearth，造骨怪補兵），三昇後直接鑲入惡魔大法師完全自動化！
+  * **地獄犬群（Loyal Pack）：** `召喚獄炎獵犬` — 串 **`元素軍隊`**（降抗）／**`肉盾 I`**／**`點燃 I`**（或點燃擴散）
+  * **增傷奉獻：** `劇痛獻祭`（Pain Offering）— 串 **`延長持續時間 I`**（Prolonged Duration I）+ `Font of Rage` / **`效率 I`**
 
 * **實戰操作循環：**
   1. 見怪即落 **`Flame Wall`**（同時自動叫出滿頭 SRS 並幫骷髏投射物附加點火傷）。
@@ -101,12 +101,12 @@
   3. `Altered Flesh`（20% 冰／電傷轉火傷、20% 物理轉混沌，大幅減輕暴斃風險）
   4. `Beidat's Hand`（33% 血換海量 ES，配合 ES Recoup 撐住高層數）
 
-* **核心技能連線：**
-  * **核心變身：** `Demon Form` — 串 `Second Wind` / `Ingenuity`（減冷卻，萬一斷層即刻再開）
-  * **控場鋪地：** `Entangle`（纏繞藤蔓）— 串 `Magnified Effect`（範圍）/ `Persistence`（持續時間）/ `Arcane Tempo`（施法速度）
-  * **主力爆破：** `Thrashing Vines`（鞭笞藤蔓）— 串 `Unleash`（釋放）/ `Concentrated Effect`（打王換）/ `Controlled Destruction`（1.0 暴擊大砍，改行純法傷＋高層數倍增最穩！）
-  * **單體打王補強（Mobalytics FunkehChicken 推薦）：** `Bonestorm`（骨刺風暴）— 配合高層 Demonflame 施法速度，專門針對多階段單體 Boss 灌爆傷！
-  * **生存輔助：** `Grim Feast`（收集殘片補 ES）/ `Vitality`（固定回血）/ `Temporal Chains`（減速怪物保命）
+* **核心技能連線（1.0 PS5 官方繁中名稱）：**
+  * **核心變身：** `惡魔形態`（Demon Form）— 串 `恢復／二次蓄能` / `獨創`（減冷卻，萬一斷層即刻再開）
+  * **控場鋪地：** `纏繞藤蔓`（Entangle）— 串 **`擴大範圍 I`** / **`延長持續時間 I`** / **`疾速施法 I`**（Rapid Casting I）
+  * **主力爆破：** `鞭笞藤蔓`（Thrashing Vines）— 串 **`釋放`**（Unleash）/ **`集中範圍`**（打王換）/ **`精準破壞`**（Controlled Destruction）
+  * **單體打王補強（Mobalytics FunkehChicken 推薦）：** `骨刺風暴`（Bonestorm）— 配合高層 Demonflame 施法速度，專門針對多階段單體 Boss 灌爆傷！
+  * **生存輔助：** **`冷酷之宴`**（Grim Feast，收集殘片補 ES）/ `活力`（Vitality）/ **`時空鎖鏈`**（Temporal Chains）
 
 * **實戰操作循環 & 續航核心：**
   1. 開 **`Demon Form`** 開始疊 Demonflame 層數（每層加大量 More 法術傷害同施法速度）。
@@ -125,13 +125,13 @@
   3. `Covenant of Beidat`（配少量便宜骷髏／Unearth 骨怪，一鍵獻祭換法傷＋**擊殺回魔**，完美維持 High Mana！）
   4. `Altered Flesh`（穩健防禦）*或* `Beidat's Hand`（再壓 33% 血轉 ES，走雙保留高 ES 低血流）
 
-* **核心技能連線：**
+* **核心技能連線（1.0 PS5 官方繁中名稱）：**
   * **主力輸出（二選一）：**
-    * `Ember Fusillade`（餘燼齊射）— 串 `Unleash` / `Wildshards` / `Fire Penetration` / `Inspiration`（必串降魔耗，保住 High Mana 雙倍增傷！）
-    * `Fireball`（火球）*或* `Arc / Spark`（靠新版 Pyromantic Pact 附帶巨量點火傷）— 串 `Scattershot` / `Arcane Tempo` / `Inspiration`
-  * **輔助破防：** `Solar Orb`（烈日寶珠，掛火曝露）+ `Flammability`（降火抗）
-  * **獻祭燃料（若點 Covenant of Beidat）：** `Unearth`（隨手造骨魔畀契約獻祭）
-  * **精魂光環：** `Archmage`（如精魂與回魔夠撐）/ `Clarity`（回魔必開！）/ `Grim Feast`
+    * `餘燼齊射`（Ember Fusillade）— 串 **`釋放`** / `狂野碎片` / **`火焰穿透`** / **`效率 I`**（Efficiency I，必串降魔耗保住 High Mana 雙倍增傷！）
+    * `火球`（Fireball）*或* `電弧 / 電球`（靠新版烈焰契約附帶巨量點火傷）— 串 **`多重射擊 I`** / **`疾速施法 I`** / **`效率 I`**
+  * **輔助破防：** `烈日寶珠`（Solar Orb，掛火曝露）+ **`元素要害`**（Elemental Weakness，降三元素抗）
+  * **獻祭燃料（若點貝達特契約）：** **`屍術矢`**（Unearth，隨手造骨魔畀契約獻祭）
+  * **精魂光環：** `Archmage`（如精魂與回魔夠撐）/ `清晰`（Clarity，回魔必開！）/ **`冷酷之宴`**（Grim Feast）
 
 * **實戰操作循環：**
   1. **黃金法則：死守 High Mana 區間！** 魔力低過高魔力門檻傷害直接少一半，所以唔好按死法術唔放手，要配合節奏停頓或飲魔藥。
