@@ -2,7 +2,7 @@
 
 > **適用版本：** Path of Exile 2 Version **1.0.0 — Conquerors of Wraeclast（瓦爾克拉斯征服者）**
 > **開服時間：** 2026-12-11 11:00 AM PST（**香港／台灣時間 2026-12-12 凌晨 3:00 UTC+8**）
-> **主要追蹤來源：** [Mobalytics PoE 2](https://mobalytics.gg/poe-2)（[Infernalist Builds Hub](https://mobalytics.gg/poe-2/builds/infernalist)）｜**最後同步：** 2026-12-11
+> **主要追蹤來源：** [Mobalytics PoE 2](https://mobalytics.gg/poe-2)（[Infernalist Builds Hub](https://mobalytics.gg/poe-2/builds/infernalist)）＋ [Maxroll PoE 2](https://maxroll.gg/poe2)｜**最後同步：** 2026-12-13
 > **互動網頁版（GitHub Pages）：** 直接打開 `index.html`（零外部依賴，支援深淺色切換、自動儲檔 Act 1–6 Checklist 同商人 Regex 一鍵複製！）
 
 ---
@@ -57,13 +57,10 @@
 
 ## 2. 三大開荒流派：技能連線、昇華順序與操作循環
 
-> 💡 **1.0 大環境 & Mobalytics 1.0 即時風向（2026-12-11 同步）：**
-> * **Mobalytics 1.0 開荒評價：** 煉獄使者（Infernalist）於 *Conquerors of Wraeclast* 開荒榜位列 **A-Tier**（劇情開荒極穩、終局上限優秀）。
-> * **Mobalytics 熱門變體補充：**
->   * **惡魔形態植物流（FunkehChicken）：** 除咗 `Entangle` + `Thrashing Vines` 清圖，單體打王強烈推薦補串 **`Bonestorm（骨刺風暴）`** 補爆發！
->   * **純召喚軍團（GL1TCH3D / AaronActionRPG）：** 除咗縱火骷髏／冰法，**`Skeletal Snipers（骷髏狙擊手）`** 亦係 1.0 Mobalytics 熱門開荒起手之一。
->   * **其他進階變體：** **`Beira's Anguish` 正義之火（Righteous Fire）燃燒流**（刷密集圖極爽），以及終局高造價 **`Auto Spark CoA Comet`**（kingkongor）。
-> * 天賦樹上幾乎所有通用「增加暴擊率」同 CoC 都被大砍，開荒優先行召喚、魔力直傷或無上限惡魔形態。
+> 💡 **1.0 大環境 & Mobalytics × Maxroll 雙網即時分析（2026-12-13 同步）：**
+> * **Mobalytics 1.0 觀點：** 獄火師（Infernalist）開荒榜 **A-Tier**；主打 **惡魔植物流＋`骨刺風暴`打王**（FunkehChicken）、**`骷髏狙擊手`／縱火者起手**（GL1TCH3D / AaronActionRPG），進階變體包括 **`Beira's Anguish` 正義之火（RF）** 與終局高造價 **`Auto Spark CoA Comet`**（kingkongor）。
+> * **Maxroll 1.0 觀點（Helm Breaker 召喚軍團攻略）：** 特別推薦開荒期優先搵兩件超高性價比召喚傳奇——**`晨曦之擁`（Enfolding Dawn，+100 精魂＋全抗）** 同 **`烏爾之骨`（Bones of Ullr，不死生物保留效用 +20–30%）**；終局軍團則強烈推薦轉型 **`瓦爾衛兵`（Vaal Guard）幽魂** 或 **`骷髏掠奪者`（Skeletal Reaver）** 吃滿 1.0 `Undead` 標籤紅利！
+> * **雙網共識：** 1.0 暴擊天賦大砍，開荒一律優先行純召喚軍團（PS5 手把最舒服）、魔力直傷或無上限惡魔形態。
 
 ---
 
@@ -293,7 +290,7 @@
 
 #### 階段 2：初入異界期（白～黃圖 T1–T10｜低預算 1–20 Exalted ＋ 初階緋紅鐵 ilvl ≤ 64）
 * **生存底線：** 滿三元素抗 75%、混沌抗 **≥ 0%**、有效血盾池 **3,000+**；善用攻城寶庫跌嘅初階鍛印鎖神詞！
-* **純召喚：** **`+3～+4 召喚等級`** ＋ `%精魂` 黃權杖（或過渡用 **壕溝之音 `Trenchtimbre`** 鎚）；防禦神衣 **鬧鬼 殘破長袍 `Ghostwrithe`**（轉血為海量 ES＋混抗，前期極平又硬）或 **橡誓者 `Oaksworn`** 盾牌。
+* **純召喚：** **`+3～+4 召喚等級`** ＋ `%精魂` 黃權杖（或過渡用 **壕溝之音 `Trenchtimbre`** 鎚）；Maxroll 強推開荒神傳奇 **晨曦之擁 `Enfolding Dawn`**（+100 精魂＋全抗）或防禦神衣 **鬧鬼 殘破長袍 `Ghostwrithe`**（轉血為海量 ES＋混抗）、**烏爾之骨 `Bones of Ullr`**（不死生物精魂保留效用 +20–30%，多塞幾隻兵！）、**橡誓者 `Oaksworn`** 盾牌。
 * **惡魔植物：** 過渡用 **鬧鬼 `Ghostwrithe`** 秒撐 ES，或高 ES＋秒回黃甲；戒指優先補秒回、血量、三抗。
 * **烈焰契約：** 核心神項鍊 **永恆凝視 `The Everlasting Gaze`**（大量魔力＋回魔＋強化 ES 防禦）；配 **`+3～+4 火焰／法術等級`** ＋ 高魔力法杖。
 
@@ -307,7 +304,7 @@
 * **生存底線：** 有效血盾池 **10,000+ ES**（或極限 Recoup 永動）、滿 75% 混抗／CI、全 6 連 20/20 寶石＋滿珠寶孔。
 * **1.0 終局做裝公式：** 用高階 **Forgemark（緋紅鐵／猩紅皮革／朱紅黃金）** 破裂鎖定 T1 前綴（`+5 技能等級`、`T1 精魂%`、`T1 最大魔力`、`T1 ES%`），再刷陣營終局 **Bloodvials（血瓶，如武器用 *Bloodvial of Komaki*）** 換取專屬特效後綴！
 * **各流派畢業目標：**
-  * **純召喚：** `+5` 精魂光環權杖 ＋ `+3` 精魂項鍊 ＋ `+2` 高 ES 頭盔，全軍團無腦融化所有多階段王。
+  * **純召喚：** `+5` 精魂光環權杖 ＋ `+3` 精魂項鍊 ＋ `+2` 高 ES 頭盔，終局可按 Maxroll 攻略轉型 **瓦爾衛兵（Vaal Guard）幽魂** 或 **骷髏掠奪者（Skeletal Reaver）** 吃滿 `Undead` 加成無腦融王。
   * **惡魔植物：** 頂 roll **`Sacrosanctum`**（或極限高 ES＋Recoup 雙鎖詞黃甲）＋滿配 Recoup／法傷珠寶，穩定破百層 Demonflame 秒王。
   * **烈焰契約：** 5,000+ 最大魔力配極速回魔，全程 100% 覆蓋 **High Mana 雙倍火傷**，配頂級 **`The Everlasting Gaze`** 或 `+3` 魔力畢業黃項鍊一輪核爆收王。
 
