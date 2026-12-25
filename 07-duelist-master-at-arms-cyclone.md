@@ -151,6 +151,65 @@ Lvl 1–23 ──▶ Lvl 23–46 ──▶ Act 3–6 (Lvl 46–65) ──▶ Ear
 1. **Q：啟動裝（`綠獠牙`、`覆滅之兆`、`長卷`）開服太貴點算？**
    - A：唔使硬買！繼續用 **`浴血之刃 + 充能斬`** 已經可以無痛通關全六章兼刷初期異界存錢；或者先買 **1 把 `綠獠牙`**（雙持 2 把只係為咗手感 QoL）配 **`招架 (Parry)`** 過渡。
 2. **Q：打 T15+ 地圖容易俾金怪 2–3 下秒點算？**
-   - A：檢查 4 件事：① 第 3 昇華 **防禦架勢（生命偷取溢出）** 點咗未？② 血水有冇升到最新等級並著緊 `生皮腰帶`？③ 胸甲／頭盔有冇用護甲或護甲+ES 基底並全身撐生命？④ 千祈唔好仲照舊版點 `巨人之血` 扣血上限。
+   - A：對照作者嘅 **Endgame 生存門檻**：目標 **`3,000+ 基礎生命`（配 3 昇生命偷取溢出達 `4,500`）＋ `16,000+ 護甲`**。檢查 4 件事：① 第 3 昇 **防禦架勢（生命偷取溢出）** 點咗未？② 戒指或武器有冇至少一條 **生命偷取 (`Life Leech`)**？③ 血水有冇升到最新等級並換上 `血之代價 (Blood Price)`？④ 千祈唔好仲照舊版點 `巨人之血` 扣血上限。
 3. **Q：12/12 – 12/24 作者主要更新重點？**
    - `12/12` 新增天賦與能量球機制；`12/13` 棄元素轉純物理終局；`12/16` 移除巨人之血加坦度；`12/18` 新增全螢幕終局版；`12/19` 新增做劍指南；`12/22` 新增 Speed（無珠寶 / 頂配版）；`12/24` **1.0.1 大 Buff 實裝，加入蝙蝠魔偶 (`Bat Idol`) 黑科技！**
+
+---
+
+## 九、進階終局完全體：`Endgame` → `Late Endgame (Full Screen · 5 秒仲裁者)`
+
+以下內容整理自進階攻略版本（`Endgame` 與 `Late Endgame Full Screen`），當你喺 Early Endgame 存夠通貨後，照呢套升級即可實現 **單鍵血池清圖＋5 秒秒殺仲裁者 (Arbiter)＋16k+ 護甲高坦度**！
+
+### 1. 進階兩大必學黑科技
+- **🩸 單鍵清圖黑科技（唔使等蝙蝠魔偶都做到！）**：
+  - 幫 **`鮮血之捷 (Herald of Blood)`** 串上 **`瑟薇拉的虔誠 (Sevira's Devotion)`**！
+  - 刷圖時 `瑟薇拉的虔誠` 會令怪物爆炸後**自動喺地下留下鮮血池 (Blood Pools)**，你用 `旋風斬` 滾過血池就自動獲得 **血腥姿態 (Blood Stance)** 強化，**全程單鍵轉圖**！`綠獠牙` 雙姿態連招（`無畏突刺 → 角鬥士之威 → 旋風斬`）**只需喺打王先按**！
+- **💎 點解技能欄塞滿 `劍刃斬 (Sword Slash)`、`招架 (Parry)` 等唔會按嘅技能？**
+  - 因為天賦點咗 **`寶石狂熱者 (Gem Enthusiast)`**！插滿唔同顏色（紅／綠／藍）輔助寶石喺副技能格度，係為咗白嫖 `Gem Enthusiast` 嘅大量全域詞綴加成，**實戰唔需要按佢哋**！
+
+### 2. 進階昇華調整（由 Early Endgame 轉 Endgame / Late Endgame）
+| 試煉 | Early Endgame (70+) | 進階 Endgame / Late Endgame 調整 | 轉型原因 |
+| :---: | :--- | :--- | :--- |
+| **1 昇** (`多重大師`) | `武器專精：堅定` (Determination) | ▶ 改為 **`武器專精：信念` (`Weapon Mastery: Conviction`)** [Set 1] | 終局傷害上限更高 |
+| **2 昇** (`成長歲月`) | `競技場之血` (Blood of the Arena) | 維持 **`競技場之血`** | 失血＋偷血核心不變 |
+| **3 昇** (`防禦架勢`) | `生命偷取溢出` (Life Leech Overflow) | 維持 **`生命偷取溢出`** | 3,000 血溢出到 4,500 血嘅生存保障 |
+| **4 昇** (`戰鬥傳統`) | `瓦爾神器` (Vaal Artifacts) | ▶ 改為 **`卡魯結界` (`Karui Ward`)** | 拎 **+200 最大生命** ＋ **結界＋藥劑防禦聯動**（註：額外傷害對旋風斬無效，純為生命與結界坦度） |
+
+### 3. 進階終局核心傳奇裝、詞綴與珠寶
+- **達標坦度面板**：**`3,000 基礎生命`（溢出 `4,500`）＋ `16,000+ 護甲`**。
+- **核心終局傳奇**：
+  - **頭盔 — `血之代價 (Blood Price)`**（1.0 重製神裝！自帶 **`祭血術 Blood Magic`** 徹底解決魔力消耗、+180–220 生命、+80–100% 護甲、耗血轉附加物理傷、範圍內敵人保留 10% 血）。
+  - **戒指 — `貝雷克的冰與雷之曲 (Berek's Grip)`**（脫掉 `覆滅之兆` 換高移速稀有鞋後，靠呢隻戒指繼續提供**感電地面**！⚠️ 作者實測 **`馴服 (The Taming)`** 目前太貴、增傷唔值投資，唔建議買）。
+  - **腰帶 — `瑞斯拉薩之纏 (Ryslatha's Coil)`**（終局極致物理增傷腰帶）。
+  - **Set 3 副手**：只需 **1 把 `綠獠牙 (Greentusk)`** 配任意單手劍即可啟動（2 把純為 QoL）。
+- **進階稀有詞綴優先級更新**：
+  - **雙手劍**：**`+近戰技能等級 > 任何物理傷害 > 攻擊速度`**（終局 `+Melee Skills` 排第一！）
+  - **手套**：**`+近戰技能等級 > 物理點傷 > 攻擊速度 > 生命 > 抗性`**
+  - **戒指**：`物理傷害 > 生命 > 生命偷取 (Life Leech) > 抗性`（⚠️ **戒指或武器必須至少有一條生命偷取！**）
+  - **胸甲**：純護甲基底＋高生命＋抗性；**鞋子**：移動速度 > 生命 > 抗性（1.0.1 後期插 `蝙蝠魔偶`）。
+- **Late Endgame 珠寶配置**：
+  - **稀有珠寶**：`近戰傷害 (Melee Dmg)` · `劍類傷害 (Sword Dmg)` · `最大盛怒 (Max Rage)` · `近戰擊中獲得盛怒 (Rage on melee hit)`
+  - **傳奇珠寶 ①**：**`蒼白君主的號令 (Pale Sovereign's Demand)`** — 指定 `Moderate Enhancement`
+  - **傳奇珠寶 ②**：**`信仰稜鏡 (Prism of Belief)`** — 指定 **`旋風斬 (Cyclone)`**
+
+### 4. 進階兩階段技能寶石連線對照
+
+#### A. `Endgame 成型版`（精魂 60｜力 60 · 敏 50 · 智 10｜天賦 `Main 7 · Set1 3 · Set2 30 · Set3 3`）
+1. **`旋風斬 (Cyclone)`** `[Set 1]`：`沉重揮擊 (Heavy Swing)` · `萌發 II (Burgeon II)` · `近身戰 II (Close Combat II)` · `重擊 (Heft)` · `梅德偉的殞落 (Medved's Felling)` *(買唔起可用 `疾速攻擊 II` 平替)*
+2. **`角鬥士之威 (Gladiator's Prowess)`** `[Set 3 ONLY]`：`烏魯克的熔鑄 (Uruk's Smelting)` · `腐蝕沙塵 (Eroding Sands)` · `先祖優勢 (Ancestral Advantage)` · `疾速攻擊 II (Rapid Attacks II)`
+3. **`無畏突刺 (Engage)`** `[Set 3 ONLY]`：`疾速攻擊 II (Rapid Attacks II)` · `盛怒 II (Rage II)` · `先祖怒嚎 II (Ancestral Call II)`
+4. **`狂戰 (Berserk)`** `[精魂 30]`：`活力 II (Vitality II)` · `食人 I (Cannibalism I)`
+5. **`鮮血之捷 (Herald of Blood)`** `[精魂 30]`：`增幅光環 II (Magnified Area II)` · **`瑟薇拉的虔誠 (Sevira's Devotion)`** · `生命偷取 III (Life Leech III)`
+6. **`威嚇 (Intimidate)`** `[按需爆發]`：`孜孜不倦 (Tireless)` · `冷卻恢復 II (Cooldown Recovery II)` *(可補 `二次呼吸 I Second Wind I`)*
+7. **觸發 `Gem Enthusiast` 塞色技能**：`劍刃斬 (Sword Slash)`（`疾速攻擊 I` · `近身戰 I` · `穿刺利刃 I` · `疾風刀刃`）＋ `招架 (Parry)`（`疾速攻擊 I` · `機動性`）
+
+#### B. `Late Endgame (Full Screen · 5 秒仲裁者)`（精魂 60｜力 80 · 敏 30 · 智 10｜天賦 `Main 4 · Set1 7 · Set2 30 · Set3 7`）
+1. **`旋風斬 (Cyclone)` Lv 20** `[Set 1]`：`萌發 II (Burgeon II)` · `沉重揮擊 (Heavy Swing)` · `梅德偉的殞落 (Medved's Felling)` · `重擊 (Heft)` · **`沃拉娜的圍攻 (Vorana's Siege)`** *(平替：`疾速攻擊 II`)*
+2. **`無畏突刺 (Engage)` Lv 15** `[Set 3 ONLY]`：`疾速攻擊 II (Rapid Attacks II)` · **`盛怒 III (Rage III)`** · `先祖怒嚎 II (Ancestral Call II)` · **`充能滿盈 II (Charge Profusion II)`** · `癱瘓 (Maim)`
+3. **`狂戰 (Berserk)` Lv 16** `[精魂 30]`：`活力 II (Vitality II)` · `食人 I (Cannibalism I)`
+4. **`角鬥士之威 (Gladiator's Prowess)` Lv 14** `[Set 3 ONLY]`：`烏魯克的熔鑄 (Uruk's Smelting)` · `腐蝕沙塵 (Eroding Sands)` · `先祖優勢 (Ancestral Advantage)` · `疾速攻擊 II (Rapid Attacks II)` · **`盛怒 III (Rage III)`**
+5. **`鮮血之捷 (Herald of Blood)` Lv 19** `[精魂 30]`：`增幅光環 II (Magnified Area II)` · `生命偷取 III (Life Leech III)` · **`瑟薇拉的虔誠 (Sevira's Devotion)`** · `癱瘓 (Maim)` · `暈眩 II (Stun II)`
+6. **`威嚇 (Intimidate)` Lv 3** `[爆發戰吼]`：`孜孜不倦 (Tireless)` · `冷卻恢復 II (Cooldown Recovery II)` · **`迴響戰吼 (Echoing Cry)`** · **`殘暴 II (Brutality II)`**
+7. **輔助與昇華格**：`招架 (Parry)` Lv 1 ＋ `競技場之血 (Blood of the Arena)` Lv 20（其餘依 `Gem Enthusiast` 補色）。
+

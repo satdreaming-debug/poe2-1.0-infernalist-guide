@@ -449,11 +449,12 @@
 
       <div class="card stack-sm">
         <div class="row">
-          <h2>🎮 三階段實戰連招與轉型流程（點擊切換）</h2>
+          <h2>🎮 四階段實戰連招與進階轉型流程（點擊切換）</h2>
           <div class="badges">
-            <button class="btn btn-sm dstage-pill" data-dstage="early_endgame" aria-pressed="true">🌀 異界成型 70+：雙武器組旋風斬</button>
-            <button class="btn btn-sm dstage-pill" data-dstage="campaign" aria-pressed="false">🌱 開荒章節：浴血之刃＋充能斬</button>
-            <button class="btn btn-sm dstage-pill" data-dstage="bat_idol" aria-pressed="false">🦇 1.0.1 終局：蝙蝠魔偶單鍵流</button>
+            <button class="btn btn-sm dstage-pill" data-dstage="campaign" aria-pressed="false">🌱 開荒：浴血＋充能斬</button>
+            <button class="btn btn-sm dstage-pill" data-dstage="early_endgame" aria-pressed="false">🌀 Early Endgame 70+</button>
+            <button class="btn btn-sm dstage-pill" data-dstage="late_fullscreen" aria-pressed="true">👑 Endgame / 全螢幕 5秒仲裁者</button>
+            <button class="btn btn-sm dstage-pill" data-dstage="bat_idol" aria-pressed="false">🦇 1.0.1 蝙蝠魔偶 Speed</button>
           </div>
         </div>
         <div id="duelist-stage-detail"></div>
@@ -466,16 +467,16 @@
         </div>
         <div class="grid-2 small">
           <div class="subcard stack-sm">
-            <div class="row"><strong style="color:var(--error);">🔴 Weapon Set 1（主戰輸出組 · 天賦紅線）</strong><span class="badge tag-removed">10 / 30 點</span></div>
+            <div class="row"><strong style="color:var(--error);">🔴 Weapon Set 1（主戰輸出組 · 天賦紅線）</strong><span class="badge tag-removed">70+: 10點｜終局: 3–7點</span></div>
             <div><strong>裝備武器：</strong>最高物理 DPS <strong>雙手劍</strong>（過渡可用傳奇 <code>長卷 Hiltless</code>）</div>
             <div><strong>鎖定技能（Set 1 ONLY）：</strong><code>旋風斬 (Cyclone)</code>、<code>威嚇 (Intimidate)</code>、<code>充能斬</code> 及其他所有技能。</div>
             <div class="muted">紅線天賦專點純傷害提升；按旋風斬時角色會自動切返呢把大劍輸出！</div>
           </div>
           <div class="subcard stack-sm">
-            <div class="row"><strong style="color:#38bdf8;">🔵 Weapon Set 3（雙持姿態組 · 天賦藍線）</strong><span class="badge tag-set3">17 / 30 點</span></div>
-            <div><strong>裝備武器：</strong><strong>雙持 <code>綠獠牙 (Greentusk)</code> × 2</strong>（預算緊先用 1 把綠獠牙＋1 把稀有單手劍）</div>
+            <div class="row"><strong style="color:#38bdf8;">🔵 Weapon Set 3（雙持姿態組 · 天賦藍線）</strong><span class="badge tag-set3">70+: 17點｜終局: 3–7點</span></div>
+            <div><strong>裝備武器：</strong><strong>雙持 <code>綠獠牙 (Greentusk)</code> × 1–2</strong>（進階版只需 <strong>1 把綠獠牙</strong>＋1 把單手劍即可運作！）</div>
             <div><strong>鎖定技能（Set 3 ONLY）：</strong><code>無畏突刺 (Engage)</code> ＋ <code>角鬥士之威 (Gladiator's Prowess)</code>。</div>
-            <div class="muted">藍線天賦專點「招架效果」大幅放大打王爆發；按這兩招自動切雙劍入<strong>血腥＋沙戮雙姿態</strong>！</div>
+            <div class="muted">藍線天賦專點「招架效果」放大打王爆發；終局配 <code>瑟薇拉的虔誠</code> 後，平時刷圖單鍵轉，<strong>打王先按 Set 3 雙姿態</strong>！</div>
           </div>
         </div>
       </div>
@@ -496,62 +497,73 @@
       <div class="card stack-sm">
         <div class="row divider">
           <div>
-            <h2>💎 Early Endgame (70+) 完整 7 組技能寶石與輔助連線</h2>
-            <p class="small muted" style="margin:2px 0 0;">繁中官方譯名 (PoE2DB) ＋ 英文原名對照；留意每粒技能嘅武器組鎖定標籤！</p>
+            <h2>💎 技能寶石與輔助連線（三階段進階切換）</h2>
+            <p class="small muted" style="margin:2px 0 0;">點擊切換 Early Endgame → Endgame → Late Endgame (Full Screen) 完整配置；繁中 PoE2DB＋英文對照！</p>
           </div>
-          <div class="badges mono small">
-            <span class="badge" style="background:var(--surface); border:1px solid var(--card-border);">精魂需求：<strong>60 Spirit</strong>（鮮血之捷 30 + 狂戰 30）</span>
-            <span class="badge" style="background:var(--surface); border:1px solid var(--card-border);">屬性：<strong>力 50 · 敏 20 · 智 15</strong></span>
+          <div class="badges">
+            <button class="btn btn-sm dgem-pill" data-dgem="early" aria-pressed="false">🌱 Early Endgame (70+)</button>
+            <button class="btn btn-sm dgem-pill" data-dgem="endgame" aria-pressed="false">⚔️ Endgame 成型</button>
+            <button class="btn btn-sm dgem-pill" data-dgem="late" aria-pressed="true">👑 Late Endgame (Full Screen)</button>
           </div>
         </div>
+        <div id="duelist-gems-meta" class="badges mono small"></div>
         <div id="duelist-gems-grid" class="grid-2"></div>
+        <div id="duelist-gems-notes" class="subcard stack-sm small"></div>
       </div>
     </section>
 
     <section id="tab-duelist-asc" class="tab-panel hidden stack">
       <div class="card stack-sm">
         <div class="row divider">
-          <h2>🏛️ 萬兵之王／萬兵之主 (Master at Arms) 4 試煉昇華順序</h2>
-          <span class="badge tag-new">打擊爆發 ＋ 吸血溢出坦度</span>
+          <div>
+            <h2>🏛️ 萬兵之王／萬兵之主 (Master at Arms) 4 試煉昇華（含終局進階轉型）</h2>
+            <p class="small muted" style="margin:2px 0 0;">注意：進入 Endgame / Late Endgame 後，<strong>1 昇轉「信念 Conviction」</strong>、<strong>4 昇轉「卡魯結界 Karui Ward」</strong>！</p>
+          </div>
+          <span class="badge tag-new">3k/4.5k 溢出生命 ＋ 16k+ 護甲</span>
         </div>
         <div id="duelist-asc-grid" class="grid-2"></div>
       </div>
 
       <div class="grid-2">
         <div class="card stack-sm">
-          <h3 class="divider">🌳 天賦樹走法與版本關鍵變動</h3>
-          <div class="subcard small">
-            <strong>點數分配概覽（Early Endgame 70+）</strong>
-            <p class="muted" style="margin:4px 0 0;"><code>Main 主幹: 4/123</code> · <strong style="color:var(--error);">Set 1 紅線: 10/30</strong>（全點傷害）· <code>Set 2: 30/30</code> · <strong style="color:#38bdf8;">Set 3 藍線: 17/30</strong>（全點招架效果放大王戰 DPS）。</p>
+          <h3 class="divider">🌳 雙天賦樹分配與版本關鍵變動</h3>
+          <div class="subcard small stack-sm">
+            <strong>三階段雙武器組點數分配對照</strong>
+            <div class="muted">• <strong>Early Endgame (70+)</strong>：<code>Main 4/123</code> · <strong style="color:var(--error);">Set1 紅 10/30</strong> · <code>Set2 30/30</code> · <strong style="color:#38bdf8;">Set3 藍 17/30</strong></div>
+            <div class="muted">• <strong>Endgame 成型</strong>：<code>Main 7/123</code> · <strong style="color:var(--error);">Set1 紅 3/30</strong> · <code>Set2 30/30</code> · <strong style="color:#38bdf8;">Set3 藍 3/30</strong></div>
+            <div class="muted">• <strong>Late Endgame (Full Screen)</strong>：<code>Main 4/123</code> · <strong style="color:var(--error);">Set1 紅 7/30</strong> · <code>Set2 30/30</code> · <strong style="color:#38bdf8;">Set3 藍 7/30</strong></div>
           </div>
           <div class="subcard small">
-            <strong style="color:var(--warning);">⚠️ 12/13 & 12/16 重大路線轉向</strong>
-            <p class="muted" style="margin:4px 0 0;">終局已經<strong>棄用純元素路線改行純物理主體</strong>，並且<strong>正式移除巨人之血 (Giant's Blood)</strong> 以換取更高生存坦度！千祈唔好照舊版點巨人之血。</p>
+            <strong style="color:var(--warning);">⚠️ 點解正式移除「巨人之血 (Giant's Blood)」？</strong>
+            <p class="muted" style="margin:4px 0 0;">巨人之血需要極特定雙手劍先有提升，但會大幅扣低生命上限；而家純物理傷害已經足夠（5 秒秒仲裁者），把<strong>生命撐到 3,000（溢出 4,500）＋ 16,000+ 護甲</strong>遠比硬追面板傷害實際！</p>
           </div>
           <div class="subcard small">
             <strong style="color:var(--success);">📅 作者更新日誌摘要 (12/12 – 12/24)</strong>
             <ul class="muted">
-              <li><strong>12/12</strong>：更新 1.0 新天賦樹與能量球機制。</li>
-              <li><strong>12/13</strong>：由元素轉純物理終局。</li>
-              <li><strong>12/16</strong>：移除巨人之血，強化生存坦度。</li>
-              <li><strong>12/18–22</strong>：新增全螢幕終局版、做劍指南、Speed 版。</li>
+              <li><strong>12/12–13</strong>：更新 1.0 新天賦樹與能量球機制；由元素轉純物理終局。</li>
+              <li><strong>12/16</strong>：移除巨人之血，全面強化坦度。</li>
+              <li><strong>12/18–22</strong>：新增全螢幕終局版 (5s Arbiter)、做劍指南、Speed 版。</li>
               <li><strong>12/24 (1.0.1)</strong>：旋風斬大 Buff ＋ 蝙蝠魔偶 (Bat Idol) 單鍵黑科技！</li>
             </ul>
           </div>
         </div>
         <div class="card stack-sm">
-          <h3 class="divider">❓ 常見 Q&A 與 T15 避坑檢查</h3>
+          <h3 class="divider">❓ 進階 Q&A 與 T15+ 生存達標檢查</h3>
           <div class="subcard small">
-            <strong style="color:var(--primary);">Q1：點解前期旋風斬感覺好弱？</strong>
-            <p class="muted" style="margin:4px 0 0;">1.0 開服前 GGG 曾暗砍旋風斬低階傷害，必須靠「Set 3 雙持綠獠牙入雙姿態 ＋ 覆滅之兆感電地面」先會發力；未齊裝前請堅持用 <code>浴血之刃＋充能斬</code> 過完章節。</p>
+            <strong style="color:var(--primary);">Q1：點解 Endgame / 全螢幕唔使再成日切綠獠牙清圖？</strong>
+            <p class="muted" style="margin:4px 0 0;">靠 <code>鮮血之捷</code> 串 <strong><code>瑟薇拉的虔誠 (Sevira's Devotion)</code></strong>！引爆怪物會自動留血池，旋風斬踩過即觸發血腥姿態，<strong>平時刷圖單鍵轉，打王先按 Set 3 綠獠牙連招</strong>！</p>
           </div>
           <div class="subcard small">
-            <strong style="color:var(--primary);">Q2：綠獠牙 / 覆滅之兆太貴買唔起點算？</strong>
-            <p class="muted" style="margin:4px 0 0;">平價解法：① 繼續用 <code>充能斬</code> 農通貨；② 買把 <code>長卷 (Hiltless)</code> 過渡；③ 只買 <strong>1 把綠獠牙</strong>（2 把只係手感 QoL）配合 <code>招架 (Parry)</code> 一樣打到。</p>
+            <strong style="color:var(--primary);">Q2：點解技能欄塞滿 <code>劍刃斬</code>、<code>招架</code> 同大量彩色輔助？</strong>
+            <p class="muted" style="margin:4px 0 0;">全為觸發天賦 <strong><code>寶石狂熱者 (Gem Enthusiast)</code></strong>！塞滿唔同顏色（紅/綠/藍）輔助寶石喺唔會按嘅技能格即可白嫖巨量增益。</p>
           </div>
           <div class="subcard small">
-            <strong style="color:var(--error);">Q3：入 T15+ 覺得脆、俾金怪 2–3 下秒？</strong>
-            <p class="muted" style="margin:4px 0 0;">必查：① 3 昇 <strong>防禦架勢（生命偷取溢出）</strong>點咗未？② 血水有冇跟等級換最新兼著 <code>生皮腰帶</code>？③ 全身裝備有冇出最大生命＋護甲基底？④ 打怪前記得用 <code>無畏突刺</code>（盛怒 I）起手疊怒！</p>
+            <strong style="color:var(--primary);">Q3：<code>梅德偉的殞落 (Medved's Felling)</code> 太貴點算？</strong>
+            <p class="muted" style="margin:4px 0 0;">作者明言<strong>非必須</strong>！買唔起直接用 <code>疾速攻擊 II (Rapid Attacks II)</code> 或 <code>沉重揮擊 (Heavy Swing)</code> 替代。</p>
+          </div>
+          <div class="subcard small">
+            <strong style="color:var(--error);">Q4：入 T15+ 覺得脆點算？</strong>
+            <p class="muted" style="margin:4px 0 0;">對照達標線：<strong>3,000 基礎血（4,500 溢出）＋ 16,000+ 護甲</strong>！確認：① 3 昇偷血溢出＋4 昇 <code>卡魯結界</code>（+200 血）；② 戒指或武器有 <strong>生命偷取 (Life Leech)</strong>；③ 戴上 <code>血之代價</code> 解決魔力同撐高血護甲。</p>
           </div>
         </div>
       </div>
@@ -571,17 +583,25 @@
 
       <div class="card stack-sm">
         <div class="row divider">
-          <h2>🛡️ 全部位裝備基底、核心傳奇與稀有詞綴優先順序</h2>
-          <span class="small muted">前期一律優先 <strong>物理傷害</strong>，元素傷只推閃電</span>
+          <h2>👑 Endgame / Late Endgame 進階畢業傳奇裝 & 珠寶配置</h2>
+          <span class="badge tag-rework">目標：3,000 血 (4,500 溢出) ＋ 16k+ 護甲</span>
+        </div>
+        <div id="duelist-endgame-uniques" class="grid-2"></div>
+      </div>
+
+      <div class="card stack-sm">
+        <div class="row divider">
+          <h2>🛡️ 全部位稀有裝備基底與詞綴優先順序（開荒 → 終局對照）</h2>
+          <span class="small muted">終局武器＆手套 <strong>+近戰技能等級</strong> 升上第一優先！</span>
         </div>
         <div id="duelist-gear-grid" class="grid-2"></div>
         <div class="subcard small">
-          <strong style="color:var(--primary);">📌 作者強調的 4 大裝備鐵律</strong>
+          <strong style="color:var(--primary);">📌 作者強調的裝備鐵律</strong>
           <ol class="muted">
-            <li><strong>永遠更新藥劑</strong>：血水／魔水一定要時刻跟上自己角色等級！</li>
-            <li><strong>防具基底優先護甲 / 護甲+能量護盾</strong>：前期坦度最直接來源。</li>
-            <li><strong>全身出滿最大生命</strong>：每個可以出生命詞綴嘅部位都要盡量有生命。</li>
-            <li><strong>武器只睇最高物理 DPS</strong>：雙手劍物傷越高，食元素地面／鮮血強化嘅收益越大。</li>
+            <li><strong>戒指或武器必須至少有一條「生命偷取 (Life Leech)」</strong>：配 3 昇吸血溢出先會硬！</li>
+            <li><strong>避坑提示</strong>：<code>馴服 (The Taming)</code> 戒指目前價格虛高且增傷唔值投資，直接唔使買！</li>
+            <li><strong>永遠更新藥劑</strong>：血水時刻跟上角色等級；胸甲純護甲基底衝 16k+ 護甲。</li>
+            <li><strong>雙手劍只睇最高物理 DPS＋近戰等級</strong>：靠感電/鮮血地面白嫖大量額外傷害。</li>
           </ol>
         </div>
       </div>
@@ -1068,19 +1088,6 @@
     // CLASS 2: DUELIST MASTER AT ARMS (萬兵之王) DATA & LOGIC
     // =======================================================
     const DUELIST_STAGES = {
-      early_endgame: {
-        title: "🌀 Early Endgame (70+)：雙武器組自動切換旋風斬（核心完全體起步）",
-        badge: "核心主力 · 本攻略重點",
-        badgeCls: "tag-rework",
-        req: "必備啟動裝：覆滅之兆 (Wake of Destruction) 鞋子 ＋ Weapon Set 3 雙持綠獠牙 (Greentusk) × 2（至少 1 把＋稀有劍）＋ Weapon Set 1 高物理 DPS 雙手劍。",
-        steps: [
-          "步驟 ①：按「無畏突刺 (Engage)」→ 角色自動切換至 Set 3 雙持綠獠牙，突刺消耗招架拿狂怒球，並靠盛怒 I 開始儲怒。",
-          "步驟 ②：立即按「角鬥士之威 (Gladiator's Prowess)」→ 同樣在 Set 3 雙持下施放，一次同時進入【血腥姿態＋沙戮姿態】雙姿態！",
-          "步驟 ③：長按「旋風斬 (Cyclone)」→ 角色自動切回 Set 1 高物傷雙手劍！因處於雙姿態會自動噴出血浪＋沙盤，同時踩過「覆滅之兆」留下的感電地面吸收額外電傷兼上感電。",
-          "步驟 ④：打王或金怪前補吼「威嚇 (Intimidate)」賦能衝擊波，維持旋轉 6–8 秒後再重複 ① → ② → ③ 循環！"
-        ],
-        tip: "💡 記住：未買到覆滅之兆＋綠獠牙之前，唔好勉強轉旋風斬；資金有限可先用 1 把綠獠牙＋稀有劍放 Set 3，或過渡用「長卷 Hiltless」雙手劍白嫖血浸狀態。"
-      },
       campaign: {
         title: "🌱 章節開荒期 (Act 1 – Act 6 / Lvl 1–65)：浴血之刃 ＋ 充能斬",
         badge: "開荒必用 · 切忌早轉旋風",
@@ -1094,96 +1101,169 @@
         ],
         tip: "💡 1.0 上線前 GGG 偷砍過早期旋風斬傷害，一定要等 70+ 齊咗雙姿態＋感電/鮮血地面裝備先轉，前期充能斬清圖打王都快得多。"
       },
+      early_endgame: {
+        title: "🌀 Early Endgame (70+)：雙武器組自動切換旋風斬（核心完全體起步）",
+        badge: "70+ 起步 · 雙武器組",
+        badgeCls: "tag-rework",
+        req: "必備啟動裝：覆滅之兆 (Wake of Destruction) 鞋子 ＋ Weapon Set 3 雙持綠獠牙 (Greentusk) × 1–2（配稀有單手劍）＋ Weapon Set 1 高物傷雙手劍。",
+        steps: [
+          "步驟 ①：按「無畏突刺 (Engage)」→ 角色自動切換至 Set 3 雙持綠獠牙，突刺消耗招架拿狂怒球，並靠盛怒 I 儲怒。",
+          "步驟 ②：立即按「角鬥士之威 (Gladiator's Prowess)」→ 同樣在 Set 3 雙持下施放，一次同時進入【血腥姿態＋沙戮姿態】雙姿態！",
+          "步驟 ③：長按「旋風斬 (Cyclone)」→ 角色自動切回 Set 1 高物傷雙手劍！噴出血浪＋沙盤，同時踩過「覆滅之兆」感電地面吸收額外電傷。",
+          "步驟 ④：遇精英/王補吼「威嚇 (Intimidate)」賦能衝擊波，每 6–8 秒重複循環。"
+        ],
+        tip: "💡 未買齊裝備前唔好勉強轉旋風斬；資金緊先買 1 把綠獠牙放 Set 3，或用「長卷 Hiltless」過渡。"
+      },
+      late_fullscreen: {
+        title: "👑 Endgame → Late Endgame (Full Screen 全螢幕 · 5 秒仲裁者)",
+        badge: "進階完全體 · 單鍵血池清圖",
+        badgeCls: "tag-removed",
+        req: "進階核心裝：血之代價 (Blood Price 祭血術頭) ＋ 貝雷克的冰與雷之曲 (Berek's Grip 取代感電鞋) ＋ 瑞斯拉薩之纏 (Ryslatha's Coil) ＋ 鮮血之捷串【瑟薇拉的虔誠 (Sevira's Devotion)】＋ Set 3 只需 1 把綠獠牙！",
+        steps: [
+          "刷圖單鍵黑科技 ①：幫「鮮血之捷 (Herald of Blood)」串上「瑟薇拉的虔誠 (Sevira's Devotion)」→ 刷圖炸怪會自動喺地上留鮮血池，旋風斬滾過去就自動觸發【血腥姿態】，全程單鍵轉圖！",
+          "打王爆發連招 ②：只在打王（如 5 秒秒殺仲裁者）時按 Set 3「無畏突刺 (Engage) → 角鬥士之威 (Gladiator's Prowess)」開雙姿態，補吼「威嚇 (Intimidate · 帶迴響戰吼)」再長按旋風斬融化王！",
+          "魔力與生存 ③：戴上 1.0 重製神頭「血之代價 (Blood Price)」直接拿【祭血術】徹底解決耗魔，加穿高移速稀有鞋＋純護甲胸甲，堆到【3,000 血 (4,500 溢出) ＋ 16,000+ 護甲】！",
+          "天賦隱藏增益 ④：天賦點「寶石狂熱者 (Gem Enthusiast)」，喺唔會按嘅副技能格（如劍刃斬、招架）塞滿紅/綠/藍輔助寶石白嫖巨額全域加成。"
+        ],
+        tip: "💡 進階昇華記得同步調整：1 昇改「武器專精：信念 (Conviction)」，4 昇改「卡魯結界 (Karui Ward)」拿 +200 生命＋結界藥劑聯動！"
+      },
       bat_idol: {
-        title: "🦇 1.0.1 終局進化 (Late Endgame / Speed)：蝙蝠魔偶 (Bat Idol) 單鍵旋風斬",
+        title: "🦇 1.0.1 Speed 終局進化：蝙蝠魔偶 (Bat Idol) 單鍵極速流",
         badge: "1.0.1 最新黑科技 · 12/24 更新",
         badgeCls: "tag-set3",
         req: "核心配件：1.0.1 實裝掉落嘅「蝙蝠魔偶 (Bat Idol)」（需求 Lv 50，限鑲嵌 1 粒），鑲嵌落高跑速、高血抗稀有鞋！",
         steps: [
           "原理 ①：蝙蝠魔偶鑲落鞋子後，【移動時自動掉落鮮血地面】（每秒造成等同於 25% 最大生命嘅物理傷害）。",
-          "原理 ②：旋風斬在鮮血地面上旋轉時會自動轉化為【鮮血強化狀態】，唔使再靠覆滅之兆感電鞋！",
-          "效果 ③：解放鞋子部位換穿高移速＋血抗稀有鞋，搭配 1.0.1 旋風斬 +28% More 基礎傷同免費猛攻，達成極速【單鍵清圖】！",
-          "進階 ④：照順序由 Early Endgame → Endgame → Full Screen → Speed (NO JEWEL / High-End) 逐步升級。"
+          "原理 ②：旋風斬在鮮血地面上旋轉時永久轉化為【鮮血強化狀態】，即使唔炸怪都有常駐血池！",
+          "效果 ③：搭配 1.0.1 旋風斬 +28% More 基礎傷、大幅縮短收招間隔、免費猛攻與 +10% 生命，達成極速單鍵清圖（3 秒仲裁者／200% 譫妄）！",
+          "進階 ④：按預算由 Full Screen → Speed (NO JEWEL) → Speed (High-End) 逐步拉高傷害與跑速。"
         ],
-        tip: "💡 1.0.1 後旋風斬最小引導時間同收招後搖大幅縮短，配蝙蝠魔偶轉圖完全唔卡手！"
+        tip: "💡 1.0.1 補丁後旋風斬手感同傷害都大起飛，配合蝙蝠魔偶＋血之代價係決鬥者最爽終局流派！"
       }
     };
 
     const DUELIST_TROUBLESHOOT = [
-      { id: "dts-1", text: "Weapon Set 3 已裝備「綠獠牙 (Greentusk) × 2」（或至少 1 把綠獠牙＋1 把稀有單手劍），用無畏突刺開啟姿態" },
-      { id: "dts-2", text: "實戰有按「角鬥士之威 (Gladiator's Prowess)」同時進入【血腥＋沙戮雙姿態】" },
+      { id: "dts-1", text: "Weapon Set 3 已裝備「綠獠牙 (Greentusk)」（1–2 把配單手劍），用無畏突刺開啟招架與狂怒球" },
+      { id: "dts-2", text: "打王或 Early Endgame 有按「角鬥士之威 (Gladiator's Prowess)」同時進入【血腥＋沙戮雙姿態】" },
       { id: "dts-3", text: "技能面板已鎖定：「角鬥士之威」與「無畏突刺」只用 Weapon Set 3 ONLY；其餘所有技能只用 Weapon Set 1 ONLY（放雙手劍）" },
-      { id: "dts-4", text: "已裝備「覆滅之兆 (Wake of Destruction)」提供感電地面（或 1.0.1 稀有鞋鑲嵌蝙蝠魔偶提供鮮血地面）" },
-      { id: "dts-5", text: "傷害或清圖手感仍偏弱時，幫「旋風斬 (Cyclone)」補插「先祖怒嚎 I (Ancestral Call I)」輔助" },
-      { id: "dts-6", text: "輸出循環嚴格跟足：無畏突刺 (Engage) → 角鬥士之威 (Gladiator's Prowess) → 旋風斬 (Cyclone)，每 6–8 秒重複一次" }
+      { id: "dts-4", text: "地面觸發到位：Early Endgame 著「覆滅之兆」／終局換「貝雷克的冰與雷之曲」＋鮮血之捷串「瑟薇拉的虔誠」／1.0.1 鞋插「蝙蝠魔偶」" },
+      { id: "dts-5", text: "傷害或清圖手感仍偏弱時，前期可幫「旋風斬」插「先祖怒嚎 I」；終局買唔起「梅德偉的殞落」可直接用「疾速攻擊 II」或「沉重揮擊」平替" },
+      { id: "dts-6", text: "生存達標檢查：戒指或武器必須有【生命偷取 (Life Leech)】，目標堆到 3,000 基礎血（4,500 溢出）＋ 16,000+ 護甲" }
     ];
 
-    const DUELIST_GEMS = [
-      {
-        num: "1", name: "旋風斬 (Cyclone)", tag: "🔴 Set 1 主力", tagCls: "tag-removed",
-        supports: ["盛怒鍛造 II (Rageforged II)", "萌發 II (Burgeon II)", "疾速攻擊 II (Rapid Attacks II)", "近身戰 II (Close Combat II)"],
-        note: "異界主力輸出，鎖定 Weapon Set 1 雙手劍！若感覺清圖/爆發不足，作者建議可調配換入「先祖怒嚎 I (Ancestral Call I)」。"
+    const DUELIST_GEM_VARIANTS = {
+      early: {
+        meta: [
+          "精魂預算：<strong>60 Spirit</strong>（鮮血之捷 30 + 狂戰 30）",
+          "輔助屬性容量：<strong>力 50 · 敏 20 · 智 15</strong>",
+          "雙天賦組：<strong>Main 4 · Set1 10 · Set2 30 · Set3 17</strong>"
+        ],
+        notes: [
+          "🌱 <strong>Early Endgame (70+) 剛進異界配置</strong>：保留「充能斬」俾未買齊覆滅之兆＋綠獠牙嘅玩家過渡；買齊即轉旋風斬！",
+          "⚡ <strong>起手儲怒提醒</strong>：此階段靠 Set 3「無畏突刺」串 <code>盛怒 I</code> 儲怒，打怪前記得先戳一下。"
+        ],
+        gems: [
+          { num: "1", name: "旋風斬 (Cyclone)", tag: "🔴 Set 1 主力", tagCls: "tag-removed", supports: ["盛怒鍛造 II (Rageforged II)", "萌發 II (Burgeon II)", "疾速攻擊 II (Rapid Attacks II)", "近身戰 II (Close Combat II)"], note: "主力輸出，鎖定 Set 1 雙手劍；傷害/清圖偏軟可測試換入「先祖怒嚎 I」。" },
+          { num: "2", name: "威嚇 (Intimidate)", tag: "🔴 Set 1 戰吼", tagCls: "tag-rework", supports: ["孜孜不倦 (Tireless)", "增幅光環 II (Magnified Area II)"], note: "戰吼威嚇敵人並賦能後續近戰攻擊觸發衝擊波。" },
+          { num: "3", name: "鮮血之捷 (Herald of Blood)", tag: "💠 精魂 30", tagCls: "tag-nerf", supports: ["處刑 II (Execute II)", "護甲破壞者 II (Armour Demolisher II)"], note: "30 精魂：失血擊殺引發血腥爆炸清圖兼破甲。" },
+          { num: "4", name: "角鬥士之威 (Gladiator's Prowess)", tag: "🔵 Set 3 ONLY", tagCls: "tag-set3", supports: ["腐蝕沙塵 (Eroding Sands)", "先祖優勢 (Ancestral Advantage)"], note: "鎖定 Set 3 雙持綠獠牙！一次同時進入血腥＋沙戮雙姿態。" },
+          { num: "5", name: "無畏突刺 (Engage)", tag: "🔵 Set 3 ONLY", tagCls: "tag-set3", supports: ["疾速攻擊 I (Rapid Attacks I)", "盛怒 I (Rage I)"], note: "鎖定 Set 3 起手技，消耗招架拿狂怒球＋儲盛怒。" },
+          { num: "6", name: "充能斬 (Charged Slash)", tag: "🌱 開荒過渡", tagCls: "tag-new", supports: ["閃電同調 (Lightning Attunement)", "元素武裝 II (Elemental Armament II)", "先祖怒嚎 I (Ancestral Call I)", "活體閃電 (Living Lightning)"], note: "未齊裝前全程配「浴血之刃」準備姿態刷章節與初期異界。" },
+          { num: "7", name: "狂戰 (Berserk)", tag: "💠 精魂 30", tagCls: "tag-nerf", supports: ["活力 II (Vitality II)"], note: "30 精魂：放大盛怒傷害，配活力 II 補回血。" }
+        ]
       },
-      {
-        num: "2", name: "威嚇 (Intimidate)", tag: "🔴 Set 1 戰吼", tagCls: "tag-rework",
-        supports: ["孜孜不倦 (Tireless)", "增幅光環 II (Magnified Area II)"],
-        note: "戰吼使附近敵人受威嚇，並賦能後續近戰攻擊觸發傷害衝擊波；消耗耐力球可無視冷卻。"
+      endgame: {
+        meta: [
+          "精魂預算：<strong>60 Spirit</strong>（狂戰 30 + 鮮血之捷 30）",
+          "輔助屬性容量：<strong>力 60 · 敏 50 · 智 10</strong>",
+          "雙天賦組：<strong>Main 7 · Set1 3 · Set2 30 · Set3 3</strong>"
+        ],
+        notes: [
+          "🩸 <strong>瑟薇拉的虔誠單鍵血池啟動！</strong>鮮血之捷串 <code>瑟薇拉的虔誠 (Sevira's Devotion)</code>＋<code>生命偷取 III</code>，開始享受刷圖血池單鍵轉，只需 <strong>1 把綠獠牙</strong>放 Set 3 打王用！",
+          "💎 <strong>Gem Enthusiast 塞色機制</strong>：第 7、8 格嘅 <code>劍刃斬</code> 同 <code>招架</code> 唔使按！純粹塞彩色輔助寶石去觸發天賦「寶石狂熱者」增益。",
+          "💰 <strong>平替提示</strong>：<code>梅德偉的殞落 (Medved's Felling)</code> 較貴，買唔起直接改用 <code>疾速攻擊 II</code>。"
+        ],
+        gems: [
+          { num: "1", name: "旋風斬 (Cyclone)", tag: "🔴 Set 1 主力", tagCls: "tag-removed", supports: ["沉重揮擊 (Heavy Swing)", "萌發 II (Burgeon II)", "近身戰 II (Close Combat II)", "重擊 (Heft)", "梅德偉的殞落 (Medved's Felling)"], note: "寶石等級第一優先！買唔起梅德偉的殞落可用「疾速攻擊 II (Rapid Attacks II)」替代。" },
+          { num: "2", name: "角鬥士之威 (Gladiator's Prowess)", tag: "🔵 Set 3 ONLY", tagCls: "tag-set3", supports: ["烏魯克的熔鑄 (Uruk's Smelting)", "腐蝕沙塵 (Eroding Sands)", "先祖優勢 (Ancestral Advantage)", "疾速攻擊 II (Rapid Attacks II)"], note: "鎖定 Set 3 ONLY！配 1 把綠獠牙＋單手劍，打王開雙姿態爆發。" },
+          { num: "3", name: "無畏突刺 (Engage)", tag: "🔵 Set 3 ONLY", tagCls: "tag-set3", supports: ["疾速攻擊 II (Rapid Attacks II)", "盛怒 II (Rage II)", "先祖怒嚎 II (Ancestral Call II)"], note: "鎖定 Set 3 ONLY！進階升級為盛怒 II＋先祖怒嚎 II。" },
+          { num: "4", name: "狂戰 (Berserk)", tag: "💠 精魂 30", tagCls: "tag-nerf", supports: ["活力 II (Vitality II)", "食人 I (Cannibalism I)"], note: "30 精魂：補上食人 I 強化刷圖擊殺回血。" },
+          { num: "5", name: "鮮血之捷 (Herald of Blood)", tag: "💠 精魂 30 ★核心", tagCls: "tag-new", supports: ["增幅光環 II (Magnified Area II)", "瑟薇拉的虔誠 (Sevira's Devotion)", "生命偷取 III (Life Leech III)"], note: "★ 單鍵清圖靈魂！瑟薇拉炸怪自動留血池，旋風斬踩過即享血腥姿態兼滿血偷取！" },
+          { num: "6", name: "威嚇 (Intimidate)", tag: "🔴 按需爆發", tagCls: "tag-rework", supports: ["孜孜不倦 (Tireless)", "冷卻恢復 II (Cooldown Recovery II)"], note: "唔使常按，遇硬怪/打王或想加大清圖範圍先吼（可視需要加「二次呼吸 I Second Wind I」）。" },
+          { num: "7", name: "劍刃斬 (Sword Slash)", tag: "🎨 塞色用 (唔按)", tagCls: "tag-set3", supports: ["疾速攻擊 I (Rapid Attacks I)", "近身戰 I (Close Combat I)", "穿刺利刃 I (Impaling Blade I)", "疾風刀刃 (Wind Blades)"], note: "專門為觸發天賦「寶石狂熱者 (Gem Enthusiast)」塞綠色輔助寶石用，實戰唔按！" },
+          { num: "8", name: "招架 (Parry)", tag: "🎨 塞色用 (唔按)", tagCls: "tag-set3", supports: ["疾速攻擊 I (Rapid Attacks I)", "機動性 (Mobility)"], note: "同樣為「寶石狂熱者」塞色用；亦可視乎手感於打王時手動招架。" }
+        ]
       },
-      {
-        num: "3", name: "鮮血之捷 (Herald of Blood)", tag: "💠 精魂 30", tagCls: "tag-nerf",
-        supports: ["處刑 II (Execute II)", "護甲破壞者 II (Armour Demolisher II)"],
-        note: "常駐精魂光環（30 精魂）：以失血擊殺敵人引發大範圍血腥爆炸，清圖連鎖極爽兼破甲。"
-      },
-      {
-        num: "4", name: "角鬥士之威 (Gladiator's Prowess)", tag: "🔵 Set 3 雙持", tagCls: "tag-set3",
-        supports: ["腐蝕沙塵 (Eroding Sands)", "先祖優勢 (Ancestral Advantage)"],
-        note: "必須鎖定 Weapon Set 3（雙持綠獠牙）！消耗受招架／狂怒球一次同時進入【血腥＋沙戮雙姿態】並射出沙盤。"
-      },
-      {
-        num: "5", name: "無畏突刺 (Engage)", tag: "🔵 Set 3 雙持", tagCls: "tag-set3",
-        supports: ["疾速攻擊 I (Rapid Attacks I)", "盛怒 I (Rage I)"],
-        note: "鎖定 Weapon Set 3 起手技！消耗目標受招架減益引發爆炸＋給予狂怒球，同時係 Early Endgame 重要嘅盛怒來源。"
-      },
-      {
-        num: "6", name: "充能斬 (Charged Slash)", tag: "🌱 開荒過渡", tagCls: "tag-new",
-        supports: ["閃電同調 (Lightning Attunement)", "元素武裝 II (Elemental Armament II)", "先祖怒嚎 I (Ancestral Call I)", "活體閃電 (Living Lightning)"],
-        note: "章節開荒必用主力！未齊覆滅之兆＋綠獠牙前，配合「浴血之刃 (Bloodied Blade)」準備姿態順推全六章。"
-      },
-      {
-        num: "7", name: "狂戰 (Berserk)", tag: "💠 精魂 30", tagCls: "tag-nerf",
-        supports: ["活力 II (Vitality II)"],
-        note: "常駐精魂光環（30 精魂）：大幅強化盛怒傷害增益，串「活力 II」補每秒生命回復，與鮮血之捷合計剛好 60 精魂。"
+      late: {
+        meta: [
+          "精魂預算：<strong>60 Spirit</strong>（狂戰 30 + 鮮血之捷 30）",
+          "輔助屬性容量：<strong>力 80 · 敏 30 · 智 10</strong>",
+          "雙天賦組：<strong>Main 4 · Set1 7 · Set2 30 · Set3 7</strong>"
+        ],
+        notes: [
+          "👑 <strong>Late Endgame (Full Screen · 5 秒仲裁者完全體)</strong>：旋風斬滿配 <code>沃拉娜的圍攻 (Vorana's Siege)</code>＋<code>梅德偉的殞落</code>，配合全螢幕鮮血爆炸同雙傳奇珠寶！",
+          "🩸 <strong>單鍵清圖</strong>：平時刷 T16 全程靠 <code>鮮血之捷＋瑟薇拉的虔誠</code> 自動生血池單鍵轉；打王先切 Set 3 綠獠牙按 <code>Engage → Gladiator's Prowess → Intimidate (迴響戰吼) → Cyclone</code>！",
+          "💰 <strong>平替提示</strong>：買唔起 <code>梅德偉的殞落</code> 直接換 <code>疾速攻擊 II</code> 或保留 <code>近身戰 II</code>。"
+        ],
+        gems: [
+          { num: "1", name: "旋風斬 (Cyclone) Lv 20", tag: "🔴 Set 1 主力", tagCls: "tag-removed", supports: ["萌發 II (Burgeon II)", "沉重揮擊 (Heavy Swing)", "梅德偉的殞落 (Medved's Felling)", "重擊 (Heft)", "沃拉娜的圍攻 (Vorana's Siege)"], note: "終局 6 連完全體！配信仰稜鏡 (+Cyclone) 暴力融王；買唔起梅德偉可用疾速攻擊 II 平替。" },
+          { num: "2", name: "無畏突刺 (Engage) Lv 15", tag: "🔵 Set 3 ONLY", tagCls: "tag-set3", supports: ["疾速攻擊 II (Rapid Attacks II)", "盛怒 III (Rage III)", "先祖怒嚎 II (Ancestral Call II)", "充能滿盈 II (Charge Profusion II)", "癱瘓 (Maim)"], note: "鎖定 Set 3！升級盛怒 III＋充能滿盈 II 狂產狂怒球，打王起手必按。" },
+          { num: "3", name: "狂戰 (Berserk) Lv 16", tag: "💠 精魂 30", tagCls: "tag-nerf", supports: ["活力 II (Vitality II)", "食人 I (Cannibalism I)"], note: "30 精魂常駐，穩定回血配血之代價祭血術消耗。" },
+          { num: "4", name: "角鬥士之威 (Gladiator's Prowess) Lv 14", tag: "🔵 Set 3 ONLY", tagCls: "tag-set3", supports: ["烏魯克的熔鑄 (Uruk's Smelting)", "腐蝕沙塵 (Eroding Sands)", "先祖優勢 (Ancestral Advantage)", "疾速攻擊 II (Rapid Attacks II)", "盛怒 III (Rage III)"], note: "鎖定 Set 3！補上盛怒 III 令開雙姿態瞬間拉滿盛怒條。" },
+          { num: "5", name: "鮮血之捷 (Herald of Blood) Lv 19", tag: "💠 精魂 30 ★單鍵", tagCls: "tag-new", supports: ["增幅光環 II (Magnified Area II)", "生命偷取 III (Life Leech III)", "瑟薇拉的虔誠 (Sevira's Devotion)", "癱瘓 (Maim)", "暈眩 II (Stun II)"], note: "★ 全螢幕清圖核心！瑟薇拉自動留血池觸發血腥姿態＋癱瘓＋暈眩控場。" },
+          { num: "6", name: "威嚇 (Intimidate) Lv 3", tag: "🔴 爆發戰吼", tagCls: "tag-rework", supports: ["孜孜不倦 (Tireless)", "冷卻恢復 II (Cooldown Recovery II)", "迴響戰吼 (Echoing Cry)", "殘暴 II (Brutality II)"], note: "串「迴響戰吼」連續迴響兩次並大幅擴張範圍，打王爆發＋全螢幕清怪神技！" },
+          { num: "7", name: "招架 (Parry) Lv 1 & 競技場之血 Lv 20", tag: "🎨 輔助 / 昇華技", tagCls: "tag-set3", supports: ["依 Gem Enthusiast 缺色補插彩色輔助寶石"], note: "「競技場之血 (Blood of the Arena)」由 2 昇賦予；空槽用來湊滿「寶石狂熱者」輔助色數。" }
+        ]
       }
-    ];
+    };
 
     const DUELIST_ASC = [
       {
-        order: "1 昇 (2點)", node: "多重大師 (Manifold Master)", choice: "武器專精：堅定 (Weapon Mastery: Determination)", cls: "tag-rework",
-        desc: "必須指定套用喺【Weapon Set 1】雙手劍主戰組！為劍類打擊技能提供全面基礎加成，開局即點。"
+        order: "1 昇 (2點)", node: "多重大師 (Manifold Master)", choice: "前期：堅定 ▶ 終局改：信念 (Conviction)", cls: "tag-rework",
+        desc: "套用喺【Weapon Set 1】雙手劍主戰組！Early Endgame 用「武器專精：堅定 (Determination)」，進入 Endgame / Late Endgame 後改為「武器專精：信念 (Weapon Mastery: Conviction)」拉高終局上限。"
       },
       {
         order: "2 昇 (4點)", node: "成長歲月 (Formative Years)", choice: "競技場之血 (Blood of the Arena)", cls: "tag-removed",
-        desc: "物理擊中造成「失血 (Blood Loss)」，並依據目標失血量進行生命偷取！與鮮血之捷完美聯動，輸出與回血雙起飛。"
+        desc: "物理擊中造成「失血 (Blood Loss)」，並依據目標失血量進行生命偷取！全階段鎖死必點，與鮮血之捷完美聯動。"
       },
       {
         order: "3 昇 (6點)", node: "防禦架勢 (Defensive Styles)", choice: "生命偷取溢出 (Life Leech Overflow)", cls: "tag-new",
-        desc: "生命偷取可突破最大生命上限（滿血時保留 20% 偷取量）。萬兵之王防暴斃、站擼異界 T15+ 嘅核心坦度來源！"
+        desc: "生命偷取可突破最大生命上限（滿血時保留 20% 偷取量）。把 3,000 基礎血拉升到 4,500 溢出生命嘅終局坦度心臟！"
       },
       {
-        order: "4 昇 (8點)", node: "戰鬥傳統 (Traditions of Combat)", choice: "瓦爾神器 (Vaal Artifacts)", cls: "tag-set3",
-        desc: "終局第 4 次試煉收尾大點，進一步放大萬兵之主嘅終局戰力上限。"
+        order: "4 昇 (8點)", node: "戰鬥傳統 (Traditions of Combat)", choice: "前期：瓦爾神器 ▶ 終局改：卡魯結界 (Karui Ward)", cls: "tag-set3",
+        desc: "Early Endgame 用「瓦爾神器」；進階 Endgame / Full Screen 改點「卡魯結界 (Karui Ward)」拿 +200 最大生命並搭配「結界＋藥劑」防禦聯動！（額外傷害詞綴對旋風斬無效，純拿血量與結界坦度）"
+      }
+    ];
+
+    const DUELIST_ENDGAME_UNIQUES = [
+      {
+        name: "血之代價 (Blood Price) — 頭盔", badge: "1.0 重製必換神頭", badgeCls: "tag-removed",
+        desc: "自帶【祭血術 (Blood Magic)】徹底解決旋風斬耗魔問題！提供 +180–220 最大生命、+80–100% 護甲、攻擊獲得生命消耗 15–20% 附加物理傷、範圍內敵人至少保留 10% 生命。"
+      },
+      {
+        name: "貝雷克的冰與雷之曲 (Berek's Grip) — 戒指", badge: "取代覆滅之兆感電鞋", badgeCls: "tag-set3",
+        desc: "終局脫掉覆滅之兆換穿高跑速稀有鞋後，靠這枚傳奇戒繼續提供【感電地面】給旋風斬吸收！（⚠️ 避坑：「馴服 The Taming」太貴唔值，唔好買！）"
+      },
+      {
+        name: "瑞斯拉薩之纏 (Ryslatha's Coil) — 腰帶", badge: "終局極致增傷腰帶", badgeCls: "tag-rework",
+        desc: "替換開荒生皮腰帶，大幅放大物理大傷上限，配合高物理雙手劍傷害直接起飛。"
+      },
+      {
+        name: "Late Endgame 畢業珠寶配置", badge: "5 秒仲裁者核心", badgeCls: "tag-new",
+        desc: "① 傳奇鑽石「蒼白君主的號令 (Pale Sovereign's Demand)」指定 Moderate Enhancement；② 傳奇「信仰稜鏡 (Prism of Belief)」指定 +旋風斬 (Cyclone)；③ 稀有珠寶搵：近戰傷 / 劍傷 / 最大盛怒 / 近戰擊中獲盛怒。"
       }
     ];
 
     const DUELIST_GEAR = [
-      { slot: "主武器 (Set 1 · 雙手劍)", uniq: "高物傷稀有雙手劍 ／ 過渡：長卷 (Hiltless，Lv 27 自帶血浸)", prio: "任何物理傷害 > +近戰技能等級 > 攻擊速度 > 閃電 / 冰冷傷害", note: "雙手劍總傷害高過雙持！優先堆高物傷，因為旋風斬可以食感電/鮮血地面白嫖額外傷。" },
-      { slot: "副武器 (Set 3 · 雙持單手劍)", uniq: "綠獠牙 (Greentusk) × 2（預算緊先用 1 把＋稀有單手劍）", prio: "綁定 Set 3 專開「無畏突刺」與「角鬥士之威」", note: "綠獠牙賦予招架並延長受招架時間 +1 秒，係 Set 3 觸發雙姿態爆發嘅靈魂裝。" },
-      { slot: "鞋子 (Boots)", uniq: "70+ 必備：覆滅之兆 (Wake of Destruction) ／ 1.0.1 後期：稀有鞋＋蝙蝠魔偶", prio: "移動速度 > 最大生命 > 元素抗性", note: "前期靠覆滅之兆掉感電地面；1.0.1 入手蝙蝠魔偶後可改穿高跑速稀有鞋＋鮮血地面單鍵轉。" },
-      { slot: "胸甲 & 頭盔 (Body / Helm)", uniq: "護甲 (Armour) 或 護甲＋能量護盾 (Armour / ES) 基底", prio: "最大生命 > 元素抗性 > 高護甲值", note: "前期防禦核心基底，唔好揀純閃避紙甲；全身儘量每件都有生命詞綴。" },
-      { slot: "手套 (Gloves)", uniq: "護甲 / 護甲+ES 稀有手套", prio: "物理攻擊點傷 > 攻擊速度 > 最大生命 > 元素抗性", note: "點傷同攻速提升最大，其次補生命與抗性。" },
-      { slot: "戒指 (Rings)", uniq: "前期優先物理點傷稀有戒（有元素傷揀閃電）", prio: "物理傷害 > 最大生命 > 閃電 / 冰冷點傷 > 抗性", note: "閃電點傷比火/冰更夾決鬥者早期充能斬與感電技能組。" },
-      { slot: "項鍊 (Amulet)", uniq: "補屬性基底（力量 / 敏捷 / 智慧）", prio: "+近戰技能等級 > 屬性 (力/敏/智) > 最大生命 > 抗性", note: "前期平衡力 50 / 敏 20 / 智 15 寶石需求嘅最主要來源！" },
-      { slot: "腰帶 & 藥劑 (Belt / Flasks)", uniq: "生皮腰帶 (Rawhide Belt) 或任何「藥劑生命回復提高」基底", prio: "腰帶：最大生命 > 元素抗性｜血水務必時刻跟上角色等級", note: "血水唔更新會喺異界極易暴斃，6 格護符記得插防暈眩/防冰凍。" }
+      { slot: "主武器 (Set 1 · 雙手劍)", uniq: "高物傷稀有雙手劍（開荒過渡：長卷 Hiltless）", prio: "終局：+近戰技能等級 > 任何物理傷害 > 攻擊速度", note: "雙手劍總傷害高過雙持！記得武器或戒指必須至少有一條「生命偷取 (Life Leech)」。" },
+      { slot: "副武器 (Set 3 · 雙持單手劍)", uniq: "綠獠牙 (Greentusk) × 1–2（進階只需 1 把＋單手劍即可！）", prio: "綁定 Set 3 專開「無畏突刺」與「角鬥士之威」", note: "終局刷圖靠瑟薇拉血池單鍵轉，Set 3 綠獠牙只需喺打王時觸發雙姿態爆發。" },
+      { slot: "頭盔 (Helmet)", uniq: "終局畢業：血之代價 (Blood Price)｜前期：護甲 / 護甲+ES 頭", prio: "前期：最大生命 > 元素抗性 > 護甲值", note: "有預算第一時間換「血之代價」，直接用祭血術告別缺魔並暴漲生命護甲！" },
+      { slot: "胸甲 (Body Armour)", uniq: "純護甲 (Armour) 基底（前期可護甲+ES）", prio: "最大生命 > 元素抗性 > 高額護甲（衝 16,000+ 護甲門檻）", note: "為了頂住 T15+ 金怪，終局胸甲首選高護甲純紅底＋高生命。" },
+      { slot: "手套 (Gloves)", uniq: "護甲基底稀有手套", prio: "終局：+近戰技能等級 > 物理點傷 > 攻擊速度 > 生命 > 抗性", note: "終局手套記得把「+近戰技能等級 (Melee Levels)」列為第一詞綴！" },
+      { slot: "鞋子 (Boots)", uniq: "70+：覆滅之兆 → 終局：高移速稀有鞋 (1.0.1 插蝙蝠魔偶)", prio: "移動速度 > 最大生命 > 元素抗性", note: "戴上貝雷克戒指或蝙蝠魔偶後即可解放鞋位，換穿 30%+ 移速高血抗鞋。" },
+      { slot: "戒指 (Rings)", uniq: "終局必備 1 枚：貝雷克的冰與雷之曲 (Berek's Grip) ＋ 1 枚稀有戒", prio: "物理傷害 > 最大生命 > 生命偷取 (Life Leech) > 抗性", note: "⚠️ 戒指或武器一定要有生命偷取！唔好花冤枉錢買 The Taming。" },
+      { slot: "項鍊 & 腰帶 (Amulet / Belt)", uniq: "腰帶：前期生皮腰帶 → 終局換瑞斯拉薩之纏 (Ryslatha's Coil)", prio: "項鍊：+近戰技能等級 > 屬性 (力/敏/智) > 最大生命 > 抗性", note: "項鍊用來平衡終局高達 力 80 / 敏 30 / 智 10 嘅輔助寶石需求。" }
     ];
 
     const DUELIST_QUESTS = [
@@ -1200,9 +1280,9 @@
         { id: "dq-a3-fr", loc: "Act 3 祭壇 — 黑顎殘骸", reward: "+10% 永久火焰抗性", note: "必打支線", tag: "tag-new" }
       ]},
       { act: "Act 4｜亡者大廳紋身 & 岡姆防禦", items: [
-        { id: "dq-a4-pr", loc: "Act 4 廢棄監獄 — 正義女神 (Goddess of Justice)", reward: "★ 必選：+30% 藥劑生命回復", note: "配生皮腰帶救命能力翻倍", tag: "tag-set3" },
+        { id: "dq-a4-pr", loc: "Act 4 廢棄監獄 — 正義女神 (Goddess of Justice)", reward: "★ 必選：+30% 藥劑生命回復", note: "配生皮腰帶與終局結界藥劑救命能力翻倍", tag: "tag-set3" },
         { id: "dq-a4-tat", loc: "Act 4 亡者大廳 — 三大試煉紋身 (Tattoos)", reward: "★ 全選抗性：+5% 火抗 / +5% 冰抗 / +5% 電抗", note: "Tasalio / Ngamahu / Tawhoa 全部揀抗性！", tag: "tag-new" },
-        { id: "dq-a4-def", loc: "Act 4 鯊魚鰭 / 部落醫藥 (Great White One / Tribal Medicine)", reward: "★ 必選：+30% 全域護甲、閃避與能量護盾 (Kaom)", note: "大幅強化近戰全身防禦面板", tag: "tag-rework" }
+        { id: "dq-a4-def", loc: "Act 4 鯊魚鰭 / 部落醫藥 (Great White One / Tribal Medicine)", reward: "★ 必選：+30% 全域護甲、閃避與能量護盾 (Kaom)", note: "衝 16,000+ 護甲必揀！", tag: "tag-rework" }
       ]},
       { act: "Act 5–6 & 七柱｜終局完整屬性", items: [
         { id: "dq-pil", loc: "七柱獎勵 (Pillars)", reward: "★ 揀：移動速度 (Movement Speed) 或 全域防禦 (Global Defense)", note: "刷圖揀跑速、覺得脆揀全域防禦", tag: "tag-set3" },
@@ -1270,21 +1350,31 @@
       });
     }
 
-    function renderDuelistGems() {
-      const el = document.getElementById("duelist-gems-grid");
-      if (!el) return;
-      el.innerHTML = DUELIST_GEMS.map(g => `
-        <div class="subcard stack-sm">
-          <div class="row">
-            <div style="font-weight:700;"><span class="mono" style="color:var(--primary); margin-right:6px;">#${g.num}</span>${g.name}</div>
-            <span class="badge ${g.tagCls}">${g.tag}</span>
+    function renderDuelistGems(variantKey) {
+      const v = DUELIST_GEM_VARIANTS[variantKey] || DUELIST_GEM_VARIANTS.late;
+      const metaEl = document.getElementById("duelist-gems-meta");
+      const gridEl = document.getElementById("duelist-gems-grid");
+      const notesEl = document.getElementById("duelist-gems-notes");
+      if (metaEl) {
+        metaEl.innerHTML = v.meta.map(m => `<span style="padding:4px 10px; border-radius:8px; background:var(--surface); border:1px solid var(--card-border);">${m}</span>`).join("");
+      }
+      if (gridEl) {
+        gridEl.innerHTML = v.gems.map(g => `
+          <div class="subcard stack-sm">
+            <div class="row">
+              <div style="font-weight:700;"><span class="mono" style="color:var(--primary); margin-right:6px;">#${g.num}</span>${g.name}</div>
+              <span class="badge ${g.tagCls}">${g.tag}</span>
+            </div>
+            <div class="badges">
+              ${g.supports.map(sp => `<span class="small" style="padding:2px 8px; border-radius:6px; background:var(--card); border:1px solid var(--border);">${sp}</span>`).join("")}
+            </div>
+            <div class="small muted">${g.note}</div>
           </div>
-          <div class="badges">
-            ${g.supports.map(sp => `<span class="small" style="padding:2px 8px; border-radius:6px; background:var(--card); border:1px solid var(--border);">${sp}</span>`).join("")}
-          </div>
-          <div class="small muted">${g.note}</div>
-        </div>
-      `).join("");
+        `).join("");
+      }
+      if (notesEl) {
+        notesEl.innerHTML = v.notes.map(n => `<div>${n}</div>`).join("");
+      }
     }
 
     function renderDuelistAsc() {
@@ -1298,6 +1388,20 @@
           </div>
           <div style="font-weight:700;">${a.node}</div>
           <div class="small muted">${a.desc}</div>
+        </div>
+      `).join("");
+    }
+
+    function renderDuelistEndgameUniques() {
+      const el = document.getElementById("duelist-endgame-uniques");
+      if (!el) return;
+      el.innerHTML = DUELIST_ENDGAME_UNIQUES.map(u => `
+        <div class="subcard stack-sm">
+          <div class="row">
+            <div style="font-weight:700;">${u.name}</div>
+            <span class="badge ${u.badgeCls}">${u.badge}</span>
+          </div>
+          <div class="small muted">${u.desc}</div>
         </div>
       `).join("");
     }
@@ -1401,8 +1505,8 @@
         if (navInf) navInf.classList.add("hidden");
         if (navDue) navDue.classList.remove("hidden");
         if (hTitle) hTitle.textContent = "⚔️ POE2 1.0 萬兵之王 (Master at Arms) 旋風斬中文全攻略面板";
-        if (hSub) hSub.textContent = "基於 Ronarray 1.0 / 1.0.1 攻略整理：開荒浴血＋充能斬 → 異界 Set 1/Set 3 雙武器組旋風斬、7 組寶石連線、昇華與雙天賦組、裝備 Regex、專屬章節獎勵。";
-        if (hBadge) hBadge.textContent = "Ronarray 旋風斬 / 充能斬";
+        if (hSub) hSub.textContent = "基於 Ronarray 1.0 / 1.0.1 全階段攻略整理（開荒 → Early Endgame → Endgame → Full Screen 5秒仲裁者）：3 階段寶石切換、瑟薇拉單鍵血池、血之代價＋珠寶配置。";
+        if (hBadge) hBadge.textContent = "Ronarray 全階段 · 含 Full Screen 進階";
         activateTabInNav("nav-duelist", "duelist-flow");
       } else {
         if (navDue) navDue.classList.add("hidden");
@@ -1423,6 +1527,13 @@
       btn.addEventListener("click", () => {
         document.querySelectorAll(".dstage-pill").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
         renderDuelistStage(btn.dataset.dstage);
+      });
+    });
+
+    document.querySelectorAll(".dgem-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".dgem-pill").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderDuelistGems(btn.dataset.dgem);
       });
     });
 
@@ -1454,10 +1565,11 @@
       updateHeaderProgressForClass();
     };
 
-    renderDuelistStage("early_endgame");
+    renderDuelistStage("late_fullscreen");
     renderDuelistTroubleshoot();
-    renderDuelistGems();
+    renderDuelistGems("late");
     renderDuelistAsc();
+    renderDuelistEndgameUniques();
     renderDuelistGear();
     renderDuelistQuests();
     switchClass(activeClass);
