@@ -62,6 +62,8 @@
     .tag-rework { background: rgba(249,115,22,0.16); color: var(--primary); border: 1px solid rgba(249,115,22,0.38); }
     .tag-nerf { background: rgba(234,179,8,0.16); color: var(--warning); border: 1px solid rgba(234,179,8,0.38); }
     .tag-removed { background: rgba(239,68,68,0.16); color: var(--error); border: 1px solid rgba(239,68,68,0.38); }
+    .tag-set3 { background: rgba(56,189,248,0.16); color: #38bdf8; border: 1px solid rgba(56,189,248,0.38); }
+    [data-theme="light"] .tag-set3 { color: #0284c7; }
     h1 { margin: 6px 0 4px; font-size: 22px; line-height: 1.3; }
     h2 { margin: 0; font-size: 17px; }
     h3 { margin: 0; font-size: 15px; }
@@ -141,37 +143,54 @@
   <div class="container">
     <!-- Header -->
     <header class="card">
-      <div class="row-start">
-        <div style="flex:1; min-width:240px;">
-          <div class="badges">
-            <span class="badge tag-rework">Patch 1.0 正式版</span>
-            <span class="badge tag-new">Conquerors of Wraeclast</span>
-            <span class="small muted">更新日期：2026-12-10</span>
-          </div>
-          <h1>🔥 POE2 1.0 煉獄使者 (Infernalist) 開荒互動攻略面板</h1>
-          <p class="muted small" style="margin:4px 0 0;">
-            專為 12 月 11 日（港台 12/12 03:00）1.0 開服整理：昇華重製速查、三大流派切換、Act 1–6 永久獎勵打勾追蹤、一鍵複製商人 Regex。
-          </p>
+      <div class="row divider">
+        <div class="badges" role="group" aria-label="職業切換">
+          <button class="btn class-btn" data-class="infernalist" aria-pressed="false">🔥 職業一：煉獄使者 (Infernalist)</button>
+          <button class="btn class-btn" data-class="duelist" aria-pressed="true">⚔️ 職業二：萬兵之王 (Master at Arms · 旋風斬)</button>
         </div>
         <div class="row" style="gap:8px;">
-          <div class="subcard" style="padding:8px 12px;">
-            <div class="small muted">章節進度</div>
-            <div class="mono" style="font-weight:700; font-size:14px;">
-              <span id="header-progress-text">0 / 29</span>
-              <span id="header-progress-pct" style="color:var(--primary); margin-left:4px;">0%</span>
-            </div>
-          </div>
+          <span class="small muted">更新：2026-12-25 (1.0.1)</span>
           <button id="theme-toggle" class="btn btn-sm" title="切換深/淺色主題">☀️ 淺色</button>
         </div>
       </div>
 
-      <nav class="tabs" role="tablist">
+      <div class="row-start">
+        <div style="flex:1; min-width:240px;">
+          <div class="badges">
+            <span class="badge tag-rework">Patch 1.0 / 1.0.1</span>
+            <span class="badge tag-new">Conquerors of Wraeclast</span>
+            <span id="header-class-badge" class="badge tag-set3">Ronarray 旋風斬 / 充能斬</span>
+          </div>
+          <h1 id="header-title">⚔️ POE2 1.0 萬兵之王 (Master at Arms) 旋風斬中文全攻略面板</h1>
+          <p id="header-subtitle" class="muted small" style="margin:4px 0 0;">
+            基於 Ronarray 1.0 / 1.0.1 攻略整理：開荒浴血＋充能斬 → 異界 Set 1/Set 3 雙武器組旋風斬、7 組寶石連線、昇華與雙天賦組、裝備 Regex、專屬章節獎勵。
+          </p>
+        </div>
+        <div class="subcard" style="padding:8px 12px;">
+          <div id="header-progress-label" class="small muted">萬兵章節進度</div>
+          <div class="mono" style="font-weight:700; font-size:14px;">
+            <span id="header-progress-text">0 / 13</span>
+            <span id="header-progress-pct" style="color:var(--primary); margin-left:4px;">0%</span>
+          </div>
+        </div>
+      </div>
+
+      <nav id="nav-infernalist" class="tabs hidden" role="tablist">
         <button class="btn tab-btn" data-tab="builds" aria-selected="true" role="tab">⚔️ 三大開荒流派</button>
         <button class="btn tab-btn" data-tab="changes" aria-selected="false" role="tab">🔥 1.0 昇華重製速查</button>
         <button class="btn tab-btn" data-tab="checklist" aria-selected="false" role="tab">✅ Act 1–6 獎勵清單</button>
         <button class="btn tab-btn" data-tab="regex" aria-selected="false" role="tab">🔍 商人 Regex & 製作</button>
         <button class="btn tab-btn" data-tab="atlas" aria-selected="false" role="tab">🗺️ 輿圖 1→30 路線圖</button>
         <button class="btn tab-btn" data-tab="endgame" aria-selected="false" role="tab">🏰 新賽季 & 75點異界</button>
+      </nav>
+
+      <nav id="nav-duelist" class="tabs" role="tablist">
+        <button class="btn tab-btn" data-tab="duelist-flow" aria-selected="true" role="tab">🌀 升級流程與連招</button>
+        <button class="btn tab-btn" data-tab="duelist-gems" aria-selected="false" role="tab">💎 技能連線 (7組)</button>
+        <button class="btn tab-btn" data-tab="duelist-asc" aria-selected="false" role="tab">🏛️ 昇華與雙天賦組</button>
+        <button class="btn tab-btn" data-tab="duelist-gear" aria-selected="false" role="tab">🛡️ 裝備詞綴 & Regex</button>
+        <button class="btn tab-btn" data-tab="duelist-quest" aria-selected="false" role="tab">✅ 萬兵章節獎勵</button>
+        <button class="btn tab-btn" data-tab="atlas" aria-selected="false" role="tab">🗺️ 輿圖 1→30 路線圖</button>
       </nav>
     </header>
 
@@ -379,6 +398,209 @@
       </div>
     </section>
 
+    <!-- CLASS 2: DUELIST MASTER AT ARMS (萬兵之王 · 旋風斬/充能斬) -->
+    <section id="tab-duelist-flow" class="tab-panel stack">
+      <div class="card stack-sm">
+        <div class="row divider">
+          <div>
+            <h2>⚡ 1.0.1 旋風斬大 Buff & 完整版本演進路線</h2>
+            <p class="small muted" style="margin:2px 0 0;">作者：Ronarray（2026-12-25 最新版）｜決鬥者 → 昇華：萬兵之王／萬兵之主 (Master at Arms)</p>
+          </div>
+          <div class="badges">
+            <span class="badge tag-new">1.0.1 +28% More 基礎傷</span>
+            <span class="badge tag-rework">蝙蝠魔偶單鍵清圖</span>
+            <span class="badge tag-set3">免費猛攻 +10% 生命</span>
+          </div>
+        </div>
+        <div class="small muted" style="font-weight:600;">官方推進順序（存夠通貨買到下一階段核心裝再轉型）：</div>
+        <div class="badges small">
+          <span class="badge" style="background:var(--surface); border:1px solid var(--card-border);">① Lvl 1–23</span>
+          <span class="muted">→</span>
+          <span class="badge" style="background:var(--surface); border:1px solid var(--card-border);">② Lvl 23–46</span>
+          <span class="muted">→</span>
+          <span class="badge" style="background:var(--surface); border:1px solid var(--card-border);">③ Act 3–6 (46–65)</span>
+          <span class="muted">→</span>
+          <span class="badge tag-rework">④ Early Endgame 70+ (本頁詳解)</span>
+          <span class="muted">→</span>
+          <span class="badge" style="background:var(--surface); border:1px solid var(--card-border);">⑤ Endgame</span>
+          <span class="muted">→</span>
+          <span class="badge" style="background:var(--surface); border:1px solid var(--card-border);">⑥ Full Screen</span>
+          <span class="muted">→</span>
+          <span class="badge tag-new">⑦ Speed (無珠寶 / 頂配 + 蝙蝠魔偶)</span>
+        </div>
+        <div class="grid-2" style="padding-top:4px;">
+          <div class="subcard">
+            <div style="font-weight:700; color:var(--success);">✅ 流派優勢</div>
+            <ul class="small muted">
+              <li>清圖手感極爽、單體打王爆發與生存兼備，旋轉動畫一流。</li>
+              <li>劍類 1.0 全新武器系統配萬兵之主「多重大師」加成極高。</li>
+              <li>裝備選擇彈性大，開荒唔強制即買貴價暗金。</li>
+            </ul>
+          </div>
+          <div class="subcard">
+            <div style="font-weight:700; color:var(--warning);">⚠️ 注意事項 / 缺點</div>
+            <ul class="small muted">
+              <li>前期需要管理狂怒球 (Charges) 同手動切換姿態 (Stances)。</li>
+              <li><strong>未齊 <code>覆滅之兆</code>＋<code>綠獠牙</code> 前嚴禁提早轉旋風斬！</strong>先用 <code>浴血之刃＋充能斬</code> 順推全章節。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card stack-sm">
+        <div class="row">
+          <h2>🎮 三階段實戰連招與轉型流程（點擊切換）</h2>
+          <div class="badges">
+            <button class="btn btn-sm dstage-pill" data-dstage="early_endgame" aria-pressed="true">🌀 異界成型 70+：雙武器組旋風斬</button>
+            <button class="btn btn-sm dstage-pill" data-dstage="campaign" aria-pressed="false">🌱 開荒章節：浴血之刃＋充能斬</button>
+            <button class="btn btn-sm dstage-pill" data-dstage="bat_idol" aria-pressed="false">🦇 1.0.1 終局：蝙蝠魔偶單鍵流</button>
+          </div>
+        </div>
+        <div id="duelist-stage-detail"></div>
+      </div>
+
+      <div class="card stack-sm">
+        <div class="row divider">
+          <h2>⚔️ 雙武器組鎖定鐵律（90% 玩家旋風斬冇傷害都係呢度做錯！）</h2>
+          <span class="badge tag-removed">必須喺技能面板逐粒鎖死武器組</span>
+        </div>
+        <div class="grid-2 small">
+          <div class="subcard stack-sm">
+            <div class="row"><strong style="color:var(--error);">🔴 Weapon Set 1（主戰輸出組 · 天賦紅線）</strong><span class="badge tag-removed">10 / 30 點</span></div>
+            <div><strong>裝備武器：</strong>最高物理 DPS <strong>雙手劍</strong>（過渡可用傳奇 <code>長卷 Hiltless</code>）</div>
+            <div><strong>鎖定技能（Set 1 ONLY）：</strong><code>旋風斬 (Cyclone)</code>、<code>威嚇 (Intimidate)</code>、<code>充能斬</code> 及其他所有技能。</div>
+            <div class="muted">紅線天賦專點純傷害提升；按旋風斬時角色會自動切返呢把大劍輸出！</div>
+          </div>
+          <div class="subcard stack-sm">
+            <div class="row"><strong style="color:#38bdf8;">🔵 Weapon Set 3（雙持姿態組 · 天賦藍線）</strong><span class="badge tag-set3">17 / 30 點</span></div>
+            <div><strong>裝備武器：</strong><strong>雙持 <code>綠獠牙 (Greentusk)</code> × 2</strong>（預算緊先用 1 把綠獠牙＋1 把稀有單手劍）</div>
+            <div><strong>鎖定技能（Set 3 ONLY）：</strong><code>無畏突刺 (Engage)</code> ＋ <code>角鬥士之威 (Gladiator's Prowess)</code>。</div>
+            <div class="muted">藍線天賦專點「招架效果」大幅放大打王爆發；按這兩招自動切雙劍入<strong>血腥＋沙戮雙姿態</strong>！</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card stack-sm">
+        <div class="row">
+          <div>
+            <h2>🩺 「點解我嘅旋風斬冇傷害？」6 步必查排錯清單</h2>
+            <p class="small muted" style="margin:2px 0 0;">轉旋風斬後覺得刮痧？逐項打勾檢查（未齊裝前請繼續用充能斬刷通貨）：</p>
+          </div>
+          <span id="duelist-ts-progress" class="badge mono tag-rework">0 / 6</span>
+        </div>
+        <div id="duelist-troubleshoot-list" class="stack-sm"></div>
+      </div>
+    </section>
+
+    <section id="tab-duelist-gems" class="tab-panel hidden stack">
+      <div class="card stack-sm">
+        <div class="row divider">
+          <div>
+            <h2>💎 Early Endgame (70+) 完整 7 組技能寶石與輔助連線</h2>
+            <p class="small muted" style="margin:2px 0 0;">繁中官方譯名 (PoE2DB) ＋ 英文原名對照；留意每粒技能嘅武器組鎖定標籤！</p>
+          </div>
+          <div class="badges mono small">
+            <span class="badge" style="background:var(--surface); border:1px solid var(--card-border);">精魂需求：<strong>60 Spirit</strong>（鮮血之捷 30 + 狂戰 30）</span>
+            <span class="badge" style="background:var(--surface); border:1px solid var(--card-border);">屬性：<strong>力 50 · 敏 20 · 智 15</strong></span>
+          </div>
+        </div>
+        <div id="duelist-gems-grid" class="grid-2"></div>
+      </div>
+    </section>
+
+    <section id="tab-duelist-asc" class="tab-panel hidden stack">
+      <div class="card stack-sm">
+        <div class="row divider">
+          <h2>🏛️ 萬兵之王／萬兵之主 (Master at Arms) 4 試煉昇華順序</h2>
+          <span class="badge tag-new">打擊爆發 ＋ 吸血溢出坦度</span>
+        </div>
+        <div id="duelist-asc-grid" class="grid-2"></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card stack-sm">
+          <h3 class="divider">🌳 天賦樹走法與版本關鍵變動</h3>
+          <div class="subcard small">
+            <strong>點數分配概覽（Early Endgame 70+）</strong>
+            <p class="muted" style="margin:4px 0 0;"><code>Main 主幹: 4/123</code> · <strong style="color:var(--error);">Set 1 紅線: 10/30</strong>（全點傷害）· <code>Set 2: 30/30</code> · <strong style="color:#38bdf8;">Set 3 藍線: 17/30</strong>（全點招架效果放大王戰 DPS）。</p>
+          </div>
+          <div class="subcard small">
+            <strong style="color:var(--warning);">⚠️ 12/13 & 12/16 重大路線轉向</strong>
+            <p class="muted" style="margin:4px 0 0;">終局已經<strong>棄用純元素路線改行純物理主體</strong>，並且<strong>正式移除巨人之血 (Giant's Blood)</strong> 以換取更高生存坦度！千祈唔好照舊版點巨人之血。</p>
+          </div>
+          <div class="subcard small">
+            <strong style="color:var(--success);">📅 作者更新日誌摘要 (12/12 – 12/24)</strong>
+            <ul class="muted">
+              <li><strong>12/12</strong>：更新 1.0 新天賦樹與能量球機制。</li>
+              <li><strong>12/13</strong>：由元素轉純物理終局。</li>
+              <li><strong>12/16</strong>：移除巨人之血，強化生存坦度。</li>
+              <li><strong>12/18–22</strong>：新增全螢幕終局版、做劍指南、Speed 版。</li>
+              <li><strong>12/24 (1.0.1)</strong>：旋風斬大 Buff ＋ 蝙蝠魔偶 (Bat Idol) 單鍵黑科技！</li>
+            </ul>
+          </div>
+        </div>
+        <div class="card stack-sm">
+          <h3 class="divider">❓ 常見 Q&A 與 T15 避坑檢查</h3>
+          <div class="subcard small">
+            <strong style="color:var(--primary);">Q1：點解前期旋風斬感覺好弱？</strong>
+            <p class="muted" style="margin:4px 0 0;">1.0 開服前 GGG 曾暗砍旋風斬低階傷害，必須靠「Set 3 雙持綠獠牙入雙姿態 ＋ 覆滅之兆感電地面」先會發力；未齊裝前請堅持用 <code>浴血之刃＋充能斬</code> 過完章節。</p>
+          </div>
+          <div class="subcard small">
+            <strong style="color:var(--primary);">Q2：綠獠牙 / 覆滅之兆太貴買唔起點算？</strong>
+            <p class="muted" style="margin:4px 0 0;">平價解法：① 繼續用 <code>充能斬</code> 農通貨；② 買把 <code>長卷 (Hiltless)</code> 過渡；③ 只買 <strong>1 把綠獠牙</strong>（2 把只係手感 QoL）配合 <code>招架 (Parry)</code> 一樣打到。</p>
+          </div>
+          <div class="subcard small">
+            <strong style="color:var(--error);">Q3：入 T15+ 覺得脆、俾金怪 2–3 下秒？</strong>
+            <p class="muted" style="margin:4px 0 0;">必查：① 3 昇 <strong>防禦架勢（生命偷取溢出）</strong>點咗未？② 血水有冇跟等級換最新兼著 <code>生皮腰帶</code>？③ 全身裝備有冇出最大生命＋護甲基底？④ 打怪前記得用 <code>無畏突刺</code>（盛怒 I）起手疊怒！</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-duelist-gear" class="tab-panel hidden stack">
+      <div class="card stack-sm">
+        <div class="row-start">
+          <div>
+            <h2>🔍 決鬥者／萬兵之王 專屬商人篩選 Regex（一鍵複製）</h2>
+            <p class="small muted" style="margin:2px 0 0;">貼落城鎮商人搜尋欄（包含前後雙引號）：同時高亮 <strong>10%/15% 移速鞋</strong>、<strong>物理傷害</strong>、<strong>+近戰技能等級</strong>、<strong>攻擊速度</strong>！</p>
+          </div>
+          <button id="copy-duelist-regex" class="btn btn-sm btn-primary">📋 一鍵複製決鬥者 Regex</button>
+        </div>
+        <pre id="duelist-regex-code">"(10|15)% i.+mov|[ia].*ph.*da|^\+.*ee skills$|ck spe"</pre>
+      </div>
+
+      <div class="card stack-sm">
+        <div class="row divider">
+          <h2>🛡️ 全部位裝備基底、核心傳奇與稀有詞綴優先順序</h2>
+          <span class="small muted">前期一律優先 <strong>物理傷害</strong>，元素傷只推閃電</span>
+        </div>
+        <div id="duelist-gear-grid" class="grid-2"></div>
+        <div class="subcard small">
+          <strong style="color:var(--primary);">📌 作者強調的 4 大裝備鐵律</strong>
+          <ol class="muted">
+            <li><strong>永遠更新藥劑</strong>：血水／魔水一定要時刻跟上自己角色等級！</li>
+            <li><strong>防具基底優先護甲 / 護甲+能量護盾</strong>：前期坦度最直接來源。</li>
+            <li><strong>全身出滿最大生命</strong>：每個可以出生命詞綴嘅部位都要盡量有生命。</li>
+            <li><strong>武器只睇最高物理 DPS</strong>：雙手劍物傷越高，食元素地面／鮮血強化嘅收益越大。</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-duelist-quest" class="tab-panel hidden stack">
+      <div class="card stack-sm">
+        <div class="row">
+          <div>
+            <h2>✅ 萬兵之王專屬 Act 1–6 永久獎勵選擇清單</h2>
+            <p class="small muted" style="margin:2px 0 0;">依 Ronarray 攻略訂製（獨立儲存在瀏覽器，唔會覆蓋煉獄使者進度）。留意 <strong>Act 3 毒液揀暈眩門檻</strong> 同 <strong>Act 4 全選抗性＋30% 全域防禦</strong>。</p>
+          </div>
+          <button id="reset-duelist-quest" class="btn btn-sm">重置萬兵進度</button>
+        </div>
+        <div class="progress-track"><div id="duelist-quest-bar" class="progress-fill" style="width:0%"></div></div>
+      </div>
+      <div id="duelist-quest-container" class="stack"></div>
+    </section>
+
     <!-- Footer Markdown Docs Links -->
     <footer class="card" style="padding:14px 18px;">
       <div class="row">
@@ -391,6 +613,7 @@
           <a href="./04-gear-vendor-regex-crafting.md">04-Regex與製作</a>
           <a href="./05-conquerors-league-and-endgame.md">05-賽季與異界</a>
           <a href="./06-atlas-tree-routing-1.0.md">06-輿圖走法</a>
+          <a href="./07-duelist-master-at-arms-cyclone.md">07-萬兵之王旋風斬</a>
           <a href="./sources.md">參考來源</a>
         </div>
       </div>
@@ -840,6 +1063,404 @@
       renderAtlasSteps();
     });
     renderAtlasSteps();
+
+    // =======================================================
+    // CLASS 2: DUELIST MASTER AT ARMS (萬兵之王) DATA & LOGIC
+    // =======================================================
+    const DUELIST_STAGES = {
+      early_endgame: {
+        title: "🌀 Early Endgame (70+)：雙武器組自動切換旋風斬（核心完全體起步）",
+        badge: "核心主力 · 本攻略重點",
+        badgeCls: "tag-rework",
+        req: "必備啟動裝：覆滅之兆 (Wake of Destruction) 鞋子 ＋ Weapon Set 3 雙持綠獠牙 (Greentusk) × 2（至少 1 把＋稀有劍）＋ Weapon Set 1 高物理 DPS 雙手劍。",
+        steps: [
+          "步驟 ①：按「無畏突刺 (Engage)」→ 角色自動切換至 Set 3 雙持綠獠牙，突刺消耗招架拿狂怒球，並靠盛怒 I 開始儲怒。",
+          "步驟 ②：立即按「角鬥士之威 (Gladiator's Prowess)」→ 同樣在 Set 3 雙持下施放，一次同時進入【血腥姿態＋沙戮姿態】雙姿態！",
+          "步驟 ③：長按「旋風斬 (Cyclone)」→ 角色自動切回 Set 1 高物傷雙手劍！因處於雙姿態會自動噴出血浪＋沙盤，同時踩過「覆滅之兆」留下的感電地面吸收額外電傷兼上感電。",
+          "步驟 ④：打王或金怪前補吼「威嚇 (Intimidate)」賦能衝擊波，維持旋轉 6–8 秒後再重複 ① → ② → ③ 循環！"
+        ],
+        tip: "💡 記住：未買到覆滅之兆＋綠獠牙之前，唔好勉強轉旋風斬；資金有限可先用 1 把綠獠牙＋稀有劍放 Set 3，或過渡用「長卷 Hiltless」雙手劍白嫖血浸狀態。"
+      },
+      campaign: {
+        title: "🌱 章節開荒期 (Act 1 – Act 6 / Lvl 1–65)：浴血之刃 ＋ 充能斬",
+        badge: "開荒必用 · 切忌早轉旋風",
+        badgeCls: "tag-new",
+        req: "零暗金需求！一把高物理 DPS 雙手劍即可順推全六章；若有預算可於 Lv 27 換傳奇雙手劍「長卷 (Hiltless)」自動保血浸。",
+        steps: [
+          "步驟 ①：按住「浴血之刃 (Bloodied Blade)」→ 進入【準備姿態 (Ready Stance)】並疊加盛怒 (Rage)。",
+          "步驟 ②：立刻施放「充能斬 (Charged Slash)」→ 在準備姿態下自動施展大範圍旋轉斬擊，射出 5 發連鎖閃電投射物並大機率感電敵人！",
+          "步驟 ③：重複「浴血之刃 (按住進準備) → 充能斬 (大範圍爆發)」循環清圖與打王。",
+          "步驟 ④：寶石升級順序永遠優先升爆「充能斬 (Charged Slash)」——浴血之刃只係負責開姿態同儲怒！"
+        ],
+        tip: "💡 1.0 上線前 GGG 偷砍過早期旋風斬傷害，一定要等 70+ 齊咗雙姿態＋感電/鮮血地面裝備先轉，前期充能斬清圖打王都快得多。"
+      },
+      bat_idol: {
+        title: "🦇 1.0.1 終局進化 (Late Endgame / Speed)：蝙蝠魔偶 (Bat Idol) 單鍵旋風斬",
+        badge: "1.0.1 最新黑科技 · 12/24 更新",
+        badgeCls: "tag-set3",
+        req: "核心配件：1.0.1 實裝掉落嘅「蝙蝠魔偶 (Bat Idol)」（需求 Lv 50，限鑲嵌 1 粒），鑲嵌落高跑速、高血抗稀有鞋！",
+        steps: [
+          "原理 ①：蝙蝠魔偶鑲落鞋子後，【移動時自動掉落鮮血地面】（每秒造成等同於 25% 最大生命嘅物理傷害）。",
+          "原理 ②：旋風斬在鮮血地面上旋轉時會自動轉化為【鮮血強化狀態】，唔使再靠覆滅之兆感電鞋！",
+          "效果 ③：解放鞋子部位換穿高移速＋血抗稀有鞋，搭配 1.0.1 旋風斬 +28% More 基礎傷同免費猛攻，達成極速【單鍵清圖】！",
+          "進階 ④：照順序由 Early Endgame → Endgame → Full Screen → Speed (NO JEWEL / High-End) 逐步升級。"
+        ],
+        tip: "💡 1.0.1 後旋風斬最小引導時間同收招後搖大幅縮短，配蝙蝠魔偶轉圖完全唔卡手！"
+      }
+    };
+
+    const DUELIST_TROUBLESHOOT = [
+      { id: "dts-1", text: "Weapon Set 3 已裝備「綠獠牙 (Greentusk) × 2」（或至少 1 把綠獠牙＋1 把稀有單手劍），用無畏突刺開啟姿態" },
+      { id: "dts-2", text: "實戰有按「角鬥士之威 (Gladiator's Prowess)」同時進入【血腥＋沙戮雙姿態】" },
+      { id: "dts-3", text: "技能面板已鎖定：「角鬥士之威」與「無畏突刺」只用 Weapon Set 3 ONLY；其餘所有技能只用 Weapon Set 1 ONLY（放雙手劍）" },
+      { id: "dts-4", text: "已裝備「覆滅之兆 (Wake of Destruction)」提供感電地面（或 1.0.1 稀有鞋鑲嵌蝙蝠魔偶提供鮮血地面）" },
+      { id: "dts-5", text: "傷害或清圖手感仍偏弱時，幫「旋風斬 (Cyclone)」補插「先祖怒嚎 I (Ancestral Call I)」輔助" },
+      { id: "dts-6", text: "輸出循環嚴格跟足：無畏突刺 (Engage) → 角鬥士之威 (Gladiator's Prowess) → 旋風斬 (Cyclone)，每 6–8 秒重複一次" }
+    ];
+
+    const DUELIST_GEMS = [
+      {
+        num: "1", name: "旋風斬 (Cyclone)", tag: "🔴 Set 1 主力", tagCls: "tag-removed",
+        supports: ["盛怒鍛造 II (Rageforged II)", "萌發 II (Burgeon II)", "疾速攻擊 II (Rapid Attacks II)", "近身戰 II (Close Combat II)"],
+        note: "異界主力輸出，鎖定 Weapon Set 1 雙手劍！若感覺清圖/爆發不足，作者建議可調配換入「先祖怒嚎 I (Ancestral Call I)」。"
+      },
+      {
+        num: "2", name: "威嚇 (Intimidate)", tag: "🔴 Set 1 戰吼", tagCls: "tag-rework",
+        supports: ["孜孜不倦 (Tireless)", "增幅光環 II (Magnified Area II)"],
+        note: "戰吼使附近敵人受威嚇，並賦能後續近戰攻擊觸發傷害衝擊波；消耗耐力球可無視冷卻。"
+      },
+      {
+        num: "3", name: "鮮血之捷 (Herald of Blood)", tag: "💠 精魂 30", tagCls: "tag-nerf",
+        supports: ["處刑 II (Execute II)", "護甲破壞者 II (Armour Demolisher II)"],
+        note: "常駐精魂光環（30 精魂）：以失血擊殺敵人引發大範圍血腥爆炸，清圖連鎖極爽兼破甲。"
+      },
+      {
+        num: "4", name: "角鬥士之威 (Gladiator's Prowess)", tag: "🔵 Set 3 雙持", tagCls: "tag-set3",
+        supports: ["腐蝕沙塵 (Eroding Sands)", "先祖優勢 (Ancestral Advantage)"],
+        note: "必須鎖定 Weapon Set 3（雙持綠獠牙）！消耗受招架／狂怒球一次同時進入【血腥＋沙戮雙姿態】並射出沙盤。"
+      },
+      {
+        num: "5", name: "無畏突刺 (Engage)", tag: "🔵 Set 3 雙持", tagCls: "tag-set3",
+        supports: ["疾速攻擊 I (Rapid Attacks I)", "盛怒 I (Rage I)"],
+        note: "鎖定 Weapon Set 3 起手技！消耗目標受招架減益引發爆炸＋給予狂怒球，同時係 Early Endgame 重要嘅盛怒來源。"
+      },
+      {
+        num: "6", name: "充能斬 (Charged Slash)", tag: "🌱 開荒過渡", tagCls: "tag-new",
+        supports: ["閃電同調 (Lightning Attunement)", "元素武裝 II (Elemental Armament II)", "先祖怒嚎 I (Ancestral Call I)", "活體閃電 (Living Lightning)"],
+        note: "章節開荒必用主力！未齊覆滅之兆＋綠獠牙前，配合「浴血之刃 (Bloodied Blade)」準備姿態順推全六章。"
+      },
+      {
+        num: "7", name: "狂戰 (Berserk)", tag: "💠 精魂 30", tagCls: "tag-nerf",
+        supports: ["活力 II (Vitality II)"],
+        note: "常駐精魂光環（30 精魂）：大幅強化盛怒傷害增益，串「活力 II」補每秒生命回復，與鮮血之捷合計剛好 60 精魂。"
+      }
+    ];
+
+    const DUELIST_ASC = [
+      {
+        order: "1 昇 (2點)", node: "多重大師 (Manifold Master)", choice: "武器專精：堅定 (Weapon Mastery: Determination)", cls: "tag-rework",
+        desc: "必須指定套用喺【Weapon Set 1】雙手劍主戰組！為劍類打擊技能提供全面基礎加成，開局即點。"
+      },
+      {
+        order: "2 昇 (4點)", node: "成長歲月 (Formative Years)", choice: "競技場之血 (Blood of the Arena)", cls: "tag-removed",
+        desc: "物理擊中造成「失血 (Blood Loss)」，並依據目標失血量進行生命偷取！與鮮血之捷完美聯動，輸出與回血雙起飛。"
+      },
+      {
+        order: "3 昇 (6點)", node: "防禦架勢 (Defensive Styles)", choice: "生命偷取溢出 (Life Leech Overflow)", cls: "tag-new",
+        desc: "生命偷取可突破最大生命上限（滿血時保留 20% 偷取量）。萬兵之王防暴斃、站擼異界 T15+ 嘅核心坦度來源！"
+      },
+      {
+        order: "4 昇 (8點)", node: "戰鬥傳統 (Traditions of Combat)", choice: "瓦爾神器 (Vaal Artifacts)", cls: "tag-set3",
+        desc: "終局第 4 次試煉收尾大點，進一步放大萬兵之主嘅終局戰力上限。"
+      }
+    ];
+
+    const DUELIST_GEAR = [
+      { slot: "主武器 (Set 1 · 雙手劍)", uniq: "高物傷稀有雙手劍 ／ 過渡：長卷 (Hiltless，Lv 27 自帶血浸)", prio: "任何物理傷害 > +近戰技能等級 > 攻擊速度 > 閃電 / 冰冷傷害", note: "雙手劍總傷害高過雙持！優先堆高物傷，因為旋風斬可以食感電/鮮血地面白嫖額外傷。" },
+      { slot: "副武器 (Set 3 · 雙持單手劍)", uniq: "綠獠牙 (Greentusk) × 2（預算緊先用 1 把＋稀有單手劍）", prio: "綁定 Set 3 專開「無畏突刺」與「角鬥士之威」", note: "綠獠牙賦予招架並延長受招架時間 +1 秒，係 Set 3 觸發雙姿態爆發嘅靈魂裝。" },
+      { slot: "鞋子 (Boots)", uniq: "70+ 必備：覆滅之兆 (Wake of Destruction) ／ 1.0.1 後期：稀有鞋＋蝙蝠魔偶", prio: "移動速度 > 最大生命 > 元素抗性", note: "前期靠覆滅之兆掉感電地面；1.0.1 入手蝙蝠魔偶後可改穿高跑速稀有鞋＋鮮血地面單鍵轉。" },
+      { slot: "胸甲 & 頭盔 (Body / Helm)", uniq: "護甲 (Armour) 或 護甲＋能量護盾 (Armour / ES) 基底", prio: "最大生命 > 元素抗性 > 高護甲值", note: "前期防禦核心基底，唔好揀純閃避紙甲；全身儘量每件都有生命詞綴。" },
+      { slot: "手套 (Gloves)", uniq: "護甲 / 護甲+ES 稀有手套", prio: "物理攻擊點傷 > 攻擊速度 > 最大生命 > 元素抗性", note: "點傷同攻速提升最大，其次補生命與抗性。" },
+      { slot: "戒指 (Rings)", uniq: "前期優先物理點傷稀有戒（有元素傷揀閃電）", prio: "物理傷害 > 最大生命 > 閃電 / 冰冷點傷 > 抗性", note: "閃電點傷比火/冰更夾決鬥者早期充能斬與感電技能組。" },
+      { slot: "項鍊 (Amulet)", uniq: "補屬性基底（力量 / 敏捷 / 智慧）", prio: "+近戰技能等級 > 屬性 (力/敏/智) > 最大生命 > 抗性", note: "前期平衡力 50 / 敏 20 / 智 15 寶石需求嘅最主要來源！" },
+      { slot: "腰帶 & 藥劑 (Belt / Flasks)", uniq: "生皮腰帶 (Rawhide Belt) 或任何「藥劑生命回復提高」基底", prio: "腰帶：最大生命 > 元素抗性｜血水務必時刻跟上角色等級", note: "血水唔更新會喺異界極易暴斃，6 格護符記得插防暈眩/防冰凍。" }
+    ];
+
+    const DUELIST_QUESTS = [
+      { act: "Act 1–2｜開荒基礎獎勵", items: [
+        { id: "dq-a1-cold", loc: "Act 1 清除營地 — 腐敗群落貝拉", reward: "+10% 永久冰冷抗性", note: "必打支線", tag: "tag-new" },
+        { id: "dq-a1-sp", loc: "Act 1 弗雷索恩 — 迷霧之王", reward: "+30 永久精魂 (Spirit)", note: "開「鮮血之捷 (30)」必備！", tag: "tag-rework" },
+        { id: "dq-a1-hp", loc: "Act 1 奧格姆莊園 — 蠟燭祭司", reward: "+20 最大生命", note: "必拎基礎生命", tag: "tag-new" },
+        { id: "dq-a2-med", loc: "Act 2 泰坦之谷 — 獎章 (Valley of the Titans)", reward: "+30% 護符充能獲取 ＋ +1 護符欄位", note: "Ronarray 指定選擇，貼臉轉王極需護符", tag: "tag-set3" },
+        { id: "dq-a2-lt", loc: "Act 2 戴莎尖塔 — 加魯漢姊妹", reward: "+10% 永久閃電抗性", note: "必打支線", tag: "tag-new" }
+      ]},
+      { act: "Act 3｜關鍵不可逆選擇 & 精魂", items: [
+        { id: "dq-a3-ven", loc: "Act 3 毒液墓穴 — 毒液藥劑 (Venom Draught)", reward: "★ 必選：+25% 暈眩門檻 (Stun Threshold)", note: "不可逆！近戰轉旋風斬最怕被敲暈斷引導", tag: "tag-removed" },
+        { id: "dq-a3-sp", loc: "Act 3 沼澤女巫 (Ignagduk)", reward: "+30 永久精魂（累計 60 精魂！）", note: "開齊「鮮血之捷 30 + 狂戰 30」就靠佢", tag: "tag-rework" },
+        { id: "dq-a3-fr", loc: "Act 3 祭壇 — 黑顎殘骸", reward: "+10% 永久火焰抗性", note: "必打支線", tag: "tag-new" }
+      ]},
+      { act: "Act 4｜亡者大廳紋身 & 岡姆防禦", items: [
+        { id: "dq-a4-pr", loc: "Act 4 廢棄監獄 — 正義女神 (Goddess of Justice)", reward: "★ 必選：+30% 藥劑生命回復", note: "配生皮腰帶救命能力翻倍", tag: "tag-set3" },
+        { id: "dq-a4-tat", loc: "Act 4 亡者大廳 — 三大試煉紋身 (Tattoos)", reward: "★ 全選抗性：+5% 火抗 / +5% 冰抗 / +5% 電抗", note: "Tasalio / Ngamahu / Tawhoa 全部揀抗性！", tag: "tag-new" },
+        { id: "dq-a4-def", loc: "Act 4 鯊魚鰭 / 部落醫藥 (Great White One / Tribal Medicine)", reward: "★ 必選：+30% 全域護甲、閃避與能量護盾 (Kaom)", note: "大幅強化近戰全身防禦面板", tag: "tag-rework" }
+      ]},
+      { act: "Act 5–6 & 七柱｜終局完整屬性", items: [
+        { id: "dq-pil", loc: "七柱獎勵 (Pillars)", reward: "★ 揀：移動速度 (Movement Speed) 或 全域防禦 (Global Defense)", note: "刷圖揀跑速、覺得脆揀全域防禦", tag: "tag-set3" },
+        { id: "dq-a5-sp", loc: "Act 5 凋落陵墓 (Blighted Crypt) & 水車 (The Cisterns)", reward: "+40 永久精魂（合計 100）＋ +5% 最大生命", note: "1.0 Act 5 補齊最後精魂同最大生命！", tag: "tag-rework" }
+      ]}
+    ];
+
+    let activeClass = "duelist";
+    try {
+      const savedClass = localStorage.getItem("poe2_1_0_active_class_v1");
+      if (savedClass === "infernalist" || savedClass === "duelist") activeClass = savedClass;
+    } catch (e) {}
+
+    const DUELIST_TS_KEY = "poe2_1_0_duelist_ts_v1";
+    let duelistTsChecked = {};
+    try { duelistTsChecked = JSON.parse(localStorage.getItem(DUELIST_TS_KEY) || "{}"); } catch (e) {}
+
+    const DUELIST_QUEST_KEY = "poe2_1_0_duelist_quest_v1";
+    let duelistQuestChecked = {};
+    try { duelistQuestChecked = JSON.parse(localStorage.getItem(DUELIST_QUEST_KEY) || "{}"); } catch (e) {}
+
+    function renderDuelistStage(key) {
+      const s = DUELIST_STAGES[key];
+      const el = document.getElementById("duelist-stage-detail");
+      if (!el || !s) return;
+      el.innerHTML = `
+        <div class="subcard stack-sm">
+          <div class="row">
+            <h3>${s.title}</h3>
+            <span class="badge ${s.badgeCls}">${s.badge}</span>
+          </div>
+          <div class="small" style="padding:10px; border-radius:8px; background:var(--card); border:1px solid var(--border);">
+            <strong style="color:var(--primary);">啟動條件：</strong>${s.req}
+          </div>
+          <div class="stack-sm small">
+            ${s.steps.map(st => `<div style="padding:8px 10px; border-radius:8px; background:var(--card); border:1px solid var(--border);">${st}</div>`).join("")}
+          </div>
+          <div class="small muted">${s.tip}</div>
+        </div>
+      `;
+    }
+
+    function renderDuelistTroubleshoot() {
+      const el = document.getElementById("duelist-troubleshoot-list");
+      const prog = document.getElementById("duelist-ts-progress");
+      const done = DUELIST_TROUBLESHOOT.filter(i => duelistTsChecked[i.id]).length;
+      if (prog) prog.textContent = `${done} / ${DUELIST_TROUBLESHOOT.length}`;
+      if (!el) return;
+      el.innerHTML = DUELIST_TROUBLESHOOT.map((it, idx) => {
+        const isDone = !!duelistTsChecked[it.id];
+        return `
+          <label class="check-item">
+            <input type="checkbox" data-dts-id="${it.id}" ${isDone ? "checked" : ""} />
+            <span class="badge mono ${isDone ? "tag-new" : "tag-rework"}" style="flex-shrink:0;">${idx + 1}</span>
+            <span class="small ${isDone ? "check-done" : ""}" style="flex:1;">${it.text}</span>
+          </label>
+        `;
+      }).join("");
+      el.querySelectorAll('input[data-dts-id]').forEach(cb => {
+        cb.addEventListener("change", e => {
+          duelistTsChecked[e.target.dataset.dtsId] = e.target.checked;
+          try { localStorage.setItem(DUELIST_TS_KEY, JSON.stringify(duelistTsChecked)); } catch (err) {}
+          renderDuelistTroubleshoot();
+        });
+      });
+    }
+
+    function renderDuelistGems() {
+      const el = document.getElementById("duelist-gems-grid");
+      if (!el) return;
+      el.innerHTML = DUELIST_GEMS.map(g => `
+        <div class="subcard stack-sm">
+          <div class="row">
+            <div style="font-weight:700;"><span class="mono" style="color:var(--primary); margin-right:6px;">#${g.num}</span>${g.name}</div>
+            <span class="badge ${g.tagCls}">${g.tag}</span>
+          </div>
+          <div class="badges">
+            ${g.supports.map(sp => `<span class="small" style="padding:2px 8px; border-radius:6px; background:var(--card); border:1px solid var(--border);">${sp}</span>`).join("")}
+          </div>
+          <div class="small muted">${g.note}</div>
+        </div>
+      `).join("");
+    }
+
+    function renderDuelistAsc() {
+      const el = document.getElementById("duelist-asc-grid");
+      if (!el) return;
+      el.innerHTML = DUELIST_ASC.map(a => `
+        <div class="subcard stack-sm">
+          <div class="row">
+            <span class="badge ${a.cls}">${a.order}</span>
+            <span class="small" style="font-weight:700; color:var(--primary);">▶ ${a.choice}</span>
+          </div>
+          <div style="font-weight:700;">${a.node}</div>
+          <div class="small muted">${a.desc}</div>
+        </div>
+      `).join("");
+    }
+
+    function renderDuelistGear() {
+      const el = document.getElementById("duelist-gear-grid");
+      if (!el) return;
+      el.innerHTML = DUELIST_GEAR.map(g => `
+        <div class="subcard stack-sm small">
+          <div style="font-weight:700; font-size:14px;">${g.slot}</div>
+          <div><strong style="color:var(--primary);">基底／傳奇：</strong>${g.uniq}</div>
+          <div><strong style="color:var(--success);">詞綴優先：</strong><code>${g.prio}</code></div>
+          <div class="muted">${g.note}</div>
+        </div>
+      `).join("");
+    }
+
+    function updateHeaderProgressForClass() {
+      const lbl = document.getElementById("header-progress-label");
+      const txt = document.getElementById("header-progress-text");
+      const pct = document.getElementById("header-progress-pct");
+      if (activeClass === "duelist") {
+        const all = DUELIST_QUESTS.flatMap(g => g.items);
+        const done = all.filter(i => duelistQuestChecked[i.id]).length;
+        const p = Math.round((done / all.length) * 100);
+        if (lbl) lbl.textContent = "萬兵章節進度";
+        if (txt) txt.textContent = `${done} / ${all.length}`;
+        if (pct) pct.textContent = `${p}%`;
+      } else {
+        const all = CHECKLIST_DATA.flatMap(g => g.items);
+        const done = all.filter(i => checkedMap[i.id]).length;
+        const p = Math.round((done / all.length) * 100);
+        if (lbl) lbl.textContent = "煉獄章節進度";
+        if (txt) txt.textContent = `${done} / ${all.length}`;
+        if (pct) pct.textContent = `${p}%`;
+      }
+    }
+
+    function renderDuelistQuests() {
+      const el = document.getElementById("duelist-quest-container");
+      const all = DUELIST_QUESTS.flatMap(g => g.items);
+      const done = all.filter(i => duelistQuestChecked[i.id]).length;
+      const p = Math.round((done / all.length) * 100);
+      const bar = document.getElementById("duelist-quest-bar");
+      if (bar) bar.style.width = `${p}%`;
+      if (activeClass === "duelist") updateHeaderProgressForClass();
+      if (!el) return;
+      el.innerHTML = DUELIST_QUESTS.map(group => `
+        <div class="card stack-sm">
+          <div style="font-weight:700; color:var(--primary); border-bottom:1px solid var(--card-border); padding-bottom:6px;">${group.act}</div>
+          ${group.items.map(it => {
+            const isDone = !!duelistQuestChecked[it.id];
+            return `
+              <label class="check-item">
+                <input type="checkbox" data-dq-id="${it.id}" ${isDone ? "checked" : ""} />
+                <div class="${isDone ? "check-done" : ""}" style="flex:1; min-width:0;">
+                  <div class="badges" style="gap:6px;">
+                    <strong style="font-size:13px;">${it.reward}</strong>
+                    <span class="badge ${it.tag}">${it.loc}</span>
+                  </div>
+                  <div class="small muted" style="margin-top:2px;">${it.note}</div>
+                </div>
+              </label>
+            `;
+          }).join("")}
+        </div>
+      `).join("");
+      el.querySelectorAll('input[data-dq-id]').forEach(cb => {
+        cb.addEventListener("change", e => {
+          duelistQuestChecked[e.target.dataset.dqId] = e.target.checked;
+          try { localStorage.setItem(DUELIST_QUEST_KEY, JSON.stringify(duelistQuestChecked)); } catch (err) {}
+          renderDuelistQuests();
+        });
+      });
+    }
+
+    function activateTabInNav(navId, tabName) {
+      const nav = document.getElementById(navId);
+      if (!nav) return;
+      nav.querySelectorAll(".tab-btn").forEach(b => {
+        b.setAttribute("aria-selected", b.dataset.tab === tabName ? "true" : "false");
+      });
+      document.querySelectorAll(".tab-panel").forEach(p => {
+        p.classList.toggle("hidden", p.id !== `tab-${tabName}`);
+      });
+    }
+
+    function switchClass(cls) {
+      activeClass = cls;
+      try { localStorage.setItem("poe2_1_0_active_class_v1", cls); } catch (e) {}
+      document.querySelectorAll(".class-btn").forEach(b => {
+        b.setAttribute("aria-pressed", b.dataset.class === cls ? "true" : "false");
+      });
+      const navInf = document.getElementById("nav-infernalist");
+      const navDue = document.getElementById("nav-duelist");
+      const hTitle = document.getElementById("header-title");
+      const hSub = document.getElementById("header-subtitle");
+      const hBadge = document.getElementById("header-class-badge");
+
+      if (cls === "duelist") {
+        if (navInf) navInf.classList.add("hidden");
+        if (navDue) navDue.classList.remove("hidden");
+        if (hTitle) hTitle.textContent = "⚔️ POE2 1.0 萬兵之王 (Master at Arms) 旋風斬中文全攻略面板";
+        if (hSub) hSub.textContent = "基於 Ronarray 1.0 / 1.0.1 攻略整理：開荒浴血＋充能斬 → 異界 Set 1/Set 3 雙武器組旋風斬、7 組寶石連線、昇華與雙天賦組、裝備 Regex、專屬章節獎勵。";
+        if (hBadge) hBadge.textContent = "Ronarray 旋風斬 / 充能斬";
+        activateTabInNav("nav-duelist", "duelist-flow");
+      } else {
+        if (navDue) navDue.classList.add("hidden");
+        if (navInf) navInf.classList.remove("hidden");
+        if (hTitle) hTitle.textContent = "🔥 POE2 1.0 煉獄使者 (Infernalist) 開荒互動攻略面板";
+        if (hSub) hSub.textContent = "專為 1.0 整理：昇華重製速查、三大流派切換、Act 1–6 永久獎勵打勾追蹤、一鍵複製商人 Regex、核心 75 點輿圖 1→30 路線圖。";
+        if (hBadge) hBadge.textContent = "女巫 · 煉獄使者昇華";
+        activateTabInNav("nav-infernalist", "builds");
+      }
+      updateHeaderProgressForClass();
+    }
+
+    document.querySelectorAll(".class-btn").forEach(btn => {
+      btn.addEventListener("click", () => switchClass(btn.dataset.class));
+    });
+
+    document.querySelectorAll(".dstage-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".dstage-pill").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderDuelistStage(btn.dataset.dstage);
+      });
+    });
+
+    const copyDueRegexBtn = document.getElementById("copy-duelist-regex");
+    if (copyDueRegexBtn) {
+      copyDueRegexBtn.addEventListener("click", () => {
+        const code = document.getElementById("duelist-regex-code").textContent;
+        navigator.clipboard.writeText(code).then(() => {
+          copyDueRegexBtn.textContent = "✅ 已複製！";
+          setTimeout(() => { copyDueRegexBtn.textContent = "📋 一鍵複製決鬥者 Regex"; }, 1800);
+        }).catch(() => {
+          copyDueRegexBtn.textContent = "請手動全選複製";
+        });
+      });
+    }
+
+    const resetDueQuestBtn = document.getElementById("reset-duelist-quest");
+    if (resetDueQuestBtn) {
+      resetDueQuestBtn.addEventListener("click", () => {
+        duelistQuestChecked = {};
+        try { localStorage.removeItem(DUELIST_QUEST_KEY); } catch (e) {}
+        renderDuelistQuests();
+      });
+    }
+
+    const _origRenderChecklist = renderChecklist;
+    renderChecklist = function() {
+      _origRenderChecklist();
+      updateHeaderProgressForClass();
+    };
+
+    renderDuelistStage("early_endgame");
+    renderDuelistTroubleshoot();
+    renderDuelistGems();
+    renderDuelistAsc();
+    renderDuelistGear();
+    renderDuelistQuests();
+    switchClass(activeClass);
   </script>
 </body>
 </html>

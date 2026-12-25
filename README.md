@@ -1,16 +1,16 @@
 # Path of Exile 2 (POE2) 1.0 — 煉獄使者 (Infernalist) 開荒攻略專案
 
-> **最後更新日期**：2026 年 12 月 10 日（針對 **1.0 正式版《Conquerors of Wraeclast / 瓦爾克拉斯征服者》**，12 月 11 日正式開服）
-> **職業**：女巫 (Witch) → 昇華：**煉獄使者 / 獄火師 (Infernalist)**
+> **最後更新日期**：2026 年 12 月 25 日（針對 **1.0 / 1.0.1 正式版《Conquerors of Wraeclast / 瓦爾克拉斯征服者》**）
+> **收錄職業**：① 女巫 → **煉獄使者 (Infernalist)** ｜ ② 決鬥者 → **萬兵之王／萬兵之主 (Master at Arms · 旋風斬／充能斬)**
 
 ---
 
 ## 🎯 專案簡介
 
-呢個 Project 整理咗 POE2 **1.0 正式版**（36,000 字官方 Patch Notes）入面所有同 **煉獄使者 (Infernalist)** 開荒、章節拓荒、裝備製作、新賽季機制同終局異界相關嘅最新攻略資訊。
+呢個 Project 整理咗 POE2 **1.0 / 1.0.1 正式版** 嘅雙職業互動開荒與終局攻略（**煉獄使者** ＋ **萬兵之王旋風斬**），涵蓋昇華配置、章節拓荒、商人 Regex、核心 75 點輿圖 1→30 實戰路線圖與最新 1.0.1 改動。
 
 > [!IMPORTANT]
-> **1.0 重大警告**：煉獄使者昇華喺 1.0 經歷咗**幾乎全面重製 (Major Rework)**！舊版 0.1–0.5 嘅攻略（例如依賴 `Bringer of Flame`、`Grinning Immolation`、`Seething Body` 或者舊版 25% 血量保留 Beidat 節點、狙擊手毒氣火牆流）**已經過時或被改動**，開荒前務必先睇 [`01-patch-1.0-infernalist-changes.md`](./01-patch-1.0-infernalist-changes.md)！
+> **1.0 重大警告**：煉獄使者昇華喺 1.0 經歷咗**幾乎全面重製 (Major Rework)**，而決鬥者「萬兵之王」亦喺 1.0.1 迎來旋風斬 +28% More 與蝙蝠魔偶 (`Bat Idol`) 大加強！開荒前務必對照本專案最新 1.0/1.0.1 版本。
 
 ---
 
@@ -23,6 +23,8 @@
 | [03-campaign-act1-to-act6-checklist.md](./03-campaign-act1-to-act6-checklist.md) | Act 1–4 永久獎勵 Checklist（精魂 / 天賦點 / 抗性 / 不可逆選擇提醒）+ Act 5–6 奧瑞亞斯須知 |
 | [04-gear-vendor-regex-crafting.md](./04-gear-vendor-regex-crafting.md) | 開荒商人篩選字串 (Vendor Regex)、各部位詞綴優先順序、通貨使用守則、1.0 緋紅鐵鍛造 |
 | [05-conquerors-league-and-endgame.md](./05-conquerors-league-and-endgame.md) | 1.0 新賽季《Conquerors of Wraeclast》攻略、三大陣營與攻城、NPC 指揮官、新版 75 點異界天賦樹 |
+| [06-atlas-tree-routing-1.0.md](./06-atlas-tree-routing-1.0.md) | 1.0 核心 75 點輿圖 1→30 分階段點法、三圖合一標記總圖、5 張免費傳奇圖地形速查 |
+| [07-duelist-master-at-arms-cyclone.md](./07-duelist-master-at-arms-cyclone.md) | **第二職業：萬兵之王 (`Master at Arms`) 旋風斬／充能斬完整中文攻略**（Ronarray 1.0.1 版：雙武器組 Set 1/3、7 組連線、昇華、裝備 Regex、排錯清單） |
 | [sources.md](./sources.md) | 線上最新參考資料與開服後追蹤更新連結（Maxroll / Mobalytics / PoE-Vault / PoE2DB） |
 
 ---
