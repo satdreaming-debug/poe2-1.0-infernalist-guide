@@ -213,3 +213,31 @@ Lvl 1–23 ──▶ Lvl 23–46 ──▶ Act 3–6 (Lvl 46–65) ──▶ Ear
 6. **`威嚇 (Intimidate)` Lv 3** `[爆發戰吼]`：`孜孜不倦 (Tireless)` · `冷卻恢復 II (Cooldown Recovery II)` · **`迴響戰吼 (Echoing Cry)`** · **`殘暴 II (Brutality II)`**
 7. **輔助與昇華格**：`招架 (Parry)` Lv 1 ＋ `競技場之血 (Blood of the Arena)` Lv 20（其餘依 `Gem Enthusiast` 補色）。
 
+---
+
+## 🗺️ 10. 萬兵之王輿圖 (Atlas) 點法次序與 Ronarray 1.0 賺錢刷法
+
+> **快速結論**：
+> 1. **核心 75 點（1 → 30 點次序）同煉獄使者完全一樣！**（同賽季角色仲係**全帳號共用**核心輿圖，唔使重點！）
+> 2. **真正要改嘅係 3 個免費隨時切換位**：**多選關鍵節點 (`Choice Nodes`)**、**輿圖大師 (`Doryani` / `Jado`)** 同 **6 棵機制樹優先順序**（完整詳解見 [06-atlas-tree-routing-1.0.md](./06-atlas-tree-routing-1.0.md) 第六節）。
+
+### 一、核心 75 點點法對照（Ronarray 1.0 實測一致）
+- **起手第 1–10 點**：同我哋之前嘅 1→30 圖完全吻合——Ronarray 喺 `My 1.0 ATLAS Tree Guide` 同樣**起手直搶三大億萬年節點**（`億萬年的宰制` → `億萬年的汙染` → `億萬年的惡化`）解決換界石＋解鎖總督/輻照碑牌 → 接 `突變怪物`＋`適應性生物學` → `卓越之境`＋雙先行者 → 頂端三神（`聖母/神性/聖祖之力`）。
+- **萬兵之王成型（3,000/4,500 溢出生命 ＋ 16k+ 護甲）後必切嘅多選節點**：
+  - **`前途旅程 (The Journey Ahead)`**：未硬先揀 `稀有度 +15%`／`群大小 +10%`，成型後切 **`+25% 怪物效用 (Effectiveness)`**（實測掉寶高於純稀有度！）。
+  - **`死敵崛起 (Nemesis Rising)`**：旋風斬有 `鮮血之捷` 連鎖爆炸，成型後揀 **`75% 稀有怪群多 1 名額外稀有怪`**（配深淵極爽）或 **`+25% 稀有怪效用`**。
+  - **`領主影響 / 所選之道`**：開荒揀神殿 → 刷深淵切 **盜賊流亡者 (`Rogue Exiles`)**、刷祭祀切 **召喚法陣 (`Summoning Circles`)**。
+  - **`傳說對決 (Fabled Showdown)`**：萬兵有 5 秒融王爆發，直接切 **`施加喺頭目身上多一層獎勵`**。
+
+### 二、輿圖大師 (`Atlas Masters`) — Ronarray 1.0 實測最推配置
+- **日常刷圖 / 深淵首選 → `Doryani`**：`Stitch the Flesh`（+1 復活）+ `Disengaged Safeties`（免費輻射 +1 等）+ `Evolutionary Pressure` + `Improved Calibration`。
+- **高投資三同類石板（裂痕 / 祭祀 / 譫妄）→ `Jado`**：`In The Wrong Hands` + `Partial Translations`（0–40% 石板增效）+ `Trove Seekers` / `Secrets of the Azmeri`。
+- **開荒衝階 (T1–T14) → `Hilda`**：`Mighty Prey` 必搶強化王升階換界石。
+
+### 三、萬兵之王 4 大專屬賺錢機制樹（比大探險更夾旋風斬！）
+1. **⚡ 零輿圖門檻開荒：Ronarray 速刷王流 (`Boss Rush`)** — 剛入異界未滿點即可刷！一路開高塔直走，做完祭祀/裂痕主線，**將 `國王的晉見` 同 `裂痕石` 放喺角色背包（唔好放倉先會出圖示）**，插普通換界石 1 分鐘秒王走人，順刷雙廳 (`Halls`) 與城塞賣仲裁者碎片。
+2. **💀 S-Tier 日常印神聖石：深淵 (`Abyss` 35 點)** — 旋風斬貼臉滿溢偷血＋鮮血連鎖炸怪完全剋制深淵怪海！點 **`邪惡寶藏 (Vile Treasures)` → 預兆** ＋ **`力量平衡 (Balance of Power)` → 預算通貨箱揀 `烏拉曼` / 博 `光之預兆` 揀 `阿姆那姆`（將虛空金怪拉出雲外再殺）** ＋ **`坑洞之主 (Lord of the Pit)` → 每關坑洞 +10% 效用**。
+3. **🩸 S-Tier 機體成型爆賺：祭祀 (`Ritual` 36 點)** — 原地轉圈祭祀之王！必點 `生於影中`、`Bring Forth the Unseen`、`Royal Tithe`、`Hour of the Nameless`、`Ongoing Chants`、`Umbral Gathering`；多選 `旅者之禮` 揀 **`玷污的 (Tainted)`**、`重振活力的獻祭` 揀 **`+10% 祭壇恩惠數量`**（跳過 `Royal Lenience`）。專盯高價預兆（`Whittling`、`Erasure`、`Annulment`），**全程延遲 (Defer) 到極平先買，留貢禮狂刷重骰**！
+4. **🟣 1.0.1 蝙蝠魔偶速刷：裂痕 (`Breach` 32 點) ／ 譫妄速推 (`Delirium` 31 點)** — 裂痕先點右路 **`育種計畫 (Breeding Program)`** 揀最貴胎贈 → `Shape the Chains` → `Tear Open the Rift`（跳過 `Reactive Hiveseeding`），石板 Regex：`"h ta" "ebl|ts f"`；譫妄點 **`夢魘重現 (Recurring Nightmares)`** 揀 **迷霧額外擴散至 +4 個地圖** 配 Jado 三塊石板，石板 Regex：`"m ta" "stac|m e"`。
+
+

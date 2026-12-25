@@ -1,21 +1,24 @@
 # 06 — POE2 1.0 輿圖 (Atlas) 走法、75 點天賦順序與刷錢策略指南
 
-> **資料更新日期**：2026 年 12 月 24 日（綜合 1.0 開服兩週後實測共識：Fubgun、ds_lily、Maxroll、ConquestCapped 1.0 數據解包、OutputLag、Mobalytics）
-> **適用角色**：煉獄使者 (Infernalist) — 召喚軍團 / 惡魔形態植物 / 堆魔力流
+> **資料更新日期**：2026 年 12 月 25 日（綜合 1.0 / 1.0.1 實測共識：Ronarray 1.0 Atlas/Abyss/Ritual 攻略、Fubgun、ds_lily、Redviles、Maxroll、ConquestCapped 1.0 數據解包）
+> **適用角色**：煉獄使者 (Infernalist) ＋ **萬兵之王 (Master at Arms · 旋風斬)**（見文末第六節專屬對照）
 
 ---
 
-## 🧭 一、入輿圖前必知嘅 4 條 1.0 鐵則（避走冤枉路！）
+## 🧭 一、入輿圖前必知嘅 5 條 1.0 鐵則（避走冤枉路！）
 
+0. **同賽季全帳號共用輿圖天賦樹（練第二隻角色唔使重點！）**
+   - 在 POE2 1.0，**輿圖進度與 75 點核心樹在同一個賽季內係全帳號角色共用**（只有 SSF 轉一般聯盟先會獨立）。如果你喺同一個 1.0 賽季同時玩「煉獄使者」同「萬兵之王」，核心 75 點已經共享；換角刷圖時只需**免費切換「多選關鍵節點 (Choice Nodes)」、「輿圖大師 (Masters)」同對應嘅「機制樹」**！
 1. **輿圖其實有「7 棵獨立天賦樹」，點數唔互通**
    - **核心樹（75 點）** + 6 棵機制樹（`Expedition` 24 點 / `Delirium` 31 點 / `Breach` 32 點 / `Abyss` 35 點 / `Ritual` 36 點 / `Temple` 36 點）。
    - **最重要**：外面開放輿圖嘅普通圖、高塔、城塞 (Citadels) **全部唔會俾核心 75 點**！想攞核心點數，一入終局必須**直衝先驅者要塞 (`Precursor Fortress`)** 推主線同打入面帶**金色大圓圈圖示 (`Ancient Modifiers`)** 嘅地圖！
 2. **核心點數「唔可以洗點」，但「最後會全部點滿 75/75」**
    - 核心樹每點都係大點 (Notables)，而且最終 75 點係點滿成棵樹，所以唔使驚「點錯廢號」，重點係**點嘅先後次序**！
    - 所有**多選關鍵節點 (`Choice Nodes`)** 都可以**隨時免費切換選項**（前期先揀安全/數量/掉寶，後期機體硬咗再免費轉怪物強化 Effectiveness）。
-3. **5 個免費白嫖節點 + 1 點角色隱藏天賦點**
+3. **5 個免費白嫖節點 + 1 點角色天賦 + 城堡主線 +35% 稀有度**
    - 首次進入以下 5 張傳奇圖會免費解鎖對應核心節點（唔扣 75 點），哪怕插低階白圖入去行一轉都必做：`Untainted Paradise`、`The Silent Cave`、`The Fractured Lake`、`The Ezomyte Megaliths`、`Moment of Zen`。
-   - **極易漏掉**：Origin Tower 後面嘅 **`Site of the Chosen`** 會俾額外 **+1 角色天賦點**！
+   - **極易漏掉**：Origin Tower 後面嘅 **`Site of the Chosen`（天選之地）** 會俾額外 **+1 免費角色天賦點**（Ronarray 特別強調必去）！
+   - **新賽季城堡主線必打一次**：佔領三座城堡並擊敗血色聖所吸血鬼王，會按陣營佔城數提供永久全圖稀有度加成（實測約 **+35% 物品稀有度**）。**省軍資神技（Fubgun 實測）**：城堡戰過路圖可以插 **T1 白換界石**（只扣 750 軍資，而唔係 T15 嘅 3,500）！
 4. **進要塞關卡前記得「留點數」**
    - 80 個核心節點入面有 48 個鎖咗喺要塞進度後面（Gateway / Enigma Chamber / Burning Monolith / Halls）。快打贏 Gateway 或灰燼仲裁者前，**留住 3–5 點唔好亂洗喺起點雜點**，一解鎖即刻搶入面最強大點！
 
@@ -113,3 +116,42 @@
   - 必點：`Reborn in Shadow` / `Royal Tithe` / `Invigorated Sacrifices`（多 10% 祭品選項） / `Traveller's Woe`（跳過 `Royal Lenience`）。
 - **Boss Rush（城塞碎片 / 要塞王）**：配合 1.0 城堡傳送與指揮官快速鋪路刷三座城塞（三塊危機碎片一套 ~3.6D）。
   - ⚠️ **1.0 規則提醒**：城塞碎片掉落**只睇換界石本身嘅掉圖率 (Waystone Drop Chance)，唔食石板詞綴**；另外 6 張特圖（`Jade Isles`、`Sacred Reservoir`、`Derelict Mansion`、`Sealed Vault` 及兩座 `Halls`）**一死即失敗**，一定要夠硬先刷！
+
+---
+
+## ⚔️ 六、萬兵之王 (Master at Arms · 旋風斬) 輿圖點法與 Ronarray 1.0 刷法對照
+
+> **一句總結**：**核心 75 點（1 → 30 點次序）完全一樣**（同賽季更係**全帳號共用**，唔使重點！）；但因為旋風斬係「高移速貼臉吸溢血＋全屏鮮血連鎖爆炸＋5 秒融王」嘅近戰速刷機體，喺以下 **3 個隨時免費切換位** 同煉獄使者有顯著分別：
+
+### 1. 多選關鍵節點 (`Choice Nodes`) 雙職業切換對照表
+
+| 多選節點 (繁中 / 英文) | 🔥 煉獄使者（偏安全／開箱） | ⚔️ 萬兵之王（成型 3k/4.5k 溢血＋16k 護甲） |
+| :--- | :--- | :--- |
+| **前途旅程** (`The Journey Ahead`) | 前期 `+10% 怪物群大小` 或 `+15% 稀有度` | 成型直接切 **`+25% 怪物效用 (Effectiveness)`**（Ronarray / Fubgun 實測掉寶高過稀有度！） |
+| **死敵崛起** (`Nemesis Rising`) | 前期 `+15% 稀有度` | 成型切 **`75% 稀有怪群多 1 名額外稀有怪`**（配深淵神效）或 **`+25% 稀有怪效用`** |
+| **領主影響 / 所選之道** | 開荒神殿 → 後期保險箱／精髓 | 刷深淵切 **盜賊流亡者 (`Rogue Exiles`)**；刷祭祀切 **召喚法陣 (`Summoning Circles`)** |
+| **傳說對決** (`Fabled Showdown`) | 開荒 `進王房重施神殿` 保命 | 萬兵 5 秒秒仲裁者，直接切 **`施加喺頭目身上多一層獎勵`** |
+| **地形精通** (`Biome Masteries`) | 前期避開怪物效用 | 森林/沙漠/沼澤直揀第 3 項（稀有怪／效用／群大小）；水域揀通貨箱 |
+
+### 2. 輿圖大師 (`Atlas Masters`) — Ronarray 1.0 實測推薦
+- **日常刷圖 / 深淵首選 → `Doryani`**：`Stitch the Flesh`（+1 復活）+ `Disengaged Safeties`（全圖免費輻射 +1 等）+ `Evolutionary Pressure` + `Improved Calibration`（Ronarray 喺 `My 1.0 ATLAS Tree Guide` 實測最常用）。
+- **高投資三同類石板（裂痕 / 祭祀 / 譫妄）→ `Jado`**：`In The Wrong Hands` + `Partial Translations`（0–40% 石板增效）+ `Trove Seekers` / `Secrets of the Azmeri` / `Keen Appraisal`。
+- **剛入異界衝 T1–T14 → `Hilda`**：`Mighty Prey` 必搶強化王升階換界石。
+
+### 3. 萬兵之王 4 大專屬賺錢機制樹點法優先順序（依機體階段選擇）
+
+1. **⚡ 零輿圖點數開荒賺錢：Ronarray 速刷王流 (`Boss Rush` · 1 分鐘 1 圖)**
+   - **適用**：剛打完章節、核心樹未滿 75 點嘅早期萬兵。
+   - **做法**：喺輿圖揀一個方向直線推進並開晒沿途高塔；先做完祭祀與裂痕主線；**把 `國王的晉見 (An Audience with the King)` 與 `裂痕石 (Breachstone)` 放喺角色身上背包（唔好放倉庫先會顯示圖示！）**，解鎖王房插普通換界石直衝殺王即走，順路打雙廳 (`Halls`) 與城塞賣高價仲裁者碎片。
+2. **💀 S-Tier 日常神聖石首選：深淵 (`Abyss` — 35 點，Ronarray 12/21 實測首推)**
+   - **契合度 ⭐⭐⭐⭐⭐**：深淵怪海密集，正好觸發 `鮮血之捷`＋`瑟薇拉` 全螢幕連鎖爆炸兼吃滿 3 昇吸血溢出！
+   - **優先點法**：`邪惡寶藏 (Vile Treasures)` 揀 **預兆 (`Omens`)** → `力量平衡 (Balance of Power)`（預算穩刷通貨箱揀 **`烏拉曼 Ulaman`**；專博高價 `光之預兆` / `深淵迴響` 揀 **`阿姆那姆 Amanamu`**，記得把虛空金怪拉出黑雲外再殺！）→ `坑洞之主 (Lord of the Pit)` 揀 **每關一個坑洞 +10% 深淵怪效用**（打箱子流改揀 20% 額外深淵）。
+   - **順路額外賺**：優先挑 **已淨化區域 (`Cleansed Areas`)** 刷深淵，專怪群必掉通貨兼出高價 `破裂石 (Fracturing Orb)`！
+3. **🩸 S-Tier 機體成型爆賺：祭祀 (`Ritual` — 36 點，Ronarray 12/20 實測親推)**
+   - **契合度 ⭐⭐⭐⭐⭐**：旋風斬喺祭祀紅圈內原地轉圈自動全清兼滿血偷取，係最舒服嘅祭祀機體之一。
+   - **優先點法**：先點 `生於影中 (Reborn in Shadow)`、`Bring Forth the Unseen`、`Royal Tithe`、`Hour of the Nameless`、`Ongoing Chants`、`Umbral Gathering` → 多選 `旅者之禮 (Traveller's Woe)` 揀 **`玷污的 (Tainted)`**、`重振活力的獻祭 (Invigorated Sacrifices)` 揀 **`+10% 祭祀神壇恩惠之物數量`**（**跳過 `Royal Lenience`**）。
+   - **Ronarray 賺錢操作**：盯緊高價預兆（`Omen of Whittling`、`Sinistral/Dextral Erasure`、`Sinistral/Dextral Annulment`，細獎 `Crystallisation`）；**切忌第一次見就即買！一路延遲 (`Defer`) 到極平先入手，留貢禮盡量多骰幾頁 (`Reroll`)！**
+4. **🟣 1.0.1 蝙蝠魔偶 Speed 專屬：裂痕 (`Breach` — 32 點) ／ 譫妄速推 (`Delirium Rush` — 31 點)**
+   - **裂痕 (32 點)**：先走右側點 **`育種計畫 (Breeding Program)`** 揀最貴胎贈（`奢華之胎贈 Lavish` 或 `華麗之胎贈 Ornate`）→ `Shape the Chains`（+30% 裂痕稀有怪效用）→ `Tear Open the Rift`（**跳過 `Reactive Hiveseeding`**）。配 **Jado**＋3–4 塊裂痕石板（Regex：`"h ta" "ebl|ts f"`）。
+   - **譫妄速推 (31 點)**：先點 `Is this about me... or you?`、`You can't scare me anymore!`、`I see your true nature now!` → 多選 **`夢魘重現 (Recurring Nightmares)`** 揀 **譫妄迷霧額外擴散至 +4 個地圖**。配 **Jado**＋3 塊譫妄石板（Regex：`"m ta" "stac|m e"`），6 詞換界石直衝地圖王，殺王先收霧！
+
