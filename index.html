@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>POE2 1.0 三職業互動攻略面板｜煉獄使者 & 萬兵之王 & 傭兵永凍碎冰</title>
+  <title>POE2 1.0 四職業互動攻略面板｜煉獄使者 & 萬兵之王 & 傭兵永凍 & 夏烏拉匕首</title>
   <style>
     :root, [data-theme="dark"] {
       --bg: #0f1117;
@@ -145,9 +145,10 @@
     <header class="card">
       <div class="row divider">
         <div class="badges" role="group" aria-label="職業切換">
-          <button class="btn class-btn" data-class="infernalist" aria-pressed="false">🔥 職業一：煉獄使者 (Infernalist)</button>
-          <button class="btn class-btn" data-class="duelist" aria-pressed="false">⚔️ 職業二：萬兵之王 (Master at Arms · 旋風斬)</button>
-          <button class="btn class-btn" data-class="merc" aria-pressed="true">❄️ 職業三：傭兵 戰術家→女巫獵人 (Pohx 永凍碎冰)</button>
+          <button class="btn class-btn" data-class="infernalist" aria-pressed="false">🔥 職業一：煉獄使者</button>
+          <button class="btn class-btn" data-class="duelist" aria-pressed="false">⚔️ 職業二：萬兵之王 (旋風斬)</button>
+          <button class="btn class-btn" data-class="merc" aria-pressed="false">❄️ 職業三：傭兵 戰術家→女巫獵人</button>
+          <button class="btn class-btn" data-class="chayula" aria-pressed="true">🟣 職業四：武僧 夏烏拉混沌雙匕首</button>
         </div>
         <div class="row" style="gap:8px;">
           <span class="small muted">更新：2026-12-27 (1.0.1)</span>
@@ -160,15 +161,15 @@
           <div class="badges">
             <span class="badge tag-rework">Patch 1.0 / 1.0.1</span>
             <span class="badge tag-new">Conquerors of Wraeclast</span>
-            <span id="header-class-badge" class="badge tag-set3">Pohx 1.0 SSF · 戰術家→女巫獵人</span>
+            <span id="header-class-badge" class="badge tag-set3">CaptainLance9 · 滿暴混沌雙匕首</span>
           </div>
-          <h1 id="header-title">❄️ POE2 1.0 傭兵：戰術家 → 女巫獵人 (Pohx 永凍碎冰流) 中文攻略面板</h1>
+          <h1 id="header-title">🟣 POE2 1.0 武僧：夏烏拉侍僧 混沌雙匕首幽影流 (CaptainLance9) 中文攻略面板</h1>
           <p id="header-subtitle" class="muted small" style="margin:4px 0 0;">
-            基於 Pohx 1.0 (12/22) 最新版整理：章節戰術家「支援火力」橫掃開荒 → 異界轉女巫獵人「狂熱審判＋單弩鎖雙武器組」→ Lv80–90+「巫術護盾」4,000–5,000 全傷害坦克。
+            基於 CaptainLance9 1.0 (12/21) Lv97 實戰攻略：開局暗影刺客偷雙匕首＋暗影斗篷 → 紫炎 +100%+ 額外混沌傷 ＋ 夏烏拉龍捲風 ＋ 日蝕幽影複製 ＋ Weapon Set 2 絕望快照 → CI 終局！
           </p>
         </div>
         <div class="subcard" style="padding:8px 12px;">
-          <div id="header-progress-label" class="small muted">傭兵轉型檢查</div>
+          <div id="header-progress-label" class="small muted">夏烏拉起手檢查</div>
           <div class="mono" style="font-weight:700; font-size:14px;">
             <span id="header-progress-text">0 / 6</span>
             <span id="header-progress-pct" style="color:var(--primary); margin-left:4px;">0%</span>
@@ -194,11 +195,19 @@
         <button class="btn tab-btn" data-tab="atlas" aria-selected="false" role="tab">🗺️ 輿圖 1→30 路線圖</button>
       </nav>
 
-      <nav id="nav-merc" class="tabs" role="tablist">
+      <nav id="nav-merc" class="tabs hidden" role="tablist">
         <button class="btn tab-btn" data-tab="merc-flow" aria-selected="true" role="tab">❄️ 流程與單弩雙組</button>
         <button class="btn tab-btn" data-tab="merc-gems" aria-selected="false" role="tab">💎 技能連線 & 精魂階梯</button>
         <button class="btn tab-btn" data-tab="merc-asc" aria-selected="false" role="tab">🏛️ 戰術家→女巫獵人昇華</button>
         <button class="btn tab-btn" data-tab="merc-gear" aria-selected="false" role="tab">🏹 做弩 / 傳奇 / Regex</button>
+        <button class="btn tab-btn" data-tab="atlas" aria-selected="false" role="tab">🗺️ 輿圖 1→30 路線圖</button>
+      </nav>
+
+      <nav id="nav-chayula" class="tabs" role="tablist">
+        <button class="btn tab-btn" data-tab="chayula-flow" aria-selected="true" role="tab">🟣 過水開局與連招</button>
+        <button class="btn tab-btn" data-tab="chayula-gems" aria-selected="false" role="tab">💎 寶石連線 & Lineage</button>
+        <button class="btn tab-btn" data-tab="chayula-asc" aria-selected="false" role="tab">🏛️ 夏烏拉昇華 & CI 防禦</button>
+        <button class="btn tab-btn" data-tab="chayula-gear" aria-selected="false" role="tab">🗡️ 裝備 / 任務 / Regex</button>
         <button class="btn tab-btn" data-tab="atlas" aria-selected="false" role="tab">🗺️ 輿圖 1→30 路線圖</button>
       </nav>
     </header>
@@ -888,6 +897,172 @@
       </div>
     </section>
 
+    <!-- ========================================================= -->
+    <!-- CLASS 4: MONK (ACOLYTE OF CHAYULA CHAOS DAGGER SHADES) -->
+    <!-- ========================================================= -->
+    <section id="tab-chayula-flow" class="tab-panel hidden stack">
+      <div class="card stack-sm">
+        <div class="row divider">
+          <div>
+            <h2>🟣 CaptainLance9 1.0 武僧「夏烏拉混沌雙匕首幽影流」總覽</h2>
+            <p class="small muted" style="margin:2px 0 0;">實戰 Lv 97 <code>LanceChaosDagger</code>（12/21 更新）｜武僧昇華 <code>夏烏拉侍僧</code> ＋ 1.0 暗影刺客全新雙匕首／幽影技能組！</p>
+          </div>
+          <div class="badges">
+            <span class="badge tag-new">1.0 罕見滿暴擊流派</span>
+            <span class="badge tag-rework">紫炎 +100%+ 額外混沌</span>
+            <span class="badge tag-set3">暗影斗篷擊殺重置 CD</span>
+          </div>
+        </div>
+        <div class="subcard stack-sm">
+          <div class="row">
+            <strong style="color:var(--primary);">🥷 開局 2 分鐘必做黑科技：「暗影刺客小號過水 (Shadow Mule)」</strong>
+            <span class="badge tag-removed">任務原石必須先切技能先可入倉！</span>
+          </div>
+          <ol class="small muted">
+            <li>先開一隻 <strong>暗影刺客 (Shadow)</strong> 入海灘執第 1 把匕首 → <strong>放背包唔好裝備</strong> → 按「重生於檢查點 (Respawn at Checkpoint)」再執第 2 把湊齊 <strong>雙持匕首</strong>！</li>
+            <li>拎埋第 1 張圖自帶嘅 <strong><code>暗影斗篷 (Shroud)</code></strong>（位移＋潛行＋擊殺重置 CD），再用第一個任務未雕琢原石<strong>即場切出 <code>毒蛇打擊 (Viper Strike)</code></strong>，順手掃一次商人搵高點傷匕首或移速鞋。</li>
+            <li>把 <strong>雙匕首 ＋ 暗影斗篷 ＋ 毒蛇打擊</strong> 存倉 → <strong>建立主角「武僧 (Monk)」</strong>，打完米勒即刻去倉庫拎全套雙匕首起飛！</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="card stack-sm">
+        <div class="row">
+          <h2>🎮 三階段實戰連招循環與爆發教學（點擊切換）</h2>
+          <div class="badges">
+            <button class="btn btn-sm cstage-pill" data-cstage="act1" aria-pressed="false">🌱 Act 1 前期（毒蛇＋虛空匕首）</button>
+            <button class="btn btn-sm cstage-pill" data-cstage="campaign" aria-pressed="false">🗡️ 章節中後期（潛影突襲＋戰旗）</button>
+            <button class="btn btn-sm cstage-pill" data-cstage="endgame" aria-pressed="true">🟣 異界完全體（日蝕＋夢魘＋龍捲風）</button>
+          </div>
+        </div>
+        <div id="chayula-stage-detail"></div>
+      </div>
+
+      <div class="card stack-sm">
+        <div class="row divider">
+          <h2>⚔️ 雙武器組快照設定（Weapon Set 1 雙匕首 vs Set 2 絕望/日蝕快照）</h2>
+          <span class="badge tag-set3">絕望必須升滿等先對高階王生效！</span>
+        </div>
+        <div class="grid-2 small">
+          <div class="subcard stack-sm">
+            <div class="row"><strong style="color:var(--error);">🔴 Weapon Set 1（主戰物理雙匕首）</strong><span class="badge tag-removed">物理優於元素！</span></div>
+            <div><strong>綁定技能：</strong>除 <code>絕望</code> 與 <code>日蝕</code> 外嘅<strong>所有攻擊、位移、精魂與夢魘技能</strong>。</div>
+            <div class="muted">點解要物理匕首？因為要食 <strong>魔力偷取 (Mana Leech)</strong>，而且幽影攻擊會自動將物理轉為混沌傷！</div>
+          </div>
+          <div class="subcard stack-sm">
+            <div class="row"><strong style="color:#38bdf8;">🔵 Weapon Set 2（絕望快照＋日蝕副手組）</strong><span class="badge tag-set3">僅綁絕望 & 日蝕</span></div>
+            <div><strong>武器方案：</strong>① 帶 <code>The Runefather's Alloy</code> 詞綴單手錘 ＋ 高智/施法速法器；或 ② 若缺智慧，直接拿 <strong>高智慧＋詛咒強度＋施法速法杖 (Staff)</strong> 插滿智慧符文！</div>
+            <div class="muted">Weapon Set 2 天賦過路點全部改點 <strong>智慧 (INT) ＋ 詛咒效果</strong>，放大 <code>絕望 (Despair)</code> 高達 -41%~-49% 減混抗！</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card stack-sm">
+        <div class="row">
+          <div>
+            <h2>✅ 夏烏拉混沌匕首 6 步起手與排錯清單</h2>
+            <p class="small muted" style="margin:2px 0 0;">打勾進度自動儲存並同步到右上角（覺得唔夠傷或日蝕轉唔切必查！）：</p>
+          </div>
+          <div class="row" style="gap:8px;">
+            <span id="chayula-check-progress" class="badge mono tag-rework">0 / 6</span>
+            <button id="reset-chayula-check" class="btn btn-sm">重置</button>
+          </div>
+        </div>
+        <div id="chayula-check-list" class="stack-sm"></div>
+      </div>
+    </section>
+
+    <section id="tab-chayula-gems" class="tab-panel hidden stack">
+      <div class="card stack-sm">
+        <div class="row divider">
+          <div>
+            <h2>💎 技能寶石與輔助連線（Act 1 精確順序 / 異界完全體切換）</h2>
+            <p class="small muted" style="margin:2px 0 0;">PoE2DB 官方繁中＋英文原名對照；前期屬性門檻約 <code>力 25 · 敏 40 · 智 20</code>，手套強烈建議插 <strong>榮耀生成符文</strong>！</p>
+          </div>
+          <div class="badges">
+            <button class="btn btn-sm cgem-pill" data-cgem="leveling" aria-pressed="false">🌱 Act 1–6 開荒連線</button>
+            <button class="btn btn-sm cgem-pill" data-cgem="endgame" aria-pressed="true">🟣 異界完全體 & Lineage</button>
+          </div>
+        </div>
+        <div id="chayula-gems-grid" class="grid-2"></div>
+        <div id="chayula-gems-notes" class="subcard stack-sm small"></div>
+      </div>
+    </section>
+
+    <section id="tab-chayula-asc" class="tab-panel hidden stack">
+      <div class="card stack-sm">
+        <div class="row divider">
+          <div>
+            <h2>🏛️ 夏烏拉侍僧 (Acolyte of Chayula) 4 試煉昇華路線</h2>
+            <p class="small muted" style="margin:2px 0 0;">重點提醒：<strong>4 昇「夏烏拉統治者」必須先打完異界輿圖起點「正西南方」嘅裂痕任務線</strong>先會解鎖！</p>
+          </div>
+          <span class="badge tag-new">100%+ 額外混沌 ＋ 龍捲風凋零</span>
+        </div>
+        <div id="chayula-asc-grid" class="grid-2"></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card stack-sm">
+          <h3 class="divider">🛡️ 三段式防禦演進（千萬唔好太早點 CI！）</h3>
+          <div class="subcard small">
+            <strong style="color:var(--success);">① 開荒首選：混合生命 ＋ 閃避 ＋ 能量護盾 (Hybrid)</strong>
+            <p class="muted" style="margin:4px 0 0;">裝備未齊前提供最高有效血量 (EHP)，配 <code>暗影斗篷</code> 致盲敵人與機動拉扯最安全。</p>
+          </div>
+          <div class="subcard small">
+            <strong style="color:var(--warning);">② 進階特化：貧血 Low Life ＋ EV/ES（較脆）</strong>
+            <p class="muted" style="margin:4px 0 0;">需要特定裝啟動，但可以食到貧血增傷同速度（例如 <code>Execute III</code> / <code>Tecrod's Gaze</code>）。</p>
+          </div>
+          <div class="subcard small">
+            <strong style="color:var(--primary);">③ 終局畢業最硬：異靈之體 (Chaos Inoculation / CI)</strong>
+            <p class="muted" style="margin:4px 0 0;"><strong>做齊高 ES＋高閃避頭／胸／鞋先好轉！</strong>免疫全混沌傷，配合高 ES 胸（或洗出 Max ES 嘅 <code>澤佛伊披肩</code>）穩刷 T16。</p>
+          </div>
+        </div>
+
+        <div class="card stack-sm">
+          <h3 class="divider">❓ 實戰 Q&A & 常見痛點排錯</h3>
+          <div class="subcard small">
+            <strong style="color:var(--primary);">Q1：點解感覺 <code>日蝕 (Eclipse)</code> 覆蓋率唔夠高？</strong>
+            <p class="muted" style="margin:4px 0 0;">① 手套一定要插 <strong>榮耀生成符文 (Glory Generation Rune)</strong>；② 中後期開 <code>幽冥血契</code> 靠高暴擊產黑暗；③ 確保有串 <code>Glorious Carnage</code>。</p>
+          </div>
+          <div class="subcard small">
+            <strong style="color:var(--primary);">Q2：點解 <code>絕望 (Despair)</code> 放唔出或對高階王冇效？</strong>
+            <p class="muted" style="margin:4px 0 0;">① 寶石等級太低會無視高等怪，必須持續升級！② 唔夠智慧需求就將 Set 2 過路點全點 <code>INT</code>＋副手拿高智慧法杖插智慧符文！</p>
+          </div>
+          <div class="subcard small">
+            <strong style="color:var(--primary);">Q3：<code>蒼白君主的號令</code> 點買先唔會做水魚？</strong>
+            <p class="muted" style="margin:4px 0 0;">大點理想搵 <strong><code>Greater Assault Affinity</code></strong>；中／小點非常彈性，市集執平貨就得，唔好花天價硬抄完全一模一樣！</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-chayula-gear" class="tab-panel hidden stack">
+      <div class="card stack-sm">
+        <div class="row">
+          <div>
+            <h2>🔍 CaptainLance9 專屬商人篩選 Regex（一鍵複製）</h2>
+            <p class="small muted" style="margin:2px 0 0;">同時篩選高點傷 / %物理匕首、移速鞋、+近戰技能與防具飾品；過濾器推薦使用 <strong>FilterBlade</strong>。</p>
+          </div>
+          <button id="copy-chayula-regex" class="btn btn-primary btn-sm">📋 一鍵複製夏烏拉 Regex</button>
+        </div>
+        <pre id="chayula-regex-code">"adds \d+ to \d+ (ph|co|fi|li)|% increased physical|ent sp|ee sk" "dagger|helmet|body armour|gloves|boots|ring|amulet"</pre>
+      </div>
+
+      <div class="grid-2">
+        <div class="card stack-sm">
+          <h3 class="divider">🗡️ 裝備詞綴優先順序 & 核心暗金</h3>
+          <div id="chayula-gear-list" class="stack-sm"></div>
+        </div>
+        <div class="card stack-sm">
+          <h3 class="divider">✅ CaptainLance9 指定章節永久獎勵</h3>
+          <div id="chayula-quest-list" class="stack-sm"></div>
+          <div class="subcard small muted">
+            <strong style="color:var(--primary);">⭐ 終局 Lineage 傳奇輔助目標：</strong><code>Vorana's Siege</code>、<code>Uul-Netol's Embrace</code>、<code>Rigwald's Ferocity</code>、<code>Her Declaration</code>、<strong><code>卡塔爾的恢復 (Khatal's Rejuvenation)</code></strong>（插落 <code>遁入裂痕</code> 免費拎大量 CDR！）。
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Footer Markdown Docs Links -->
     <footer class="card" style="padding:14px 18px;">
       <div class="row">
@@ -902,6 +1077,7 @@
           <a href="./06-atlas-tree-routing-1.0.md">06-輿圖走法</a>
           <a href="./07-duelist-master-at-arms-cyclone.md">07-萬兵之王旋風斬</a>
           <a href="./08-mercenary-pohx-permafrost-tactician-witchhunter.md">08-傭兵永凍碎冰</a>
+          <a href="./09-monk-chayula-chaos-dagger-shades.md">09-夏烏拉混沌匕首</a>
           <a href="./sources.md">參考來源</a>
         </div>
       </div>
@@ -1558,10 +1734,10 @@
       ]}
     ];
 
-    let activeClass = "merc";
+    let activeClass = "chayula";
     try {
       const savedClass = localStorage.getItem("poe2_1_0_active_class_v1");
-      if (savedClass === "infernalist" || savedClass === "duelist" || savedClass === "merc") activeClass = savedClass;
+      if (savedClass === "infernalist" || savedClass === "duelist" || savedClass === "merc" || savedClass === "chayula") activeClass = savedClass;
     } catch (e) {}
 
     const DUELIST_TS_KEY = "poe2_1_0_duelist_ts_v1";
@@ -1704,6 +1880,12 @@
         if (lbl) lbl.textContent = "傭兵轉型檢查";
         if (txt) txt.textContent = `${done} / ${MERC_CHECKLIST.length}`;
         if (pct) pct.textContent = `${p}%`;
+      } else if (activeClass === "chayula") {
+        const done = CHAYULA_CHECKLIST.filter(i => chayulaCheckState[i.id]).length;
+        const p = Math.round((done / CHAYULA_CHECKLIST.length) * 100);
+        if (lbl) lbl.textContent = "夏烏拉起手檢查";
+        if (txt) txt.textContent = `${done} / ${CHAYULA_CHECKLIST.length}`;
+        if (pct) pct.textContent = `${p}%`;
       } else {
         const all = CHECKLIST_DATA.flatMap(g => g.items);
         const done = all.filter(i => checkedMap[i.id]).length;
@@ -1772,6 +1954,7 @@
       const navInf = document.getElementById("nav-infernalist");
       const navDue = document.getElementById("nav-duelist");
       const navMerc = document.getElementById("nav-merc");
+      const navChayula = document.getElementById("nav-chayula");
       const hTitle = document.getElementById("header-title");
       const hSub = document.getElementById("header-subtitle");
       const hBadge = document.getElementById("header-class-badge");
@@ -1779,6 +1962,7 @@
       if (navInf) navInf.classList.add("hidden");
       if (navDue) navDue.classList.add("hidden");
       if (navMerc) navMerc.classList.add("hidden");
+      if (navChayula) navChayula.classList.add("hidden");
 
       if (cls === "duelist") {
         if (navDue) navDue.classList.remove("hidden");
@@ -1792,6 +1976,12 @@
         if (hSub) hSub.textContent = "基於 Pohx 1.0 (12/22) 最新版整理：章節戰術家「支援火力」橫掃開荒 → 異界轉女巫獵人「狂熱審判＋單弩鎖雙武器組」→ Lv80–90+「巫術護盾」4,000–5,000 全傷害坦克。";
         if (hBadge) hBadge.textContent = "Pohx 1.0 SSF · 戰術家→女巫獵人";
         activateTabInNav("nav-merc", "merc-flow");
+      } else if (cls === "chayula") {
+        if (navChayula) navChayula.classList.remove("hidden");
+        if (hTitle) hTitle.textContent = "🟣 POE2 1.0 武僧：夏烏拉侍僧 混沌雙匕首幽影流 (CaptainLance9) 中文攻略面板";
+        if (hSub) hSub.textContent = "基於 CaptainLance9 1.0 (12/21) Lv97 實戰攻略：開局暗影刺客偷雙匕首＋暗影斗篷 → 紫炎 +100%+ 額外混沌傷 ＋ 夏烏拉龍捲風 ＋ 日蝕幽影複製 ＋ Weapon Set 2 絕望快照 → CI 終局！";
+        if (hBadge) hBadge.textContent = "CaptainLance9 · 滿暴混沌雙匕首";
+        activateTabInNav("nav-chayula", "chayula-flow");
       } else {
         if (navInf) navInf.classList.remove("hidden");
         if (hTitle) hTitle.textContent = "🔥 POE2 1.0 煉獄使者 (Infernalist) 開荒互動攻略面板";
@@ -2195,12 +2385,277 @@
     renderDuelistQuests();
     renderDuelistAtlasStrat("abyss");
 
+    // =========================================================
+    // CLASS 4: MONK (ACOLYTE OF CHAYULA CHAOS DAGGER SHADES)
+    // =========================================================
+    const CHAYULA_STAGES = {
+      act1: {
+        title: "🌱 Act 1 前期連招：夜刃上黑暗 → 暗影斗篷潛行 → 虛空匕首 20 層穿刺 → 毒蛇打擊伏擊",
+        badge: "Shadow 小號過水即啟動",
+        badgeCls: "tag-new",
+        req: "已用暗影刺客小號過水：雙匕首 ＋ 暗影斗篷 (Shroud) ＋ 毒蛇打擊 (Viper Strike)，武僧首粒原石切「虛空匕首 (Ethereal Knives)」，鏽王 Lv3 切「夜刃 (Blade of Night)」",
+        steps: [
+          "① 清小怪：【暗影斗篷 (Shroud)】衝入／脫離（擊殺重置 CD！）→ 潛行狀態下用【夜刃 (Blade of Night)】大範圍伏擊橫掃，兼掛『沒於影中』減益！",
+          "② 打王起手：【夜刃】× 1（上『沒於影中』，每次穿刺都自動儲黑暗！）→ 【暗影斗篷】拉開進入潛行。",
+          "③ 潛行疊穿刺：喺潛行狀態下連放【虛空匕首 (Ethereal Knives)】× 2（⚠️ 潛行使用唔會破潛行！緊密幽影飛刀瞬間疊滿 20 層強力靈體穿刺 Impale！）。",
+          "④ 伏擊爆發：即刻按【毒蛇打擊 (Viper Strike)】從潛行伏擊突進觸發額外毒爆，連續平打到【暗影斗篷】CD 好再重複循環！"
+        ],
+        tip: "💡 泥濘巢穴 Lv2 輔助插「閃電調諧」掛早期感電；記得不斷去商人用 Regex 換高點傷匕首！"
+      },
+      campaign: {
+        title: "🗡️ 章節中後期：潛影突襲 (Shadow Assault) 正式取代毒蛇打擊＋戰爭之旗",
+        badge: "Act 1 尾 Lv5 起飛",
+        badgeCls: "tag-rework",
+        req: "Lv 5 原石切出【潛影突襲 (Shadow Assault)】＋ 弗雷索恩 30 精魂開【戰爭之旗 (War Banner)】＋ 1–2 昇夏烏拉紫炎",
+        steps: [
+          "① 清圖：【暗影斗篷】＋【夜刃】（串近身戰 / 範圍擴大 / 閃電調諧）全圖穿梭，1 昇『夢醒』撿夏烏拉紫炎開始疊巨量額外混沌傷。",
+          "② 打王循環：【夜刃】× 1 → 【暗影斗篷】拉開進潛行 → 【虛空匕首】疊滿 20 層靈體穿刺 → 插【戰爭之旗 (War Banner)】→ 【潛影突襲 (Shadow Assault)】終結技召喚並傳送全場幽影連環衝刺！",
+          "③ 2 昇質變：『清晰夢境 (Lucid Dreaming)』揀【力量抉擇 (Choice of Power)】，以後所有痕跡 100% 都係紫炎，長駐 +100%+ 額外混沌傷害！",
+          "④ 3 昇清圖爆發：點【夏烏拉之捷 (Herald of Chayula)】享受全螢幕紫色混沌連鎖爆炸（若想先控場穩刷可暫用『解線 Unravelling of Frost』混沌冰凍過渡）。"
+        ],
+        tip: "💡 記得將『虛空匕首』補上撤退 (Retreat) 與疾速攻擊，手感會流暢幾倍！"
+      },
+      endgame: {
+        title: "🟣 異界完全體：夢魘偷跑 ＋ Set 2 絕望快照 ＋ 日蝕幽影無限複製 ＋ 夏烏拉龍捲風",
+        badge: "CaptainLance9 Lv97 實戰循環",
+        badgeCls: "tag-set3",
+        req: "完成異界起點「正西南方」裂痕任務線解鎖 4 昇【夏烏拉統治者】＋ 設好 Set 2 絕望/日蝕快照 ＋ 手套插榮耀生成符文",
+        steps: [
+          "① 開場白偷跑 (RP Phase)：Boss 仲講緊對白時，先狂按【潛影突襲】叫滿場幽影，再開【夢魘 (Nightmare)】將所有幽影化為無敵夢魘生物開局直接轟王！",
+          "② Set 2 快照起手：按綁喺 Weapon Set 2 嘅滿等【絕望 (Despair)】（高智慧法杖＋詛咒天賦快照減 -41%~-49% 混抗）並開啟榮耀大招【日蝕 (Eclipse)】！",
+          "③ Set 1 幽影狂轟：切返雙物理匕首！喺【日蝕】持續期間，每次攻擊皆視同潛行且全場幽影同步重複攻擊【唔會消耗幽影】；配合【幽冥血契 (Grim Bargain)】暴擊回黑暗續航！",
+          "④ 夏烏拉統治者龍捲風：累積混沌榮耀變身【夏烏拉統治者 (Archon of Chayula)】，自動放出追蹤混沌龍捲風疊滿凋零 (Wither) 撕碎一切！"
+        ],
+        tip: "🛡️ 終局做齊高 ES＋高閃避頭／胸／鞋後，正式洗點轉【異靈之體 (CI)】免疫全混沌傷！"
+      }
+    };
+
+    const CHAYULA_CHECKLIST = [
+      { id: "cc-mule", text: "開暗影刺客小號於第 1 區執匕首→放背包重生檢查點湊「雙持匕首」＋暗影斗篷＋切好「毒蛇打擊」存倉俾武僧。" },
+      { id: "cc-phys", text: "主力 Set 1 雙匕首優先揀「物理傷＋高暴擊率」（確保食到魔力偷取＋幽影物轉混沌！）。" },
+      { id: "cc-set2", text: "Weapon Set 2 專綁【絕望 (Despair)】與【日蝕 (Eclipse)】，配高智慧法杖（或 Runefather 錘＋法器）＋全智慧/詛咒天賦。" },
+      { id: "cc-despair", text: "確認【絕望】寶石持續升級（低等絕望對高階地圖王完全唔生效！）。" },
+      { id: "cc-glory", text: "手套插上【榮耀生成符文 (Glory Generation Rune)】並開【幽冥血契】，大幅拉高【日蝕】覆蓋率。" },
+      { id: "cc-breach", text: "入異界後直奔起點「正西南方」打完裂痕任務線，解鎖 4 昇隱藏天賦【夏烏拉統治者 (Archon of Chayula)】！" }
+    ];
+
+    const CHAYULA_GEMS = {
+      leveling: {
+        gems: [
+          { num: 1, name: "毒蛇打擊 (Viper Strike) → Lv5 換 潛影突襲", tag: "單體開荒主力", tagCls: "tag-rework", supports: ["閃電調諧 (Lightning Attunement)", "激勵 (Innervate)", "Lv5 潛影突襲換：漸強 I + 近身戰 I"], note: "Shadow 小號任務原石切出；Lv5 拎到潛影突襲後即取代毒蛇打擊。" },
+          { num: 2, name: "夜刃 (Blade of Night)", tag: "Lv3 鏽王 · 主力清圖", tagCls: "tag-new", supports: ["範圍擴大 I (Magnified Area I)", "閃電調諧 (Lightning Attunement)"], note: "潛行伏擊超大範圍橫掃，施加『沒於影中』並產出黑暗痕跡。" },
+          { num: 3, name: "暗影斗篷 (Shroud)", tag: "核心位移＋潛行", tagCls: "tag-set3", supports: ["隱匿 (Conceal)", "爆炸幽影 (Volatile Shades)"], note: "擊殺自動重置 CD！腐化德魯伊輔助必先串隱匿。" },
+          { num: 4, name: "虛空匕首 (Ethereal Knives)", tag: "武僧首粒原石 · 疊 20 穿刺", tagCls: "tag-rework", supports: ["撤退 I (Retreat I)", "疾速攻擊 I (Rapid Attacks I)"], note: "潛行中使用唔破潛行，2 發疊滿 20 層靈體穿刺幫王增傷！" },
+          { num: 5, name: "戰爭之旗 (War Banner) / 遁入裂痕", tag: "前期精魂技能", tagCls: "tag-new", supports: ["戰爭之旗：延長持續時間 I", "遁入裂痕：充沛痕跡 I + 痕跡效能 I + 和諧痕跡 I"], note: "弗雷索恩 30 精魂開戰爭之旗打王；1 昇解鎖遁入裂痕起飛！" },
+          { num: 6, name: "功能與後期補位組", tag: "章節進階", tagCls: "tag-nerf", supports: ["Jagged Edge + 延長持續時間 I", "Whispers of the Damned + Tireless + Echoing Cry", "Pounce + Voltaic Mark + Eternal Mark", "幽冥血契 / 夢魘 / 日蝕"], note: "前期屬性需求參考：力 25 · 敏 40 · 智 20。" }
+        ],
+        notes: [
+          "🥷 <strong>任務原石防呆</strong>：Shadow 小號第 1 粒任務未雕琢原石「唔可以放倉庫」，必須<strong>先切做毒蛇打擊</strong>先搬去倉！",
+          "⚔️ <strong>Act 1 必打支線</strong>：殺冰女巫 Beira (+10% 冰抗)、永恆墓地開棺 50/50 執鐵戒補物理點傷。"
+        ]
+      },
+      endgame: {
+        gems: [
+          { num: 1, name: "夜刃 (Blade of Night)", tag: "Set 1 · 全屏清圖", tagCls: "tag-new", supports: ["近身戰 II (Close Combat II)", "疾速攻擊 II", "範圍擴大 II (Magnified Area II)", "動能 (Momentum)"], note: "配合夏烏拉之捷引發全螢幕紫色混沌連鎖爆炸。" },
+          { num: 2, name: "潛影突襲 (Shadow Assault)", tag: "Set 1 · 單體爆發", tagCls: "tag-removed", supports: ["漸強 I (Crescendo I)", "近身戰 II", "疾速攻擊 II", "集中效應 (Concentrated Area)"], note: "終結技生成並傳送全部幽影連環衝刺，配日蝕唔耗幽影傷害極誇張！" },
+          { num: 3, name: "虛空匕首 (Ethereal Knives)", tag: "Set 1 · 20 穿刺＋凋零", tagCls: "tag-rework", supports: ["撤退 III (Retreat III)", "疾速攻擊 II", "凋零之觸 (Withering Touch)", "連鎖 II (Chain II)"], note: "潛行施放零風險疊滿穿刺＋凋零增傷。" },
+          { num: 4, name: "暗影斗篷 (Shroud)", tag: "Set 1 · 神級位移", tagCls: "tag-set3", supports: ["隱匿 (Conceal)", "疾速攻擊 II", "冷卻恢復 II (Cooldown Recovery II)"], note: "全遊戲最絲滑位移技，致盲周遭敵人兼生幽影。" },
+          { num: 5, name: "遁入裂痕 (Into the Breach)", tag: "1 昇自帶 · 紫炎引擎", tagCls: "tag-new", supports: ["和諧痕跡 II", "痕跡效能 II", "充沛痕跡 I/II", "★ 卡塔爾的恢復 (Khatal's Rejuvenation)"], note: "2 昇力量抉擇強制全紫炎 (+100%+ 額外混沌)；插「卡塔爾的恢復」撿紫炎免費白嫖大量 CDR！" },
+          { num: 6, name: "日蝕 (Eclipse) ＋ 絕望 (Despair)", tag: "★ Weapon Set 2 快照！", tagCls: "tag-set3", supports: ["日蝕：榮耀屠殺 (Glorious Carnage) + 快速施法 II", "絕望：詛咒強度／範圍／施法速（務必升滿等！）"], note: "手套必插「榮耀生成符文」＋開「幽冥血契」維持日蝕覆蓋率！" },
+          { num: 7, name: "夢魘 (Nightmare)", tag: "Set 1 · 王前偷跑大招", tagCls: "tag-rework", supports: ["延長持續時間 III", "近身戰 II", "疾速攻擊 II"], note: "Boss 開場白先召喚滿場幽影並轉為無敵夢魘生物直接融王！" },
+          { num: 8, name: "幽冥血契 / 夏烏拉之捷 / 夏烏拉統治者", tag: "精魂 & 3/4 昇華自帶", tagCls: "tag-new", supports: ["幽冥血契 (Grim Bargain)：暴擊回黑暗", "夏烏拉之捷：紫色衰敗爆炸", "夏烏拉統治者：追蹤混沌龍捲風＋凋零"], note: "1.0 已修復龍捲風打破潛行及禁用元素傷嘅問題！" }
+        ],
+        notes: [
+          "🌟 <strong>終局 5 大 Lineage 傳奇輔助目標</strong>：<code>Vorana's Siege</code>、<code>Uul-Netol's Embrace</code>、<code>Rigwald's Ferocity</code>、<code>Her Declaration</code>、<strong><code>卡塔爾的恢復 (Khatal's Rejuvenation)</code></strong>（由神聖蓄水池異象王 Zahmir 掉落，插落遁入裂痕極強！）。",
+          "🧤 <strong>手套神級小技巧</strong>：插 <strong>榮耀生成符文 (Glory Generation Rune)</strong>，<code>日蝕 (Eclipse)</code> 充能手感直接脫胎換骨！"
+        ]
+      }
+    };
+
+    const CHAYULA_ASC = [
+      { order: "1 昇 · Act 2", choice: "夢醒 (Waking Dream)", node: "賦予核心技能：遁入裂痕 (Into the Breach)", cls: "tag-new", desc: "周圍生成夏烏拉之炎痕跡（1.0 紫炎持續 8 秒且離玩家更近），配合痕跡輔助開始起飛。" },
+      { order: "2 昇 · Act 3", choice: "清晰夢境 (Lucid Dreaming)", node: "★ 必選：力量抉擇 (Choice of Power)", cls: "tag-rework", desc: "強制所有生成嘅夏烏拉之炎 100% 變成紫炎（額外混沌傷），拾取距離 +50%、效果 +30–35%，輕鬆長駐 100%+ 額外混傷！" },
+      { order: "3 昇 · Act 4/異界", choice: "幻夢者之捷 (Herald of Chayula)", node: "賦予：夏烏拉之捷（紫色混沌爆炸清屏！）", cls: "tag-set3", desc: "1.0 新昇華！攻擊附加衰敗，擊殺引爆海量紫色混沌爆炸。（💡 若想先控場穩刷，3 昇可暫點「解線 Unravelling of Frost」令混沌可冰凍，4 昇完成裂痕主線再洗返）" },
+      { order: "4 昇 · 隱藏解鎖", choice: "夏烏拉統治者 (Archon of Chayula)", node: "★ 先打異界起點「正西南方」裂痕任務線解鎖！", cls: "tag-removed", desc: "累積混沌榮耀變身統治者，放出追蹤混沌龍捲風自動緩速、疊凋零 (Wither) 兼狂轟單體與清圖傷害！" }
+    ];
+
+    const CHAYULA_GEAR = [
+      { title: "雙持物理匕首 (Weapon Set 1)", tag: "物理 > 元素", cls: "tag-removed", desc: "首選高物理 DPS ＋ <strong>% 暴擊率</strong> ＋ 攻速 ＋ +技能等級 ＋ 物理點傷（物理可食魔力偷取，且幽影自動物理轉混沌）。" },
+      { title: "Set 2 絕望快照副手", tag: "高智＋詛咒強度", cls: "tag-set3", desc: "帶 <code>The Runefather's Alloy</code> 單手錘＋高智/施法速法器；或缺智慧直接用<strong>高智慧＋詛咒強度＋施法速法杖</strong>插滿智慧符文。" },
+      { title: "頭盔 / 項鍊 / 手套 / 戒指", tag: "堆滿暴擊核心！", cls: "tag-new", desc: "盡可能喺頭盔／項鍊／手套搵 <strong>% 暴擊率</strong>！手套插<strong>榮耀生成符文</strong>＋搵攻速/等級/點傷；戒指補基礎點傷與抗性。" },
+      { title: "胸甲 & 澤佛伊披肩 (Zerphi's Serape)", tag: "高 EV + ES → CI", cls: "tag-rework", desc: "前期穿血量＋EV/ES 混裝；終局轉 CI 必做高 ES 頭/胸/鞋！<code>澤佛伊披肩</code><strong>只限瓦爾培養洗走噬魂改出 Max ES</strong> 先好穿。" },
+      { title: "傳奇珠寶：蒼白君主的號令", tag: "勿做水魚！", cls: "tag-nerf", desc: "大點理想搵 <strong><code>Greater Assault Affinity</code></strong>；中／小點極具彈性，市集執平貨就得，唔使天價硬抄完全一樣！" }
+    ];
+
+    const CHAYULA_QUESTS = [
+      { loc: "Act 2 獎章 (Vallen Relic)", pick: "護符持續時間 (Charm Duration)", cls: "tag-set3" },
+      { loc: "Act 3 毒液藥劑 (Venom Draught)", pick: "★ 必選：暈眩門檻 (Stun Threshold)（不可逆！）", cls: "tag-removed" },
+      { loc: "Act 4 鯊魚鰭 (Shark Fin)", pick: "增加能量護盾 / 護甲 / 閃避 (Increased ES/Armour/EV)", cls: "tag-new" },
+      { loc: "Act 4 亡者大廳紋身 (Tattoos)", pick: "元素抗性 (Resistance)（缺屬性時揀屬性亦可）", cls: "tag-new" },
+      { loc: "Act 4 正義女神 (Goddess)", pick: "藥劑魔力回復 (Flask Mana Recovery)", cls: "tag-rework" }
+    ];
+
+    const CHAYULA_CHECK_KEY = "poe2_1_0_chayula_check_v1";
+    let chayulaCheckState = {};
+    try { chayulaCheckState = JSON.parse(localStorage.getItem(CHAYULA_CHECK_KEY) || "{}"); } catch (e) {}
+
+    function renderChayulaStage(key) {
+      const s = CHAYULA_STAGES[key] || CHAYULA_STAGES.endgame;
+      const el = document.getElementById("chayula-stage-detail");
+      if (!el) return;
+      el.innerHTML = `
+        <div class="subcard stack-sm">
+          <div class="row">
+            <h3>${s.title}</h3>
+            <span class="badge ${s.badgeCls}">${s.badge}</span>
+          </div>
+          <div class="small" style="padding:10px; border-radius:8px; background:var(--card); border:1px solid var(--border);">
+            <strong style="color:var(--primary);">啟動條件：</strong>${s.req}
+          </div>
+          <div class="stack-sm small">
+            ${s.steps.map(st => `<div style="padding:8px 10px; border-radius:8px; background:var(--card); border:1px solid var(--border);">${st}</div>`).join("")}
+          </div>
+          <div class="small muted">${s.tip}</div>
+        </div>
+      `;
+    }
+
+    function renderChayulaChecklist() {
+      const el = document.getElementById("chayula-check-list");
+      const prog = document.getElementById("chayula-check-progress");
+      const done = CHAYULA_CHECKLIST.filter(i => chayulaCheckState[i.id]).length;
+      if (prog) prog.textContent = `${done} / ${CHAYULA_CHECKLIST.length}`;
+      if (activeClass === "chayula") updateHeaderProgressForClass();
+      if (!el) return;
+      el.innerHTML = CHAYULA_CHECKLIST.map((it, idx) => {
+        const isDone = !!chayulaCheckState[it.id];
+        return `
+          <label class="check-item">
+            <input type="checkbox" data-cc-id="${it.id}" ${isDone ? "checked" : ""} />
+            <span class="badge mono ${isDone ? "tag-new" : "tag-rework"}" style="flex-shrink:0;">${idx + 1}</span>
+            <span class="small ${isDone ? "check-done" : ""}" style="flex:1;">${it.text}</span>
+          </label>
+        `;
+      }).join("");
+      el.querySelectorAll('input[data-cc-id]').forEach(cb => {
+        cb.addEventListener("change", e => {
+          chayulaCheckState[e.target.dataset.ccId] = e.target.checked;
+          try { localStorage.setItem(CHAYULA_CHECK_KEY, JSON.stringify(chayulaCheckState)); } catch (err) {}
+          renderChayulaChecklist();
+        });
+      });
+    }
+
+    function renderChayulaGems(key) {
+      const v = CHAYULA_GEMS[key] || CHAYULA_GEMS.endgame;
+      const gridEl = document.getElementById("chayula-gems-grid");
+      const notesEl = document.getElementById("chayula-gems-notes");
+      if (gridEl) {
+        gridEl.innerHTML = v.gems.map(g => `
+          <div class="subcard stack-sm">
+            <div class="row">
+              <div style="font-weight:700;"><span class="mono" style="color:var(--primary); margin-right:6px;">#${g.num}</span>${g.name}</div>
+              <span class="badge ${g.tagCls}">${g.tag}</span>
+            </div>
+            <div class="badges">
+              ${g.supports.map(sp => `<span class="small" style="padding:2px 8px; border-radius:6px; background:var(--card); border:1px solid var(--border);">${sp}</span>`).join("")}
+            </div>
+            <div class="small muted">${g.note}</div>
+          </div>
+        `).join("");
+      }
+      if (notesEl) {
+        notesEl.innerHTML = v.notes.map(n => `<div>${n}</div>`).join("");
+      }
+    }
+
+    function renderChayulaAsc() {
+      const el = document.getElementById("chayula-asc-grid");
+      if (!el) return;
+      el.innerHTML = CHAYULA_ASC.map(a => `
+        <div class="subcard stack-sm">
+          <div class="row">
+            <span class="badge ${a.cls}">${a.order}</span>
+            <span class="small" style="font-weight:700; color:var(--primary);">▶ ${a.choice}</span>
+          </div>
+          <div style="font-weight:700;">${a.node}</div>
+          <div class="small muted">${a.desc}</div>
+        </div>
+      `).join("");
+    }
+
+    function renderChayulaGearAndQuests() {
+      const gEl = document.getElementById("chayula-gear-list");
+      if (gEl) {
+        gEl.innerHTML = CHAYULA_GEAR.map(g => `
+          <div class="subcard stack-sm small">
+            <div class="row">
+              <strong>${g.title}</strong>
+              <span class="badge ${g.cls}">${g.tag}</span>
+            </div>
+            <div class="muted">${g.desc}</div>
+          </div>
+        `).join("");
+      }
+      const qEl = document.getElementById("chayula-quest-list");
+      if (qEl) {
+        qEl.innerHTML = CHAYULA_QUESTS.map(q => `
+          <div class="subcard row small">
+            <span class="muted" style="font-weight:600;">${q.loc}</span>
+            <span class="badge ${q.cls}">${q.pick}</span>
+          </div>
+        `).join("");
+      }
+    }
+
+    document.querySelectorAll(".cstage-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".cstage-pill").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderChayulaStage(btn.dataset.cstage);
+      });
+    });
+
+    document.querySelectorAll(".cgem-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".cgem-pill").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderChayulaGems(btn.dataset.cgem);
+      });
+    });
+
+    const copyChayulaRegexBtn = document.getElementById("copy-chayula-regex");
+    if (copyChayulaRegexBtn) {
+      copyChayulaRegexBtn.addEventListener("click", () => {
+        const code = document.getElementById("chayula-regex-code").textContent;
+        navigator.clipboard.writeText(code).then(() => {
+          copyChayulaRegexBtn.textContent = "✅ 已複製！";
+          setTimeout(() => { copyChayulaRegexBtn.textContent = "📋 一鍵複製夏烏拉 Regex"; }, 1800);
+        }).catch(() => {
+          copyChayulaRegexBtn.textContent = "請手動全選複製";
+        });
+      });
+    }
+
+    const resetChayulaCheckBtn = document.getElementById("reset-chayula-check");
+    if (resetChayulaCheckBtn) {
+      resetChayulaCheckBtn.addEventListener("click", () => {
+        chayulaCheckState = {};
+        try { localStorage.removeItem(CHAYULA_CHECK_KEY); } catch (e) {}
+        renderChayulaChecklist();
+      });
+    }
+
     renderMercStage("sorc_ward");
     renderMercChecklist();
     renderMercSpiritTiers();
     renderMercGems("endgame");
     renderMercAsc();
     renderMercUniques();
+
+    renderChayulaStage("endgame");
+    renderChayulaChecklist();
+    renderChayulaGems("endgame");
+    renderChayulaAsc();
+    renderChayulaGearAndQuests();
 
     switchClass(activeClass);
   </script>
