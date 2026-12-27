@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>POE2 1.0 煉獄使者 (Infernalist) 開荒互動攻略面板</title>
+  <title>POE2 1.0 三職業互動攻略面板｜煉獄使者 & 萬兵之王 & 傭兵永凍碎冰</title>
   <style>
     :root, [data-theme="dark"] {
       --bg: #0f1117;
@@ -146,10 +146,11 @@
       <div class="row divider">
         <div class="badges" role="group" aria-label="職業切換">
           <button class="btn class-btn" data-class="infernalist" aria-pressed="false">🔥 職業一：煉獄使者 (Infernalist)</button>
-          <button class="btn class-btn" data-class="duelist" aria-pressed="true">⚔️ 職業二：萬兵之王 (Master at Arms · 旋風斬)</button>
+          <button class="btn class-btn" data-class="duelist" aria-pressed="false">⚔️ 職業二：萬兵之王 (Master at Arms · 旋風斬)</button>
+          <button class="btn class-btn" data-class="merc" aria-pressed="true">❄️ 職業三：傭兵 戰術家→女巫獵人 (Pohx 永凍碎冰)</button>
         </div>
         <div class="row" style="gap:8px;">
-          <span class="small muted">更新：2026-12-25 (1.0.1)</span>
+          <span class="small muted">更新：2026-12-27 (1.0.1)</span>
           <button id="theme-toggle" class="btn btn-sm" title="切換深/淺色主題">☀️ 淺色</button>
         </div>
       </div>
@@ -159,17 +160,17 @@
           <div class="badges">
             <span class="badge tag-rework">Patch 1.0 / 1.0.1</span>
             <span class="badge tag-new">Conquerors of Wraeclast</span>
-            <span id="header-class-badge" class="badge tag-set3">Ronarray 旋風斬 / 充能斬</span>
+            <span id="header-class-badge" class="badge tag-set3">Pohx 1.0 SSF · 戰術家→女巫獵人</span>
           </div>
-          <h1 id="header-title">⚔️ POE2 1.0 萬兵之王 (Master at Arms) 旋風斬中文全攻略面板</h1>
+          <h1 id="header-title">❄️ POE2 1.0 傭兵：戰術家 → 女巫獵人 (Pohx 永凍碎冰流) 中文攻略面板</h1>
           <p id="header-subtitle" class="muted small" style="margin:4px 0 0;">
-            基於 Ronarray 1.0 / 1.0.1 攻略整理：開荒浴血＋充能斬 → 異界 Set 1/Set 3 雙武器組旋風斬、7 組寶石連線、昇華與雙天賦組、裝備 Regex、專屬章節獎勵。
+            基於 Pohx 1.0 (12/22) 最新版整理：章節戰術家「支援火力」橫掃開荒 → 異界轉女巫獵人「狂熱審判＋單弩鎖雙武器組」→ Lv80–90+「巫術護盾」4,000–5,000 全傷害坦克。
           </p>
         </div>
         <div class="subcard" style="padding:8px 12px;">
-          <div id="header-progress-label" class="small muted">萬兵章節進度</div>
+          <div id="header-progress-label" class="small muted">傭兵轉型檢查</div>
           <div class="mono" style="font-weight:700; font-size:14px;">
-            <span id="header-progress-text">0 / 13</span>
+            <span id="header-progress-text">0 / 6</span>
             <span id="header-progress-pct" style="color:var(--primary); margin-left:4px;">0%</span>
           </div>
         </div>
@@ -184,12 +185,20 @@
         <button class="btn tab-btn" data-tab="endgame" aria-selected="false" role="tab">🏰 新賽季 & 75點異界</button>
       </nav>
 
-      <nav id="nav-duelist" class="tabs" role="tablist">
+      <nav id="nav-duelist" class="tabs hidden" role="tablist">
         <button class="btn tab-btn" data-tab="duelist-flow" aria-selected="true" role="tab">🌀 升級流程與連招</button>
         <button class="btn tab-btn" data-tab="duelist-gems" aria-selected="false" role="tab">💎 技能連線 (7組)</button>
         <button class="btn tab-btn" data-tab="duelist-asc" aria-selected="false" role="tab">🏛️ 昇華與雙天賦組</button>
         <button class="btn tab-btn" data-tab="duelist-gear" aria-selected="false" role="tab">🛡️ 裝備詞綴 & Regex</button>
         <button class="btn tab-btn" data-tab="duelist-quest" aria-selected="false" role="tab">✅ 萬兵章節獎勵</button>
+        <button class="btn tab-btn" data-tab="atlas" aria-selected="false" role="tab">🗺️ 輿圖 1→30 路線圖</button>
+      </nav>
+
+      <nav id="nav-merc" class="tabs" role="tablist">
+        <button class="btn tab-btn" data-tab="merc-flow" aria-selected="true" role="tab">❄️ 流程與單弩雙組</button>
+        <button class="btn tab-btn" data-tab="merc-gems" aria-selected="false" role="tab">💎 技能連線 & 精魂階梯</button>
+        <button class="btn tab-btn" data-tab="merc-asc" aria-selected="false" role="tab">🏛️ 戰術家→女巫獵人昇華</button>
+        <button class="btn tab-btn" data-tab="merc-gear" aria-selected="false" role="tab">🏹 做弩 / 傳奇 / Regex</button>
         <button class="btn tab-btn" data-tab="atlas" aria-selected="false" role="tab">🗺️ 輿圖 1→30 路線圖</button>
       </nav>
     </header>
@@ -667,6 +676,218 @@
       <div id="duelist-quest-container" class="stack"></div>
     </section>
 
+    <!-- ========================================================= -->
+    <!-- CLASS 3: MERCENARY (POHX PERMAFROST TACTICIAN -> WITCHHUNTER) -->
+    <!-- ========================================================= -->
+    <section id="tab-merc-flow" class="tab-panel hidden stack">
+      <div class="card stack-sm">
+        <div class="row divider">
+          <div>
+            <h2>❄️ Pohx 1.0 傭兵永凍碎冰流｜戰術家開荒 → 女巫獵人終局總覽</h2>
+            <p class="small muted" style="margin:2px 0 0;">原址 <code>pohx-shatter-tactician</code>（12/22 最新版）｜SSF 白手起家極度友好，1.0 單體打王傷害暴增 ~2 倍！</p>
+          </div>
+          <div class="badges">
+            <span class="badge tag-new">1.0 王可 3 次碎冰 (~2x DPS)</span>
+            <span class="badge tag-rework">十字弓後台自動裝填</span>
+            <span class="badge tag-set3">1.0.1 分裂彈藥降魔耗</span>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="subcard">
+            <div style="font-weight:700; color:var(--success);">✅ 1.0 / 1.0.1 核心優勢與 Buff</div>
+            <ul class="small muted">
+              <li><strong>對王重複引爆 3 次冰凍</strong>：Rare 可破冰 2 次、Unique 王 <strong>3 次</strong>！首次破冰觸發 <code>碎片清除者</code>＋<code>冰咬 II</code>＋<code>冰凍印記</code> = <strong>+60% 額外冰傷 ＋ 3–6 秒無限免換彈</strong>連打第 2、3 次碎冰！</li>
+              <li><strong>十字弓後台自動裝填</strong>：切彈藥唔再罰企換彈；1.0 新基底 <code>紋刻 / Bleak / Varnished 十字弓</code> 自帶固有 <strong>+1 發弩箭</strong>。</li>
+              <li><strong>戰術家無痛推章節</strong>：1.0 <code>支援火力</code> Buff 至 20s CD / 6 波齊射 / 14m 寬度，清屏炸王零壓力。</li>
+            </ul>
+          </div>
+          <div class="subcard">
+            <div style="font-weight:700; color:var(--warning);">⚠️ 已知弱點與避坑警告</div>
+            <ul class="small muted">
+              <li><strong>天敵警告：祭祀巔峰王 <code>Bodach</code> Phase 1</strong> 免疫冰凍，開局傷害極低；撐過 P1 入 P2 就即刻變順。</li>
+              <li><strong>三屬性需求平衡</strong>：需同時兼顧 <strong>力 (狂戰/永恆盛怒)</strong>、<strong>敏 (風魔舞者/十字弓)</strong>、<strong>智 (冰霜之捷/雷暴/冰霜炸彈)</strong>。</li>
+              <li><strong><code>投射物加速 III</code> 已移除</strong>：改用 <code>Projectile Acceleration I</code>（大幅拉遠永凍弩箭散射射程！）。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="card stack-sm">
+        <div class="row">
+          <h2>🎮 三階段升級流程與實戰操作（點擊切換）</h2>
+          <div class="badges">
+            <button class="btn btn-sm mstage-pill" data-mstage="campaign" aria-pressed="false">🌱 Act 1–6 戰術家開荒</button>
+            <button class="btn btn-sm mstage-pill" data-mstage="mapping" aria-pressed="false">❄️ 異界轉女巫獵人清圖</button>
+            <button class="btn btn-sm mstage-pill" data-mstage="sorc_ward" aria-pressed="true">🛡️ Lv80–90+ 巫術護盾完全體</button>
+          </div>
+        </div>
+        <div id="merc-stage-detail"></div>
+      </div>
+
+      <div class="card stack-sm">
+        <div class="row divider">
+          <h2>🔒 必學黑科技：單把十字弓鎖定雙武器組 (Weapon Set 1 & 2)</h2>
+          <span class="badge tag-rework">右鍵點擊十字弓左上角鎖頭圖示！</span>
+        </div>
+        <div class="grid-2 small">
+          <div class="subcard stack-sm">
+            <div class="row"><strong style="color:var(--error);">🔴 Weapon Set 1（紅線 · 清圖組）</strong><span class="badge tag-removed">共用同一把主力弩</span></div>
+            <div><strong>綁定技能（Set 1）：</strong><code>永凍弩箭 (Permafrost Bolts)</code>、<code>冰霜之捷 (Herald of Ice)</code>、<code>永恆盛怒 (Eternal Rage)</code>、<code>風魔舞者 (Wind Dancer)</code>。</div>
+            <div class="muted">清圖組<strong>絕對唔開狂戰 (Berserk)</strong>，刷圖唔會扣血兼省下 30 精魂俾冰霜之捷！</div>
+          </div>
+          <div class="subcard stack-sm">
+            <div class="row"><strong style="color:var(--success);">🟢 Weapon Set 2（綠線 · 打王爆發組）</strong><span class="badge tag-new">與冰霜之捷共用 30 精魂</span></div>
+            <div><strong>綁定技能（Set 2）：</strong><code>分裂彈藥 (Fragmentation Rounds)</code>、<code>碎片清除者 (Shard Scavenger)</code>、<code>冰凍印記 (Freezing Mark)</code>、<code>雷暴 (Thunderstorm)</code>、<code>永恆盛怒</code>、<code>風魔舞者</code>、<strong><code>狂戰 (Berserk · 只開 Set 2)</code></strong>。</div>
+            <div class="muted">按分裂彈藥一槍引爆冰凍自動切入 Set 2，觸發碎片清除者免換彈＋狂戰瞬間秒王！</div>
+          </div>
+        </div>
+        <div class="subcard small">
+          <strong style="color:var(--primary);">🖱️ 選配「左右鍵無縫雙彈藥」按鍵技巧：</strong>
+          <span class="muted">快捷欄保留兩粒彈藥嘅「裝填 (Load)」按鍵（防死後或換裝甩彈），再將 <strong>左鍵綁 <code>永凍弩箭</code>（裝填後切十字弓射擊）</strong>、<strong>右鍵綁 <code>分裂彈藥</code>（裝填後切十字弓射擊）</strong>，以後左鍵冰凍、右鍵直接爆冰，零手動換彈！</span>
+        </div>
+      </div>
+
+      <div class="card stack-sm">
+        <div class="row">
+          <div>
+            <h2>✅ 傭兵開荒 → 巫術護盾轉型 6 步達標清單</h2>
+            <p class="small muted" style="margin:2px 0 0;">打勾進度自動儲存在瀏覽器，並同步顯示喺面板右上角：</p>
+          </div>
+          <div class="row" style="gap:8px;">
+            <span id="merc-check-progress" class="badge mono tag-set3">0 / 6</span>
+            <button id="reset-merc-check" class="btn btn-sm">重置</button>
+          </div>
+        </div>
+        <div id="merc-check-list" class="stack-sm"></div>
+      </div>
+    </section>
+
+    <section id="tab-merc-gems" class="tab-panel hidden stack">
+      <div class="card stack-sm">
+        <div class="row divider">
+          <div>
+            <h2>⚡ 精魂 (Spirit) 擴容階梯（章節過關 100 起跳）</h2>
+            <p class="small muted" style="margin:2px 0 0;">額外精魂主要來自<strong>項鍊 / 胸甲</strong>。Pohx 重點提醒：<strong>「+3 投射物技能項鍊」價值 &gt;「30 精魂」</strong>，千祈唔好為硬開狂戰放棄 +3 項鍊！</p>
+          </div>
+          <span class="badge tag-new">130 Spirit 即享雙組滿配</span>
+        </div>
+        <div id="merc-spirit-tiers" class="grid-2"></div>
+      </div>
+
+      <div class="card stack-sm">
+        <div class="row divider">
+          <div>
+            <h2>💎 技能寶石與輔助連線（章節開荒 / 異界完全體切換）</h2>
+            <p class="small muted" style="margin:2px 0 0;">PoE2DB 官方繁中＋英文原名對照，附武器組綁定與 1.0/1.0.1 輔助改動提醒。</p>
+          </div>
+          <div class="badges">
+            <button class="btn btn-sm mgem-pill" data-mgem="campaign" aria-pressed="false">🌱 Act 1–6 戰術家開荒</button>
+            <button class="btn btn-sm mgem-pill" data-mgem="endgame" aria-pressed="true">❄️ 異界女巫獵人 / 巫術護盾</button>
+          </div>
+        </div>
+        <div id="merc-gems-grid" class="grid-2"></div>
+        <div id="merc-gems-notes" class="subcard stack-sm small"></div>
+      </div>
+    </section>
+
+    <section id="tab-merc-asc" class="tab-panel hidden stack">
+      <div class="card stack-sm">
+        <div class="row divider">
+          <div>
+            <h2>🏛️ 昇華演進路線：戰術家開荒 → 女巫獵人清圖 → 巫術護盾坦克</h2>
+            <p class="small muted" style="margin:2px 0 0;">章節靠戰術家 1.0 神技零壓力衝等，異界洗去女巫獵人換取連鎖爆炸同 5,000 全傷害護盾！</p>
+          </div>
+          <span class="badge tag-set3">13,000+ 閃避先轉巫術護盾</span>
+        </div>
+        <div id="merc-asc-grid" class="grid-2"></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card stack-sm">
+          <h3 class="divider">🛡️ 巫術護盾 (Sorcery Ward) 坦度核心須知</h3>
+          <div class="subcard small">
+            <strong style="color:var(--primary);">啟動門檻：~13,000+ 閃避 (Evasion)</strong>
+            <p class="muted" style="margin:4px 0 0;">未夠 13k 閃避前請先用 <code>絕不留情 (No Mercy)</code>！準備轉型時，胸甲優先搵 <strong>純高閃避 &gt; 生命</strong> 並補齊天賦閃避大點。</p>
+          </div>
+          <div class="subcard small">
+            <strong style="color:var(--success);">2,000 血 ＋ 4,000～5,000 全傷害護盾</strong>
+            <p class="muted" style="margin:4px 0 0;">點埋 <code>儀式淨身</code> 後，護盾會吸收火/冰/電/物理/混沌所有<strong>擊中傷害</strong>！1.0 護盾上限封頂 <strong>5,000</strong>，達標後應轉堆偏斜 (Deflection) 上限。</p>
+          </div>
+          <div class="subcard small">
+            <strong style="color:var(--warning);">⚠️ 兩個唔好踩嘅坑</strong>
+            <p class="muted" style="margin:4px 0 0;">① 巫術護盾<strong>唔擋持續傷害 (DoT / 地板燒血/流血)</strong>；② 1.0 起<strong>絲克瑪試煉嘅榮譽扣減</strong>會套用喺巫術護盾上。</p>
+          </div>
+        </div>
+
+        <div class="card stack-sm">
+          <h3 class="divider">❓ 實戰 Q&A & 純打王洗點法</h3>
+          <div class="subcard small">
+            <strong style="color:var(--primary);">Q1：專打巔峰大王想拉滿單體傷害點洗昇華？</strong>
+            <p class="muted" style="margin:4px 0 0;">暫時洗走清圖向嘅 <code>狂熱審判</code> ＋ <code>無情殺手</code> → 換入 <strong><code>女巫剋星 (Witchbane)</code> ＋ <code>絕不留情 (No Mercy)</code></strong>，立即可多 <strong>~30% More Boss 傷害</strong> 同更易冰凍王！</p>
+          </div>
+          <div class="subcard small">
+            <strong style="color:var(--primary);">Q2：點解我射永凍弩箭感覺射程好短？</strong>
+            <p class="muted" style="margin:4px 0 0;">永凍弩箭係散彈錐形噴射，非常食<strong>投射物速度 (Projectile Speed)</strong>！必插 <code>Projectile Acceleration I</code> 並從天賦/珠寶補投射物速度。</p>
+          </div>
+          <div class="subcard small">
+            <strong style="color:var(--primary);">Q3：三屬性唔夠點算？</strong>
+            <p class="muted" style="margin:4px 0 0;">要同時顧 <strong>STR</strong> (狂戰/永恆盛怒)、<strong>DEX</strong> (風魔舞者/弩)、<strong>INT</strong> (冰霜之捷/雷暴)，盡量用過路天賦補齊，戒指同項鍊預留全屬性詞綴（尤其戴 <code>群魔殿</code> 時）。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-merc-gear" class="tab-panel hidden stack">
+      <div class="card stack-sm">
+        <div class="row">
+          <div>
+            <h2>🔍 Pohx 專屬開荒商人篩選 Regex（一鍵複製）</h2>
+            <p class="small muted" style="margin:2px 0 0;">掃商人搵跑速鞋、+投射物技能、精魂、攻速、生命、十字弓與攻擊點傷（自動排除盾格擋裝）。</p>
+          </div>
+          <div class="badges">
+            <button id="copy-merc-regex" class="btn btn-primary btn-sm">📋 一鍵複製 Pohx Regex</button>
+            <a href="https://www.pathofexile.com/account/view-profile/Pohx-1588/item-filters" target="_blank" rel="noopener noreferrer" class="btn btn-sm">📂 Pohx 官方過濾器</a>
+          </div>
+        </div>
+        <pre id="merc-regex-code">"y: \+|ts: S|y: r|\d+% i.+mov|^\+.*ile skills$|spiri|ck spe|\d.+life|s: cr|o att" !block</pre>
+      </div>
+
+      <div class="card stack-sm">
+        <div class="row divider">
+          <h2>🏹 1.0 十字弓基底演進 & 6 詞物理弩製作藍圖</h2>
+          <span class="badge tag-new">1.0 新基底自帶 +1 發弩箭！</span>
+        </div>
+        <div class="grid-2 small">
+          <div class="subcard stack-sm">
+            <strong style="color:var(--primary);">① 基底升級路線</strong>
+            <div class="muted">• <strong>章節</strong>：最高物理或冰冷 DPS 十字弓；~Lv 20 換 <code>雙生十字弓 (Dyad Crossbow)</code>。<br>• <strong>1.0 終局主力</strong>：<code>紋刻十字弓 (Engraved)</code> / <code>Bleak</code> / <code>Varnished Crossbow</code>（新固有 <strong>+1 發弩箭</strong>，取代舊 Gemini）。<br>• <strong>極限雙弩 Set 2</strong>：<code>Desolate Crossbow</code>。</div>
+          </div>
+          <div class="subcard stack-sm">
+            <strong style="color:var(--success);">② 理想 6 詞物理弩目標</strong>
+            <div class="muted">• <strong>前綴</strong>：<code>~140% 物傷</code> ＋ <code>~70% 複合物理/命中</code>（或冰點傷 / 冰精華 30% 額外冰）＋ <code>35–59 基礎物理點傷 (磨蝕精華)</code>。<br>• <strong>後綴</strong>：<strong><code>+5+ 投射物技能等級 (完美戰鬥精華)</code></strong> ＋ <code>17%+ 攻速</code> ＋ <code>擊殺 20% 猛攻 (完美迅捷精華)</code>。</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card stack-sm">
+        <div class="row divider">
+          <h2>👑 終局核心傳奇裝備、珠寶與項鍊塗油</h2>
+          <span class="badge tag-rework">1.0 重製追夢：群魔殿</span>
+        </div>
+        <div id="merc-uniques-grid" class="grid-2"></div>
+        <div class="grid-2 small">
+          <div class="subcard">
+            <strong style="color:var(--primary);">💎 珠寶優先詞綴</strong>
+            <p class="muted" style="margin:4px 0 0;">• <strong>傳奇珠寶</strong>：<code>Heart of the Well</code>（鎖定 <strong>15% 傷害附加為額外冰冷傷害</strong>）。<br>• <strong>稀有珠寶</strong>：十字弓傷害、冰冷穿透、冰冷/元素傷、攻速、擊殺回魔/回血、投射物速度與傷害、對稀有與傳奇傷、<code>% 閃避</code>。</p>
+          </div>
+          <div class="subcard">
+            <strong style="color:var(--success);">🧪 項鍊塗油 (Anoints) 選擇</strong>
+            <p class="muted" style="margin:4px 0 0;">• <strong>開荒／日常</strong>：<code>Personal Touch</code>。<br>• <strong>入手 <code>Lavianga's Spirits</code> 藥水後</strong>：改塗 <code>Imbibed Power</code> 或 <code>Stimulants</code>。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Footer Markdown Docs Links -->
     <footer class="card" style="padding:14px 18px;">
       <div class="row">
@@ -680,6 +901,7 @@
           <a href="./05-conquerors-league-and-endgame.md">05-賽季與異界</a>
           <a href="./06-atlas-tree-routing-1.0.md">06-輿圖走法</a>
           <a href="./07-duelist-master-at-arms-cyclone.md">07-萬兵之王旋風斬</a>
+          <a href="./08-mercenary-pohx-permafrost-tactician-witchhunter.md">08-傭兵永凍碎冰</a>
           <a href="./sources.md">參考來源</a>
         </div>
       </div>
@@ -1336,10 +1558,10 @@
       ]}
     ];
 
-    let activeClass = "duelist";
+    let activeClass = "merc";
     try {
       const savedClass = localStorage.getItem("poe2_1_0_active_class_v1");
-      if (savedClass === "infernalist" || savedClass === "duelist") activeClass = savedClass;
+      if (savedClass === "infernalist" || savedClass === "duelist" || savedClass === "merc") activeClass = savedClass;
     } catch (e) {}
 
     const DUELIST_TS_KEY = "poe2_1_0_duelist_ts_v1";
@@ -1476,6 +1698,12 @@
         if (lbl) lbl.textContent = "萬兵章節進度";
         if (txt) txt.textContent = `${done} / ${all.length}`;
         if (pct) pct.textContent = `${p}%`;
+      } else if (activeClass === "merc") {
+        const done = MERC_CHECKLIST.filter(i => mercCheckState[i.id]).length;
+        const p = Math.round((done / MERC_CHECKLIST.length) * 100);
+        if (lbl) lbl.textContent = "傭兵轉型檢查";
+        if (txt) txt.textContent = `${done} / ${MERC_CHECKLIST.length}`;
+        if (pct) pct.textContent = `${p}%`;
       } else {
         const all = CHECKLIST_DATA.flatMap(g => g.items);
         const done = all.filter(i => checkedMap[i.id]).length;
@@ -1543,19 +1771,28 @@
       });
       const navInf = document.getElementById("nav-infernalist");
       const navDue = document.getElementById("nav-duelist");
+      const navMerc = document.getElementById("nav-merc");
       const hTitle = document.getElementById("header-title");
       const hSub = document.getElementById("header-subtitle");
       const hBadge = document.getElementById("header-class-badge");
 
+      if (navInf) navInf.classList.add("hidden");
+      if (navDue) navDue.classList.add("hidden");
+      if (navMerc) navMerc.classList.add("hidden");
+
       if (cls === "duelist") {
-        if (navInf) navInf.classList.add("hidden");
         if (navDue) navDue.classList.remove("hidden");
         if (hTitle) hTitle.textContent = "⚔️ POE2 1.0 萬兵之王 (Master at Arms) 旋風斬中文全攻略面板";
         if (hSub) hSub.textContent = "基於 Ronarray 1.0 / 1.0.1 全階段攻略整理（開荒 → Early Endgame → Endgame → Full Screen 5秒仲裁者）：3 階段寶石切換、瑟薇拉單鍵血池、血之代價＋珠寶配置。";
         if (hBadge) hBadge.textContent = "Ronarray 全階段 · 含 Full Screen 進階";
         activateTabInNav("nav-duelist", "duelist-flow");
+      } else if (cls === "merc") {
+        if (navMerc) navMerc.classList.remove("hidden");
+        if (hTitle) hTitle.textContent = "❄️ POE2 1.0 傭兵：戰術家 → 女巫獵人 (Pohx 永凍碎冰流) 中文攻略面板";
+        if (hSub) hSub.textContent = "基於 Pohx 1.0 (12/22) 最新版整理：章節戰術家「支援火力」橫掃開荒 → 異界轉女巫獵人「狂熱審判＋單弩鎖雙武器組」→ Lv80–90+「巫術護盾」4,000–5,000 全傷害坦克。";
+        if (hBadge) hBadge.textContent = "Pohx 1.0 SSF · 戰術家→女巫獵人";
+        activateTabInNav("nav-merc", "merc-flow");
       } else {
-        if (navDue) navDue.classList.add("hidden");
         if (navInf) navInf.classList.remove("hidden");
         if (hTitle) hTitle.textContent = "🔥 POE2 1.0 煉獄使者 (Infernalist) 開荒互動攻略面板";
         if (hSub) hSub.textContent = "專為 1.0 整理：昇華重製速查、三大流派切換、Act 1–6 永久獎勵打勾追蹤、一鍵複製商人 Regex、核心 75 點輿圖 1→30 路線圖。";
@@ -1694,6 +1931,261 @@
       });
     });
 
+    // =========================================================
+    // CLASS 3: MERCENARY (POHX PERMAFROST TACTICIAN -> WITCHHUNTER)
+    // =========================================================
+    const MERC_STAGES = {
+      campaign: {
+        title: "🌱 Act 1–6 章節開荒：戰術家 (Tactician) 支援火力＋永凍碎冰",
+        badge: "零裝門檻 · 1.0 最爽章節推圖",
+        badgeCls: "tag-new",
+        req: "只需高物理 / 冰冷 DPS 十字弓（~Lv 20 換「雙生十字弓 Dyad Crossbow」）＋ Act 1 迷霧之王 30 精魂開「冰霜之捷」",
+        steps: [
+          "① 清怪循環：直接射【永凍弩箭 (Permafrost Bolts)】散射冰凍整群小怪 → 冰凍碎裂自動引爆【冰霜之捷 (Herald of Ice)】清屏！",
+          "② 1 昇起飛（戰術家）：點出【火力全開！→ 支援火力 (Supporting Fire)】（1.0 大 Buff：20s CD、6 波齊射、14m 超大寬度），見到精英怪群或 Boss 落一發直接刪屏！",
+          "③ 打王爆發：先放【冰霜炸彈 (Frost Bomb)】降冰抗 → 【永凍弩箭】射滿冰凍條 → 按【分裂彈藥 (Fragmentation Rounds)】一槍引爆冰凍打巨額爆發！",
+          "④ 2 昇（戰術家）：點【壓制火力 (Suppressing Fire)】強化釘身與控場，順暢平推至 Act 6 進異界。"
+        ],
+        tip: "💡 每次升級返城用 Pohx Regex 掃商人搵高傷十字弓、移速鞋、+投射物等級裝！"
+      },
+      mapping: {
+        title: "❄️ 初入異界：洗點轉「女巫獵人 (Witchhunter)」單弩鎖雙武器組",
+        badge: "130 精魂即享 1–2 鍵連鎖碎冰",
+        badgeCls: "tag-rework",
+        req: "通關章節後洗點換「女巫獵人」（狂熱審判＋無情殺手＋女巫剋星＋絕不留情）＋ 右鍵鎖定 1 把「紋刻/Bleak/Varnished (+1 弩箭)」十字弓落 Set 1 & Set 2",
+        steps: [
+          "① 清圖 (Weapon Set 1 紅線)：按【永凍弩箭】（插 Projectile Acceleration I 拉長射程，室內圖插 Ricochet II 反彈）→ 觸發【冰霜之捷】＋女巫獵人【狂熱審判 (Zealous Inquisition)】連鎖全屏爆炸！",
+          "② 金怪與王 (Weapon Set 2 綠線)：放【冰凍印記 (Freezing Mark)】（70% 冰凍條強制凍結＋獲 +30% 額外冰傷）＋【雷暴 (Thunderstorm)】（淋濕 Drench 更易冰凍）→ 永凍弩箭凍結 → 【分裂彈藥】一槍破冰！",
+          "③ 1.0 三連碎冰無限連射：第 1 次破冰瞬間觸發【碎片清除者 (Shard Scavenger)】（免費瞬間滿彈＋3–6 秒唔耗彈）＋【冰咬 II】（對王延長 50% Buff）＋【冰凍印記】= +60% 額外冰傷無限狂射，極速打爆王身上第 2、第 3 次冰凍！",
+          "④ 精魂達 190 時：把【狂戰 (Berserk)】只鎖定喺 Set 2（打王先會開），刷圖完全零扣血！"
+        ],
+        tip: "💡 1.0 起十字弓彈藥會喺後台自動裝填；綁定左鍵永凍、右鍵分裂彈藥可實現零手動換彈！"
+      },
+      sorc_ward: {
+        title: "🛡️ Lv 80–90+ 完全體：巫術護盾 (Sorcery Ward) 5,000 全傷害坦克",
+        badge: "Pohx 終局推薦 · SSF 穩刷 T16+",
+        badgeCls: "tag-set3",
+        req: "必須先撐到【~13,000+ 閃避 (Evasion)】（胸甲優先純高閃避 > 生命＋天賦點滿閃避節點），先洗走 No Mercy 轉入巫術護盾！",
+        steps: [
+          "① 昇華洗點：將【絕不留情 (No Mercy)】改點【執著祭儀 (Obsessive Rituals) → 巫術護盾 (Sorcery Ward)】＋【儀式淨身】（令護盾同時吸收物理＋混沌傷害！）。",
+          "② 質變坦度：由原本 2,500 血變成【2,000 血 ＋ 4,000～5,000 全傷害巫術護盾】（擋火/冰/電/物/混所有擊中傷害；上限封頂 5,000 後轉堆偏斜 Deflection 上限）。",
+          "③ 終局畢業目標：用完美戰鬥/迅捷精華做 6 詞【紋刻/Bleak/Varnished 十字弓】、追夢 1.0 重製【群魔殿 (The Pandemonius)】（必補 30%+ 冰穿！）與【Heart of the Well】(15% 額外冰傷)。",
+          "④ 巔峰王專精洗點：若要專打大王追求極限輸出，可暫時洗走【狂熱審判＋無情殺手】換【女巫剋星＋絕不留情】多賺 ~30% More Boss 傷害！"
+        ],
+        tip: "⚠️ 緊記：巫術護盾唔擋 DoT 持續傷害（地面燃燒/流血要走位），且祭祀王 Bodach P1 免疫冰凍要耐性磨入 P2！"
+      }
+    };
+
+    const MERC_CHECKLIST = [
+      { id: "mc-lock", text: "裝備欄右鍵點擊主力十字弓左上角「鎖頭」，成功將同一把弩鎖定落 Weapon Set 1 與 Set 2。" },
+      { id: "mc-spirit130", text: "湊齊至少 130 精魂：100 開【永恆盛怒】，剩餘 30 共用開【冰霜之捷 (Set 1)】＋【碎片清除者 (Set 2)】。" },
+      { id: "mc-berserk", text: "若有開【狂戰 (Berserk)】，確認只勾選 Weapon Set 2（防止平時清圖持續掉血）。" },
+      { id: "mc-base", text: "換上 1.0 新固有「+1 發弩箭」基底（紋刻 Engraved / Bleak / Varnished Crossbow）並用精華做 +5 投射物等級。" },
+      { id: "mc-evasion", text: "面板閃避達 ~13,000+（高純閃避胸甲＋風魔舞者）後，正式洗入【執著祭儀 → 巫術護盾＋儀式淨身】。" },
+      { id: "mc-coldpen", text: "若換上 1.0 重製【群魔殿 (The Pandemonius)】，確認【永凍弩箭】具備至少 30% 冰冷穿透並補齊三屬性。" }
+    ];
+
+    const MERC_SPIRIT_TIERS = [
+      { tier: "100 Spirit（章節保底）", cls: "tag-new", skills: "永恆盛怒 (Eternal Rage)（或配自帶免費永恆盛怒嘅項鍊）", note: "維持盛怒增傷基礎盤。" },
+      { tier: "130 Spirit（最核心門檻！）", cls: "tag-rework", skills: "＋ 冰霜之捷 (Herald of Ice · 僅 Set 1) ＋ 碎片清除者 (Shard Scavenger · 僅 Set 2)", note: "靠單弩鎖雙武器組，兩個 30 精魂技共用 30 精魂即可同時運作！" },
+      { tier: "160 Spirit（轉坦必備）", cls: "tag-set3", skills: "＋ 風魔舞者 (Wind Dancer)（Set 1 & Set 2 共用）", note: "巨幅撐高面板閃避，衝 13,000+ 閃避轉巫術護盾嘅關鍵！" },
+      { tier: "190 Spirit（豪華打王）", cls: "tag-nerf", skills: "＋ 狂戰 (Berserk · 僅 Set 2！)｜多餘精魂可插 Precision I / Cannibalism I", note: "切記：+3 投射物技能項鍊 > 30 精魂，唔使勉強為狂戰犧牲項鍊等級。" }
+    ];
+
+    const MERC_GEMS = {
+      campaign: {
+        gems: [
+          { num: 1, name: "永凍弩箭 (Permafrost Bolts)", tag: "主力清怪 / 冰凍", tagCls: "tag-set3", supports: ["冰咬 I (Ice Bite I)", "元素軍備 I (Elemental Armament I)", "投射物加速 I (Projectile Acceleration I)"], note: "散彈噴射極食投射物速度；1.0 移除加速 III 後全程用加速 I。" },
+          { num: 2, name: "分裂彈藥 (Fragmentation Rounds)", tag: "引爆冰凍打王", tagCls: "tag-rework", supports: ["元素軍備 I (Elemental Armament I)", "集中效應 (Concentrated Area)"], note: "冰凍敵人後一槍引爆，1.0.1 魔耗再降 ~10% 更順手。" },
+          { num: 3, name: "冰霜之捷 (Herald of Ice)", tag: "30 精魂 · 連鎖清屏", tagCls: "tag-new", supports: ["範圍擴大 I (Magnified Area I)", "元素軍備 I (Elemental Armament I)"], note: "Act 1 迷霧之王拎精魂必開，配合永凍弩箭炸碎整群小怪。" },
+          { num: 4, name: "支援火力 (Supporting Fire) ＋ 冰霜炸彈", tag: "戰術家 1 昇 ＋ 降抗", tagCls: "tag-new", supports: ["支援火力（戰術家自帶）", "冰霜炸彈 (Frost Bomb)"], note: "支援火力 1.0 Buff 至 20s CD / 6 波齊射，章節每波見怪見王必放！" }
+        ],
+        notes: [
+          "🌱 <strong>開荒武器法則</strong>：永遠以最高物理或冰冷 DPS 十字弓為優先，約 Lv 20 換穿 <code>雙生十字弓 (Dyad Crossbow)</code>。",
+          "⚡ <strong>三屬性提醒</strong>：章節升級期間順手補少少智慧 (INT) 確保 <code>冰霜之捷</code> 與 <code>冰霜炸彈</code> 正常升級。"
+        ]
+      },
+      endgame: {
+        gems: [
+          { num: 1, name: "永凍弩箭 (Permafrost Bolts)", tag: "Weapon Set 1 清圖", tagCls: "tag-removed", supports: ["冰咬 II (Ice Bite II)", "元素軍備 II", "投射物加速 I", "彈射 II (Ricochet II) / 冰冷穿透"], note: "室內圖插彈射 II 撞牆 100% 反彈超爽；戴群魔殿時必湊至少 30% 冰穿！" },
+          { num: 2, name: "分裂彈藥 (Fragmentation Rounds)", tag: "Weapon Set 2 爆冰", tagCls: "tag-new", supports: ["元素軍備 II", "集中效應", "新彈夾 (Fresh Clip) / 疾速攻擊 II", "冰冷穿透 / 沉重 (Heft)"], note: "1.0 對傳奇王可重複引爆 3 次冰凍，配碎片清除者無限連射秒王！" },
+          { num: 3, name: "冰霜之捷 (Herald of Ice)", tag: "Set 1 ONLY · 30 精魂", tagCls: "tag-removed", supports: ["範圍擴大 II (Magnified Area II)", "元素軍備 II"], note: "疊加女巫獵人「狂熱審判」，達成雙重全屏爆炸。" },
+          { num: 4, name: "碎片清除者 (Shard Scavenger)", tag: "Set 2 ONLY · 30 精魂", tagCls: "tag-new", supports: ["延長持續時間 II (Prolonged Duration II)", "精準 I (Precision I)", "食人 I (Cannibalism I)"], note: "第 1 次爆冰即刻免費滿彈＋3–6 秒無限不耗彈，與冰霜之捷共用 30 精魂！" },
+          { num: 5, name: "冰凍印記 (Freezing Mark) ＋ 雷暴 (Thunderstorm)", tag: "Set 2 打王增幅", tagCls: "tag-set3", supports: ["冰凍印記：70% 強制凍結 + 30% 額外冰傷", "雷暴：淋濕 Drench ＋ Blazing Critical"], note: "打金怪與地圖王前先鋪雷暴＋冰凍印記，大幅加速第 1–3 次冰凍。" },
+          { num: 6, name: "永恆盛怒 / 風魔舞者 / 狂戰 / 巫術護盾", tag: "精魂光環 & 昇華坦技", tagCls: "tag-rework", supports: ["永恆盛怒 (100)", "風魔舞者 (30)", "狂戰 (30 · 僅 Set 2!)", "巫術護盾 (執著祭儀自帶)"], note: "狂戰務必只開 Set 2；巫術護盾需 13,000+ 閃避先洗入，上限 5,000。" }
+        ],
+        notes: [
+          "🔥 <strong>+60% 額外冰傷連招秘密</strong>：<code>冰凍印記</code> (+30% 額外冰) ＋ <code>冰咬 II</code> (對傳奇王延長 50% Buff 時間) ＋ <code>碎片清除者</code> (無限免換彈) = 1.0 打王 ~2 倍傷害核心！",
+          "⚖️ <strong>三屬性配點注意</strong>：<strong>STR</strong> 給 <code>狂戰</code>/<code>永恆盛怒</code>、<strong>DEX</strong> 給 <code>風魔舞者</code>/十字弓、<strong>INT</strong> 給 <code>冰霜之捷</code>/<code>雷暴</code>。"
+        ]
+      }
+    };
+
+    const MERC_ASC = [
+      { order: "階段 1 · Act 1–6", choice: "戰術家 (Tactician)", node: "1 昇：火力全開！支援火力 (Supporting Fire) → 2 昇：壓制火力 (Suppressing Fire)", cls: "tag-new", desc: "章節開荒首選！1.0 支援火力改為 20s CD / 6 波齊射 / 14m 寬度，清屏炸王無解；壓制火力補控場穩定度。" },
+      { order: "階段 2 · 初入異界", choice: "洗點轉女巫獵人 (Witchhunter)", node: "狂熱審判 (Zealous Inquisition) ＋ 無情殺手 (Pitiless Killer)", cls: "tag-rework", desc: "進異界即洗女巫獵人！狂熱審判爆炸疊加冰霜之捷清圖效率大升；無情殺手直接斬殺殘血怪與尾刀。" },
+      { order: "階段 2 補齊 · 3–4 昇", choice: "前期純傷過渡", node: "女巫剋星 (Witchbane) ＋ 絕不留情 (No Mercy)", cls: "tag-set3", desc: "閃避未達 13,000 前先用呢兩個節點，打王削專注＋巨量 More 傷，平穩刷到 Lv 80–90。" },
+      { order: "階段 3 · Lv80–90+ 轉坦", choice: "13k+ 閃避必轉！", node: "洗走 No Mercy → 執著祭儀 (巫術護盾 Sorcery Ward) ＋ 儀式淨身", cls: "tag-removed", desc: "2,000 血變身 ＋4,000–5,000 全傷害護盾（儀式淨身令其吸收物/混/元素所有擊中）！打純單體大王時可再彈性洗返 Witchbane + No Mercy。" }
+    ];
+
+    const MERC_UNIQUES = [
+      { name: "群魔殿 (The Pandemonius) — 項鍊", badge: "1.0 重製終局追夢", badgeCls: "tag-new", desc: "取代舊版 Rakiata's Flow！賦予冰雪之心、存在範圍自動冰緩、擊中冰凍敵人「反轉元素抗性」、致盲冰緩敵人、+50–100% 冰抗！（⚠️ 穿佢需要其他部位補高三屬性，並確保永凍弩箭有至少 30% 冰冷穿透）" },
+      { name: "Decree of Acuity — 頭盔", badge: "終局高坦度首選", badgeCls: "tag-set3", desc: "護甲 / 閃避複合坦頭，與高閃避胸甲及巫術護盾極夾，大幅拉高刷 T16+ 容錯率。" },
+      { name: "西里的戰衣 (Hyrri's Ire) — 胸甲", badge: "極限輸出選項", badgeCls: "tag-rework", desc: "1.0：+100–150% 閃避、10–20% 額外冰傷、+30–40 敏捷、+25% 冰凍時間、近期未受擊雙倍閃避！傷害頂尖，但無抗性／難撐屬性；穩刷巫術護盾可先穿高純閃避黃胸甲。" },
+      { name: "寒焰 (Heatshiver) / 磨難之軛 (Yoke of Suffering) / 獵首", badge: "進階純傷 / 速刷", badgeCls: "tag-nerf", desc: "「寒焰」頭盔傷害爆表；「磨難之軛」喺放棄永恆盛怒時係純傷 BiS 項鍊（否則日常首選 +3 投射物黃項鍊）；大後期刷圖可戴「獵首 (Headhunter)」。" }
+    ];
+
+    const MERC_CHECK_KEY = "poe2_1_0_merc_check_v1";
+    let mercCheckState = {};
+    try { mercCheckState = JSON.parse(localStorage.getItem(MERC_CHECK_KEY) || "{}"); } catch (e) {}
+
+    function renderMercStage(key) {
+      const s = MERC_STAGES[key] || MERC_STAGES.sorc_ward;
+      const el = document.getElementById("merc-stage-detail");
+      if (!el) return;
+      el.innerHTML = `
+        <div class="subcard stack-sm">
+          <div class="row">
+            <h3>${s.title}</h3>
+            <span class="badge ${s.badgeCls}">${s.badge}</span>
+          </div>
+          <div class="small" style="padding:10px; border-radius:8px; background:var(--card); border:1px solid var(--border);">
+            <strong style="color:var(--primary);">啟動條件：</strong>${s.req}
+          </div>
+          <div class="stack-sm small">
+            ${s.steps.map(st => `<div style="padding:8px 10px; border-radius:8px; background:var(--card); border:1px solid var(--border);">${st}</div>`).join("")}
+          </div>
+          <div class="small muted">${s.tip}</div>
+        </div>
+      `;
+    }
+
+    function renderMercChecklist() {
+      const el = document.getElementById("merc-check-list");
+      const prog = document.getElementById("merc-check-progress");
+      const done = MERC_CHECKLIST.filter(i => mercCheckState[i.id]).length;
+      if (prog) prog.textContent = `${done} / ${MERC_CHECKLIST.length}`;
+      if (activeClass === "merc") updateHeaderProgressForClass();
+      if (!el) return;
+      el.innerHTML = MERC_CHECKLIST.map((it, idx) => {
+        const isDone = !!mercCheckState[it.id];
+        return `
+          <label class="check-item">
+            <input type="checkbox" data-mc-id="${it.id}" ${isDone ? "checked" : ""} />
+            <span class="badge mono ${isDone ? "tag-new" : "tag-set3"}" style="flex-shrink:0;">${idx + 1}</span>
+            <span class="small ${isDone ? "check-done" : ""}" style="flex:1;">${it.text}</span>
+          </label>
+        `;
+      }).join("");
+      el.querySelectorAll('input[data-mc-id]').forEach(cb => {
+        cb.addEventListener("change", e => {
+          mercCheckState[e.target.dataset.mcId] = e.target.checked;
+          try { localStorage.setItem(MERC_CHECK_KEY, JSON.stringify(mercCheckState)); } catch (err) {}
+          renderMercChecklist();
+        });
+      });
+    }
+
+    function renderMercSpiritTiers() {
+      const el = document.getElementById("merc-spirit-tiers");
+      if (!el) return;
+      el.innerHTML = MERC_SPIRIT_TIERS.map(t => `
+        <div class="subcard stack-sm">
+          <div><span class="badge ${t.cls}">${t.tier}</span></div>
+          <div style="font-weight:700;">${t.skills}</div>
+          <div class="small muted">${t.note}</div>
+        </div>
+      `).join("");
+    }
+
+    function renderMercGems(key) {
+      const v = MERC_GEMS[key] || MERC_GEMS.endgame;
+      const gridEl = document.getElementById("merc-gems-grid");
+      const notesEl = document.getElementById("merc-gems-notes");
+      if (gridEl) {
+        gridEl.innerHTML = v.gems.map(g => `
+          <div class="subcard stack-sm">
+            <div class="row">
+              <div style="font-weight:700;"><span class="mono" style="color:var(--primary); margin-right:6px;">#${g.num}</span>${g.name}</div>
+              <span class="badge ${g.tagCls}">${g.tag}</span>
+            </div>
+            <div class="badges">
+              ${g.supports.map(sp => `<span class="small" style="padding:2px 8px; border-radius:6px; background:var(--card); border:1px solid var(--border);">${sp}</span>`).join("")}
+            </div>
+            <div class="small muted">${g.note}</div>
+          </div>
+        `).join("");
+      }
+      if (notesEl) {
+        notesEl.innerHTML = v.notes.map(n => `<div>${n}</div>`).join("");
+      }
+    }
+
+    function renderMercAsc() {
+      const el = document.getElementById("merc-asc-grid");
+      if (!el) return;
+      el.innerHTML = MERC_ASC.map(a => `
+        <div class="subcard stack-sm">
+          <div class="row">
+            <span class="badge ${a.cls}">${a.order}</span>
+            <span class="small" style="font-weight:700; color:var(--primary);">▶ ${a.choice}</span>
+          </div>
+          <div style="font-weight:700;">${a.node}</div>
+          <div class="small muted">${a.desc}</div>
+        </div>
+      `).join("");
+    }
+
+    function renderMercUniques() {
+      const el = document.getElementById("merc-uniques-grid");
+      if (!el) return;
+      el.innerHTML = MERC_UNIQUES.map(u => `
+        <div class="subcard stack-sm">
+          <div class="row">
+            <div style="font-weight:700;">${u.name}</div>
+            <span class="badge ${u.badgeCls}">${u.badge}</span>
+          </div>
+          <div class="small muted">${u.desc}</div>
+        </div>
+      `).join("");
+    }
+
+    document.querySelectorAll(".mstage-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".mstage-pill").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderMercStage(btn.dataset.mstage);
+      });
+    });
+
+    document.querySelectorAll(".mgem-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".mgem-pill").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderMercGems(btn.dataset.mgem);
+      });
+    });
+
+    const copyMercRegexBtn = document.getElementById("copy-merc-regex");
+    if (copyMercRegexBtn) {
+      copyMercRegexBtn.addEventListener("click", () => {
+        const code = document.getElementById("merc-regex-code").textContent;
+        navigator.clipboard.writeText(code).then(() => {
+          copyMercRegexBtn.textContent = "✅ 已複製！";
+          setTimeout(() => { copyMercRegexBtn.textContent = "📋 一鍵複製 Pohx Regex"; }, 1800);
+        }).catch(() => {
+          copyMercRegexBtn.textContent = "請手動全選複製";
+        });
+      });
+    }
+
+    const resetMercCheckBtn = document.getElementById("reset-merc-check");
+    if (resetMercCheckBtn) {
+      resetMercCheckBtn.addEventListener("click", () => {
+        mercCheckState = {};
+        try { localStorage.removeItem(MERC_CHECK_KEY); } catch (e) {}
+        renderMercChecklist();
+      });
+    }
+
     renderDuelistStage("late_fullscreen");
     renderDuelistTroubleshoot();
     renderDuelistGems("late");
@@ -1702,6 +2194,14 @@
     renderDuelistGear();
     renderDuelistQuests();
     renderDuelistAtlasStrat("abyss");
+
+    renderMercStage("sorc_ward");
+    renderMercChecklist();
+    renderMercSpiritTiers();
+    renderMercGems("endgame");
+    renderMercAsc();
+    renderMercUniques();
+
     switchClass(activeClass);
   </script>
 </body>
