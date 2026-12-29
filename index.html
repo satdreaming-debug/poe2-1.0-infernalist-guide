@@ -178,12 +178,12 @@
       </div>
 
       <nav id="nav-infernalist" class="tabs hidden" role="tablist">
-        <button class="btn tab-btn" data-tab="builds" aria-selected="true" role="tab">⚔️ 三大開荒流派</button>
-        <button class="btn tab-btn" data-tab="changes" aria-selected="false" role="tab">🔥 1.0 昇華重製速查</button>
-        <button class="btn tab-btn" data-tab="checklist" aria-selected="false" role="tab">✅ Act 1–6 獎勵清單</button>
-        <button class="btn tab-btn" data-tab="regex" aria-selected="false" role="tab">🔍 商人 Regex & 製作</button>
+        <button class="btn tab-btn" data-tab="builds" aria-selected="true" role="tab">💎 技能連線 (Maxroll 5階)</button>
+        <button class="btn tab-btn" data-tab="changes" aria-selected="false" role="tab">🔥 昇華 / 天賦 / 珠寶</button>
+        <button class="btn tab-btn" data-tab="regex" aria-selected="false" role="tab">🛡️ 裝備 / 符文 / Regex</button>
+        <button class="btn tab-btn" data-tab="checklist" aria-selected="false" role="tab">✅ 章節獎勵 (Maxroll)</button>
+        <button class="btn tab-btn" data-tab="endgame" aria-selected="false" role="tab">❓ 數量表 / FAQ / 日誌</button>
         <button class="btn tab-btn" data-tab="atlas" aria-selected="false" role="tab">🗺️ 輿圖 1→30 & 五大刷D圖</button>
-        <button class="btn tab-btn" data-tab="endgame" aria-selected="false" role="tab">🏰 新賽季 & 75點異界</button>
       </nav>
 
       <nav id="nav-duelist" class="tabs hidden" role="tablist">
@@ -212,46 +212,45 @@
       </nav>
     </header>
 
-    <!-- TAB 1: BUILDS -->
+    <!-- TAB 1: BUILDS (MAXROLL HELM BREAKER 5 STAGES) -->
     <section id="tab-builds" class="tab-panel stack">
-      <div class="badges">
-        <button class="btn build-pill" data-build="minion" aria-pressed="true">🏆 路線 A：純召喚軍團 (S-Tier 最穩)</button>
-        <button class="btn build-pill" data-build="demon" aria-pressed="false">😈 路線 B：無上限惡魔植物流</button>
-        <button class="btn build-pill" data-build="mana" aria-pressed="false">🔥 路線 C：烈焰契約堆魔力 (中後期轉型)</button>
+      <div class="card stack-sm">
+        <div class="row">
+          <div>
+            <h2>💎 Maxroll Helm Breaker · 召喚軍團煉獄使者 5 階段完整技能連線</h2>
+            <p class="small muted" style="margin:2px 0 0;">同步 2026-12-29 最新版：切換 5 個階段查看對應寶石次序、等級鎖定、精魂分配與操作循環！</p>
+          </div>
+          <span class="badge tag-new">Maxroll 12/29 最新版</span>
+        </div>
+        <div class="badges">
+          <button class="btn build-pill" data-build="campaign" aria-pressed="false">① 章節開荒 (Act 1–6)</button>
+          <button class="btn build-pill" data-build="early" aria-pressed="false">② 異界初期 (瓦爾守衛)</button>
+          <button class="btn build-pill" data-build="mid" aria-pressed="false">③ 中期異界 (聖潔衣+康復)</button>
+          <button class="btn build-pill" data-build="late" aria-pressed="false">④ 後期成型 (刃鞭超越者)</button>
+          <button class="btn build-pill" data-build="minmax" aria-pressed="true">⑤ 終局頂配 (疫源收割者 / 法血)</button>
+        </div>
       </div>
       <div id="build-detail"></div>
     </section>
 
-    <!-- TAB 2: 1.0 CHANGES -->
+    <!-- TAB 2: ASCENDANCY, PASSIVE TREE, JEWELS & FLASKS -->
     <section id="tab-changes" class="tab-panel hidden stack">
       <div class="card">
         <div class="row divider">
-          <h2>1.0 煉獄使者昇華改動全覽（千祈唔好照抄 0.1–0.5 舊攻略！）</h2>
-          <span class="badge tag-new">1.0 召喚與法術大贏家</span>
+          <h2>🔥 Maxroll 1.0 昇華點法與洗點順序（Helm Breaker 標準）</h2>
+          <span class="badge tag-new">3昇洗意志 → 1.8k血/3k盾洗之手</span>
         </div>
         <div class="grid-2" id="ascendancy-cards"></div>
       </div>
 
+      <div class="card stack-sm">
+        <h2 class="divider">🌳 5 階段核心天賦樹大點與洗點路線 (66 → 124 點)</h2>
+        <div id="inf-passive-list" class="stack-sm"></div>
+      </div>
+
       <div class="card">
-        <h2 class="divider">影響煉獄使者嘅 1.0 全域系統改動</h2>
-        <div class="grid-2">
-          <div class="subcard">
-            <div style="font-weight:700;">💀 全新 Undead（不死族）標籤</div>
-            <p class="muted small" style="margin:6px 0 0;">套用於殭屍、全系列骷髏、靈體與 Unearth。輔助寶石 <code>Muster</code> 改為每種不同復活不死族 +7% More 傷（地獄犬唔計入）。</p>
-          </div>
-          <div class="subcard">
-            <div style="font-weight:700;">🎯 召喚物微調重點</div>
-            <p class="muted small" style="margin:6px 0 0;"><code>Raging Spirits</code> 移去女巫精魂寶石頁；弱怪 <code>Bind Spectre</code> 精魂消耗降最多 35%；法術靈體修復 Bug 後下調、狙擊手毒氣改動，開荒轉推縱火犯 + 火靈。</p>
-          </div>
-          <div class="subcard">
-            <div style="font-weight:700;">🌳 天賦樹暴擊大砍 & 珠寶洞搬家</div>
-            <p class="muted small" style="margin:6px 0 0;">天賦樹幾乎移除所有暴擊率節點；珠寶洞改放核心天賦 (Notables) 後面且數量變多。雙手法杖最高法術等級由 +6 降至 +4。</p>
-          </div>
-          <div class="subcard">
-            <div style="font-weight:700;">🛡️ 護符翻倍 & QoL 神改動</div>
-            <p class="muted small" style="margin:6px 0 0;">護符欄位由 3 格增至 <strong>6 格</strong>；裝備品質上限升至 50%；新增<strong>死亡回放 (Death Recap)</strong>、金幣重塑寶石、CPU 效能提升 ~25%。</p>
-          </div>
-        </div>
+        <h2 class="divider">💎 珠寶 / 塗油 / 藥水 / 護符畢業配置</h2>
+        <div class="grid-2" id="inf-jewels-flasks"></div>
       </div>
     </section>
 
@@ -260,8 +259,8 @@
       <div class="card stack-sm">
         <div class="row">
           <div>
-            <h2>Act 1–6 開荒永久獎勵追蹤清單</h2>
-            <p class="small muted" style="margin:2px 0 0;">進度自動儲存於瀏覽器 localStorage。1.0 已移除 Interlude，改為 Act 5 & Act 6 奧瑞亞斯。</p>
+            <h2>✅ Act 1–6 開荒永久獎勵清單（已按 Maxroll Story Rewards 校準！）</h2>
+            <p class="small muted" style="margin:2px 0 0;">Act 2 護符充能｜Act 3 +25% 回魔｜Act 4 血水回復 + 30% 全防禦 + 三屬性刺青 (+5敏/智/力)｜Act 5 Blighted Crypt +40 精魂。</p>
           </div>
           <button id="reset-checklist" class="btn btn-sm">重置進度</button>
         </div>
@@ -271,47 +270,32 @@
           <button class="btn btn-sm filter-btn" data-filter="spirit">精魂 (Spirit)</button>
           <button class="btn btn-sm filter-btn" data-filter="skill">天賦點 (+2)</button>
           <button class="btn btn-sm filter-btn" data-filter="resist">永久抗性</button>
-          <button class="btn btn-sm filter-btn" data-filter="special">關鍵選擇 / 解鎖</button>
+          <button class="btn btn-sm filter-btn" data-filter="special">Maxroll 指定選擇</button>
         </div>
       </div>
       <div id="checklist-container" class="stack"></div>
     </section>
 
-    <!-- TAB 4: REGEX & CRAFTING -->
+    <!-- TAB 4: GEAR PROGRESSION & REGEX -->
     <section id="tab-regex" class="tab-panel hidden stack">
       <div class="card stack-sm">
-        <div>
-          <h2>🔍 開荒商人篩選字串 (Vendor Regex) — 一鍵複製</h2>
-          <p class="small muted" style="margin:2px 0 0;">每次升級返城都掃一次商人！貼落商人搜尋欄時<strong>必須連埋前後雙引號</strong>。</p>
+        <div class="row divider">
+          <div>
+            <h2>🛡️ Maxroll 全 5 階段裝備、暗金、符文鍛造與插槽配置</h2>
+            <p class="small muted" style="margin:2px 0 0;">點擊切換進度：每部位暗金目標、符文/神像/魂核插槽、7 件 Minion 標籤與法血切換規則一目了然。</p>
+          </div>
+          <span class="badge tag-rework">含 Verisium 鍛造 & Flux 調抗</span>
         </div>
-        <div id="regex-list" class="stack-sm"></div>
+        <div class="badges" id="inf-gear-pills"></div>
+        <div id="inf-gear-detail" class="stack-sm"></div>
       </div>
 
-      <div class="grid-2">
-        <div class="card">
-          <h3 class="divider">⚒️ 開荒通貨守則</h3>
-          <ul class="small">
-            <li><strong style="color:var(--success);">隨便用：</strong>蛻變石 (Transmute)、增幅石 (Augment)、點金石 (Alchemy)、低階抗性符文。</li>
-            <li><strong style="color:var(--primary);">留俾武器：</strong>富豪石 (Regal)、精華 (Sorcery/Alacrity/Seeking)、工匠石 (Artificer's Orb)。</li>
-            <li><strong style="color:var(--warning);">半留買裝：</strong>崇高石 (Exalted) 開荒直接市集買 <code>+2召喚頭</code> / <code>Enfolding Dawn</code> / <code>Bones of Ullr</code> / <code>Reverie</code> 最抵！</li>
-            <li><strong style="color:var(--error);">章節咪用：</strong>混沌石 (Chaos)、神聖石 (Divine)、剝離石 (Annul) 全部留到終局交易；機會石 (Chance) 留嚟點 <code>Shaman Mantle</code> 賭 Reverie！</li>
-          </ul>
+      <div class="card stack-sm">
+        <div>
+          <h2>🔍 召喚軍團商人 & 市集篩選字串 (Regex) — 一鍵複製</h2>
+          <p class="small muted" style="margin:2px 0 0;">每次升級返城都掃一次權杖商人！貼落商人搜尋欄時<strong>必須連埋前後雙引號</strong>。</p>
         </div>
-        <div class="card stack-sm">
-          <h3 class="divider">🩸 1.0 新賽季製作 & 避坑</h3>
-          <div class="subcard">
-            <div style="font-weight:700;">緋紅鐵 (Crimson Iron) + 重鑄台</div>
-            <p class="small muted" style="margin:4px 0 0;">自選一件裝備上<strong>一條廢詞綴</strong>換成隨機新詞綴並變成<strong>永久鎖定 (Fractured)</strong>！每件裝限用一次，最適合救起有 +等級/精魂 但夾雜垃圾詞綴嘅裝。</p>
-          </div>
-          <div class="subcard">
-            <div style="font-weight:700;">終局血瓶 (Blood Vials)</div>
-            <p class="small muted" style="margin:4px 0 0;">終局掉落，可定向將指定詞綴重鑄落特定裝備部位。</p>
-          </div>
-          <div class="subcard">
-            <div style="font-weight:700; color:var(--error);">⚠️ 藥水必避毒詞綴</div>
-            <p class="small muted" style="margin:4px 0 0;">避開 <code>Removes 15% of Life/Mana Recovered from Mana/Life when used</code>，飲血扣魔或飲魔扣血極易害死自己！</p>
-          </div>
-        </div>
+        <div id="regex-list" class="stack-sm"></div>
       </div>
     </section>
 
@@ -459,50 +443,46 @@
       </div>
     </section>
 
-    <!-- TAB 5: LEAGUE & ENDGAME -->
+    <!-- TAB 5: MAXROLL MINION COUNTS, FAQ & CHANGELOG -->
     <section id="tab-endgame" class="tab-panel hidden stack">
-      <div class="grid-2">
-        <div class="card">
-          <h2 class="divider">🏰 新賽季：Conquerors of Wraeclast</h2>
-          <ul class="small muted">
-            <li><strong style="color:var(--fg);">Act 1 起步：</strong>出清林營地即遇 <strong>Varek</strong>，救傭兵、收軍糧 (Supply Caches)，全六章有 70+ 據點與 23 場戰役，章節軍隊直接帶入終局！</li>
-            <li><strong style="color:var(--fg);">兵種克制：</strong>戰前九宮格佈陣（例：火法對準敵方人類步兵），打贏要塞王拎 Vault Key 同緋紅鐵。</li>
-            <li><strong style="color:var(--fg);">三大陣營結盟：</strong>異界揀 <strong>Karui / Ezomyte / Maraketh</strong>，全服同陣營共享全圖 <strong>100 座城堡</strong> 嘅掉落加成與狩獵場地圖！</li>
-            <li><strong style="color:var(--fg);">NPC 指揮官代刷：</strong>最多招募 <strong>3 位指揮官</strong>，派兵 + 塞 Waystones / Tablets 幫你即時掛機刷圖、開高塔視野並收戰利品！</li>
-          </ul>
+      <div class="card stack-sm">
+        <div class="row divider">
+          <h2>📊 Maxroll 官方推薦：各階段召喚物精魂分配數量表</h2>
+          <span class="badge tag-new">切忌亂招免費以外嘅骷髏戰士</span>
         </div>
-        <div class="card stack-sm">
-          <h2 class="divider">🗺️ 1.0 全新 75 點異界圖譜 (Atlas)</h2>
-          <ul class="small muted" style="margin-top:0;">
-            <li><strong style="color:var(--fg);">精簡強力 75 點滿樹：</strong>核心天賦樹徹底重做，農度大降，打完要塞 Pinnacle Boss 時大約就能點滿 75 點。</li>
-            <li><strong style="color:var(--fg);">可選難度節點：</strong>舊版強制加難度節點改為多選節點，點數來源比 75 點寬裕。</li>
-            <li><strong style="color:var(--fg);">終局王點數調整：</strong>多數聯盟終局王改為給予 3 點天賦點（原為 6 點）。</li>
-          </ul>
-          <div class="subcard tag-removed" style="border-radius:10px;">
-            <div style="font-weight:700;">⚠️ 紅字警報：6 張「死亡即永久失敗」地圖！</div>
-            <p class="small" style="margin:4px 0 0; color:var(--fg);">包括 <code>Jade Isles</code>、<code>Sealed Vault</code>、<code>Derelict Mansion</code> 等共 6 張圖，<strong>死一次即刻失敗無得再入</strong>！入圖前務必確保 75% 三抗、招齊召喚物 / 帶滿 6 格護符。</p>
-          </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>階段</th><th>輔助召喚物（疊 Muster 層數）</th><th>主力幽魂 & 精魂分配原則</th></tr></thead>
+            <tbody class="small">
+              <tr><td style="font-weight:700; white-space:nowrap;">② 異界初期</td><td class="muted">1–2 骷髏牧師 ＋ 1 風暴法師 ＋ 2 免費骷髏戰士 ＋ 貪婪蟲群 ＋ 憤怒狂靈</td><td style="color:var(--primary); font-weight:600;">5+ 瓦爾守衛（先招滿 5 隻瓦爾守衛先加風暴法師！）</td></tr>
+              <tr><td style="font-weight:700; white-space:nowrap;">③ 中期異界</td><td class="muted">1–2 骷髏牧師 ＋ 1 風暴法師 ＋ 2 免費骷髏戰士 ＋ 貪婪蟲群 ＋ 憤怒狂靈</td><td style="color:var(--primary); font-weight:600;">6+ 瓦爾守衛（加開 Convalescence 康復保命）</td></tr>
+              <tr><td style="font-weight:700; white-space:nowrap;">④ 後期 / ⑤ 頂配</td><td class="muted">1–2 骷髏牧師 ＋ 1–2 風暴法師 ＋ 2 免費骷髏戰士 ＋ 貪婪蟲群 ＋ <strong>1 骷髏巨獸 (頂配取代 Unearth)</strong> ＋ <strong>1 骷髏狙擊手 (12/29 取代狂靈)</strong></td><td style="color:var(--success); font-weight:600;">其餘全部精魂灌落「刃鞭超越者」或「疫源收割者」幽魂！</td></tr>
+            </tbody>
+          </table>
         </div>
       </div>
 
-      <div class="card">
-        <h3 class="divider">📋 剛進異界首 48 小時優先事項</h3>
-        <div class="grid-4">
-          <div class="subcard">
-            <div style="font-weight:700; color:var(--primary);">Step 1 · 撐滿抗性</div>
-            <p class="small muted" style="margin:4px 0 0;">先將火/冰/電抗推到 75%，用 Flux 調整詞綴，善用 6 格護符防冰凍與暈眩。</p>
-          </div>
-          <div class="subcard">
-            <div style="font-weight:700; color:var(--primary);">Step 2 · 換核心暗金</div>
-            <p class="small muted" style="margin:4px 0 0;">召喚換 <code>Enfolding Dawn</code> + <code>Bones of Ullr</code>；惡魔流換 <code>Reverie</code>；魔力流換 <code>Midnight Braid</code>。</p>
-          </div>
-          <div class="subcard">
-            <div style="font-weight:700; color:var(--primary);">Step 3 · 開指揮官掛圖</div>
-            <p class="small muted" style="margin:4px 0 0;">選好陣營、起兵營並盡快解鎖 NPC 指揮官，幫你自動開高塔視野搵目標。</p>
-          </div>
-          <div class="subcard">
-            <div style="font-weight:700; color:var(--primary);">Step 4 · 睇死亡回放</div>
-            <p class="small muted" style="margin:4px 0 0;">每次暴斃都睇 1.0 新版 <code>Death Recap</code>，精準補強物理、元素或混沌減傷。</p>
+      <div class="grid-2">
+        <div class="card stack-sm">
+          <h2 class="divider">❓ Maxroll 實戰 FAQ 排錯速查</h2>
+          <div class="subcard"><strong style="color:var(--error);">1. 成日死點算？</strong><p class="small muted" style="margin:4px 0 0;">確保三抗 <strong>75%</strong>、混沌抗 <strong>60%+</strong>，頭/身/手穿正確高 ES 基底；點 Altered Flesh 必帶 <code>Dousing Charm</code> 防點燃，中期即換 <code>Sacrosanctum</code> + <code>Convalescence</code>。</p></div>
+          <div class="subcard"><strong style="color:var(--primary);">2. 章節缺魔點解決？</strong><p class="small muted" style="margin:4px 0 0;"><code>Volcano</code> 鎖 ≤Lv5 插 <code>Arcane Surge</code>；詛咒插 <code>Efficiency I</code>；<code>Entangle</code> 鎖 ≤Lv9；Act 3 毒液揀 <strong>+25% 回魔</strong>。</p></div>
+          <div class="subcard"><strong style="color:var(--success);">3. 骷髏戰士 & 地獄犬開洞規則</strong><p class="small muted" style="margin:4px 0 0;"><strong>骷髏戰士</strong>洞數看權杖自帶等級（Lv20 滿 5 洞；可對未腐化未聖化權杖用 <code>Perfect Jeweller's Orb</code>）。<strong>地獄犬</strong>洞數隨角色等級開（Lv90 滿洞）。</p></div>
+          <div class="subcard"><strong style="color:var(--warning);">4. 換幽魂防坑鐵則（極重要！）</strong><p class="small muted" style="margin:4px 0 0;">轉幽魂時去 NPC 用 <strong>「祛魔/分解 Disenchant」</strong> 拎返同等級同洞數乾淨寶石 — <strong>千祈唔好「Reshape」</strong>！</p></div>
+        </div>
+
+        <div class="card stack-sm">
+          <h2 class="divider">📝 Helm Breaker 12/22–12/29 最新更新日誌</h2>
+          <ul class="small muted" style="margin:0;">
+            <li><strong style="color:var(--fg);">12/29：</strong>頂配將 <code>Raging Spirits</code> 換成 <strong>1 隻 <code>Skeletal Sniper</code></strong> 推高 <code>Muster</code> 層數。</li>
+            <li><strong style="color:var(--fg);">12/28：</strong>章節魔導士以 <strong>Lv 3 <code>Living Bomb</code></strong> 取代 Bonestorm；後期 <code>Triskelion Cascade</code> 鎖定 <strong>Lv 14 / 15 / 16</strong>。</li>
+            <li><strong style="color:var(--fg);">12/27：</strong>後期改用 Act 3 黑闇密室 <strong><code>Bladelash Transcendent</code></strong>，權杖加插 <code>Warding Rune of Bodyguards</code> 配 <code>Triskelion Cascade</code> 自動猛攻；頂配續用 <strong><code>Plague Harvester</code></strong>。</li>
+            <li><strong style="color:var(--fg);">12/24：</strong>頂配盛怒來源改為權杖後綴 <strong><code>Bloodvial of Komaki</code></strong> + 頭塗 <code>Blood of Rage</code> + 血水 <code>Blood of the Warrior</code>。</li>
+            <li><strong style="color:var(--fg);">12/23：</strong><code>Ravenous Swarm</code> 改用 <code>Heft</code> + <code>Overabundance I</code>（避免 Heavy Swing 減慢 10% 破甲）。</li>
+          </ul>
+          <div class="subcard tag-removed" style="border-radius:10px;">
+            <div style="font-weight:700;">⚠️ 1.0 異界紅字警報：6 張「死亡即永久失敗」地圖</div>
+            <p class="small" style="margin:4px 0 0; color:var(--fg);"><code>Jade Isles</code>、<code>Sealed Vault</code>、<code>Derelict Mansion</code> 等 6 張圖死一次即失敗！入圖前必保 75% 三抗、帶齊護符同開好康復。</p>
           </div>
         </div>
       </div>
@@ -1131,151 +1111,377 @@
   </div>
 
   <script>
+
+    // ---- MAXROLL HELM BREAKER (2026-12-29) INFERNALIST DATA ----
     const ASCENDANCY_CHANGES = [
-      { name: "Loyal Pack (忠誠犬群)", badge: "NEW", cls: "tag-new", desc: "前置：Loyal Hellhound。額外召喚 2 隻地獄犬（合共 3 隻地獄犬！），配合新自爆指令橫掃開荒。" },
-      { name: "Vassal of K'Tash (惡魔魔導士)", badge: "NEW", cls: "tag-new", desc: "召喚會自動復活嘅 Demon Magus，自動施放插槽內法術（如 Thunderstorm 自動淋濕植物、Flame Wall 或感電法術）。" },
-      { name: "Infernal Covenant (煉獄契約)", badge: "NEW", cls: "tag-new", desc: "三選一區域光環：Beidat (耗魔+法傷)、Ghorr (耗血+DoT+脹蠅)、K'Tash (耗ES+召喚More傷+友軍擊殺疊靈魂)。" },
-      { name: "Pyromantic Pact (烈焰契約)", badge: "REWORK", cls: "tag-rework", desc: "改為主動技 + 5% 額外火傷。非引導法術依魔力消耗並附加巨額火傷，高魔力 (>65%) 時消耗與額外火傷雙倍！" },
-      { name: "Loyal Hellhound (忠誠地獄犬)", badge: "REWORK", cls: "tag-rework", desc: "唔再算 Companion（復活時間維持 7.5 秒而非 15 秒！），新增主動指令技：衝鋒目標並火焰自爆。" },
-      { name: "Altered Flesh (異化肉體)", badge: "CHANGED", cls: "tag-rework", desc: "改為 15% 承受物理傷害轉為火焰傷害（原 20% 轉混沌），開荒堆火抗收益更直接。" },
-      { name: "Beidat's Gaze / Hand / Will", badge: "NERF", cls: "tag-nerf", desc: "保留最大生命由 25% 增至 33%！開荒前期點兩個會扣 66% 血，未轉高 ES 前切忌盲目搶點。" },
-      { name: "Bringer of Flame / Grinning Immolation / Seething Body", badge: "REMOVED", cls: "tag-removed", desc: "以上三個舊版核心天賦已於 1.0 徹底移除，舊版暴擊自點燃 / 全傷點燃攻略全部失效。" }
+      {
+        name: "1st 昇華：Vassal of K'Tash（惡魔魔導士 · Demon Magus）",
+        badge: "第 1 昇（Act 2）",
+        cls: "tag-new",
+        desc: "過路點：Minion Damage。召喚會自動復活嘅 Demon Magus，自動施放插槽內法術：章節放 Entangle(≤Lv9) + Thunderstorm + Lv3 Living Bomb；異界轉 Lv3 Living Bomb + Lv12 Detonate Dead + Spell Cascade 自動召狂靈；後期轉 Lv14–16 Triskelion Cascade 配權杖 Warding Rune 自動上猛攻！"
+      },
+      {
+        name: "2nd 昇華：Loyal Hellhound（忠誠地獄犬）",
+        badge: "第 2 昇（Act 3）",
+        cls: "tag-rework",
+        desc: "過路點：Minion Life。前期極強坦傷＋輔助輸出，1.0 唔再算 Companion（復活時間 7.5 秒）。⚠️ 第 3 昇試煉完畢時會先洗走佢改點 Beidat's Will，第 4 昇再點返，直到血量 ~1.8k + 護盾 ~3k 時最終洗成 Beidat's Hand！"
+      },
+      {
+        name: "3rd 昇華：Altered Flesh（異化血肉）＋ 同步洗出 Beidat's Will",
+        badge: "第 3 昇 + 洗點",
+        cls: "tag-nerf",
+        desc: "過路點：Life。15% 物傷、20% 冰/電傷轉由火抗承受（堆滿火抗與高混沌抗極硬！）。⚠️ 必帶「Dousing Charm (免疫點燃護符)」，因為所有元素傷依家都可能點燃你！同時將 Loyal Hellhound 洗成 Beidat's Will（保留 33% 血換海量最大精魂招更多幽魂）。"
+      },
+      {
+        name: "4th 昇華：先點回 Loyal Hellhound → 達標轉 Beidat's Hand",
+        badge: "第 4 昇 → 終局洗點",
+        cls: "tag-set3",
+        desc: "完成第 4 昇（異界初期）先點回 Loyal Hellhound（4昇組合：Vassal + Altered Flesh + Beidat's Will + Hellhound）。當機體達約 1,800 生命＋3,000 能量護盾時，將 Loyal Hellhound 洗成 Beidat's Hand（再保留 33% 生命換巨量最大能量護盾）！"
+      },
+      {
+        name: "🛡️ 終局防禦與屬性核心（ES + 充能 + 格擋）",
+        badge: "核心防禦",
+        cls: "tag-new",
+        desc: "防禦三支柱：高能量護盾 (ES) ＋ ES 充能速率/提前啟動（中後期配 Convalescence 捱打照充！）＋ 50% 格擋（Prism Guardian 插 Ox Idol）。元素三抗必滿 75%、混沌抗 60%+；用 Blazing / Chilling / Crackling / Void Flux 靈活轉抗。"
+      },
+      {
+        name: "💎 關鍵塗油 (Instill) 與 7 標籤珠寶門檻",
+        badge: "珠寶 & 塗油",
+        cls: "tag-rework",
+        desc: "項鍊塗油：異界初期 Essence Infusion → 中/後/頂配轉 Warlord Leader；頂配頭盔用 Raven-Touched Shard 塗 Blood of Rage。後期插 Pale Sovereign's Demand (Greater Leadership) 必湊齊 7 件帶 Minion 標籤裝備（權杖、頭、項鍊、雙戒、腰帶、Corvus Mantle；若用法血則配 +1 召喚 Sacred Focus）！"
+      }
+    ];
+
+    const INF_PASSIVE_STAGES = [
+      {
+        stage: "① 章節開荒 (66 → 97 點)",
+        badge: "Campaign",
+        cls: "tag-new",
+        notables: "Raw Destruction → Power of the Dead → Emboldening Lead (放火山/掘墓加召喚傷) → Open Mind (魔力) → Chronomancy → [1昇 Vassal] → Relentless Fallen → Armed Force → Necrotised Flesh → Lord of Horrors (精魂保留) → [2昇 Hellhound] → Right Hand of Darkness (範圍+凋零) → Restless Dead → Growing Swarm → Crystalline Flesh → 後段洗點補 Profane Commander (存在範圍+精魂) / Silent Guardian / Bringer of Order / Enhanced Barrier / Pure Energy / Dampening Shield / Melding / [3昇 Altered Flesh] / Insightfulness。"
+      },
+      {
+        stage: "② 異界初期 Early (113 點)",
+        badge: "Lv.55–79",
+        cls: "tag-rework",
+        notables: "承接章節 94 點 → Respec 2 點 → Insightfulness → 第 1 顆珠寶洞 → Entropic Incarnation (8點) → Vile Mending (3點) → Energy Shield → 大洗點 (21點轉高 ES 與護盾回復路線，並納入 Heavy Buffer / 藍寶石 ES+召喚傷珠寶) → [4昇 Loyal Hellhound] → Hallowed。"
+      },
+      {
+        stage: "③ 中期異界 Mid (122 點)",
+        badge: "Lv.80–84",
+        cls: "tag-rework",
+        notables: "洗走章節過渡與部分持續時間點數，全力拉高最大 ES、ES 充能與召喚傷。血量達 ~1.8k + 護盾 ~3k 時洗掉 Loyal Hellhound 轉 [Beidat's Hand] → 補 Dependable Ward (3點) + Energy Shield + Restless Dead。"
+      },
+      {
+        stage: "④ 後期刃鞭 Late (123 點)",
+        badge: "Lv.85–94",
+        cls: "tag-set3",
+        notables: "37 步洗 20 點 + 40 步洗 14 點精簡路徑，開出 3 顆藍寶石珠寶洞 + Pale Sovereign's Demand (Greater Leadership)。補滿 Minion Damage & Duration、Hallowed、Dependable Ward、Crystalline Flesh。"
+      },
+      {
+        stage: "⑤ 終局頂配 Min-Max (124 點)",
+        badge: "Lv.90–95+",
+        cls: "tag-removed",
+        notables: "加入 Stun & Ailment Threshold from ES、Illuminated Crown，開洞塞 Voices (2 Sinister 洞；或 Against the Darkness +8 精魂/大點放 Relentless Fallen 旁) + Prism of Belief (+2–3 幽魂等級) + Pale Sovereign's Demand (Greater + Moderate Leadership/Horde)。⭐ 3 洞 Prism Guardian 插 Legacy of Aegis Aurora 後，可洗出 Core of the Guardian 省 2 點且唔再扣 20% 最大 ES！"
+      }
+    ];
+
+    const INF_JEWELS_FLASKS = [
+      { title: "💎 稀有藍寶石珠寶 (Sapphire) 詞綴優先", badge: "全階段通用", cls: "tag-new", text: "#% 最大能量護盾 (ES) ＞ 召喚物造成 #% 更多/增加傷害 ＞ 召喚物全元素抗性 +#% ＞ 召喚物攻速/施法速 #% ＞ 存在範圍 (Presence AoE) #% ＞ 提前啟動護盾充能。" },
+      { title: "👑 終局三傳奇珠寶", badge: "Late / Min-Max", cls: "tag-set3", text: "① Pale Sovereign's Demand（核心必帶 Greater Leadership Affinity；頂配再追 Moderate Leadership 或 Horde，需 7 件帶 Minion 標籤裝備）；② Prism of Belief（+2～3 所有 Spectre 幽魂技能等級）；③ Voices（2 Sinister 洞）或 Against the Darkness（每大點 +8 精魂，插喺 Relentless Fallen 附近）。" },
+      { title: "🧪 藥水演進（⚠️ 滿怒禁按血水！）", badge: "Flasks", cls: "tag-rework", text: "章節/初期：回血速率血水 + 回復量魔水（帶 0.25 充能/秒）。後期魔水轉 Lavianga's Spirits（常駐免按）。頂配血水轉 Blood of the Warrior（被打得 5 盛怒＋不掉怒，觸發權杖 Komaki 幫盟友回怒）— ⚠️ 千祈唔好滿怒時按，否則唔觸發 Komaki！" },
+      { title: "🧿 護符配置 (Charms)", badge: "必帶防點燃", cls: "tag-removed", text: "開荒：解流血 (Staunching) + 解冰凍 (Thawing) + 解中毒 (Antidote)。點咗 Altered Flesh 後必帶 Dousing Charm（免疫點燃！）。中期起升級雙傳奇護符：Sanguis Heroum（開奉獻地面）＋ Nascent Hope（觸發即時護盾充能）＋ Dousing Charm。" }
     ];
 
     const BUILDS = {
-      minion: {
-        title: "路線 A：純召喚軍團流 (Minion Army Infernalist)",
-        badge: "S-Tier · 開荒最穩最推薦",
+      campaign: {
+        title: "① 章節開荒全流程 (Campaign · Act 1–6)",
+        badge: "Maxroll Step 1–6 · 零暗金開荒",
         badgeCls: "tag-new",
-        summary: "靠骷髏縱火犯 + 怒炎之靈 + 3 隻地獄犬 + 惡魔魔導士組成大軍。零暗金要求、SSF 友好，走位安全，最適合邊開荒邊體驗 Act 5–6 新劇情同賽季攻城戰！",
+        summary: "由 Lv.1 火山 (Volcano≤Lv5)＋骷髏縱火犯＋憤怒狂靈開局；Act 2 一昇惡魔魔導士插纏繞(≤Lv9)+雷暴、補貪婪蟲群；Act 3 尾 Utzaal 轉捉「32 精魂炸彈手瓦爾守衛」並改上脆弱詛咒；Act 5–6 補 1–2 隻骷髏牧師疊滿召集 (Muster)！",
         ascendancy: [
-          "1st (Act 2)：Loyal Hellhound（忠誠地獄犬：坦傷、自動點燃 + 主動自爆指令）",
-          "2nd (Act 3)：Vassal of K'Tash（惡魔魔導士自動放火牆/感電）或 Loyal Pack（直接 3 隻地獄犬！）",
-          "3rd：補齊上述另一個節點，或點 Infernal Covenant → Covenant of K'Tash",
-          "4th (終局)：Covenant of K'Tash（召喚 More 傷 + 疊靈魂）或 Altered Flesh（15% 物轉火）"
+          "Act 2 (1昇)：Vassal of K'Tash → 惡魔魔導士插 Entangle (最高升到 Lv 9) + Thunderstorm",
+          "Act 3 Lv36：惡魔魔導士補入 Lv 3 Living Bomb（保持低等省魔！）",
+          "Act 3 (2昇)：Loyal Hellhound（忠誠地獄犬坦傷輸出）",
+          "Act 3 尾 Utzaal：轉捉「炸彈手瓦爾守衛 (32 精魂)」，並將 Frost Bomb 換成 Vulnerability；捉怪時勿放 Unearth 免吃屍體！"
         ],
         rotation: {
-          clear: "行路 → 放 Volcano / Flame Wall 觸發 10 隻 Raging Spirits → 對屍體放 Unearth → 召喚軍團自動清場",
-          boss: "Elemental Weakness (詛咒) → Frost Bomb (曝曬) → Pain Offering (獻祭骷髏戰士) → 連放 Volcano/Flame Wall → 指令地獄犬自爆"
+          clear: "Act 1–2：Volcano 連放召 10 狂靈 → Frost Bomb (曝曬) → Unearth 吃屍召骨軍（Act 1 Step 1 冇狂靈前加放 Contagion，有狂靈即拆）。",
+          boss: "Act 3–6：Volcano (維持 10 隻狂靈) → Pain Offering (獻祭骷髏戰士) → Vulnerability (脆弱詛咒) → Unearth → 繼續補 Volcano。"
         },
+        subNote: "📌 寶石等級與工匠石鐵則：① Volcano 最高升到 Lv 5；② Entangle 最高升到 Lv 9；③ Living Bomb 鎖 Lv 3；④ 第 1 粒低階工匠石俾 Raging Spirits，第 2 粒俾 Skeletal Arsonist；⑤ 無法啟用 Ravenous Swarm 時，喺背包右鍵權杖上方「I」鎖定雙武器組！",
         gems: [
-          { skill: "骷髏縱火犯 (Skeletal Arsonist)", links: "Multishot I → Elemental Armament I → Rapid Attacks I / Feeding Frenzy", note: "主力輸出；第 2 粒工匠石開孔；1.0 狙擊手毒氣改動後最穩選擇" },
-          { skill: "怒炎之靈 (Raging Spirits)", links: "Fire Attunement → Last Gasp → Elemental Armament I", note: "Act 1 迷霧之王拎精魂必切（記得右鍵啟用！）；第 1 粒工匠石開孔" },
-          { skill: "骷髏戰士 (Skeletal Warrior)", links: "Meat Shield I → Sacrificial Lamb I → Last Gasp", note: "負責坦傷 + 俾 Pain Offering 獻祭，保護縱火犯" },
-          { skill: "骷髏牧師 (Cleric) & 風暴法師 (Storm Mage)", links: "Cleric: Meat Shield / Minion Life | Storm Mage: Shock + Overcharge", note: "補血 + 上感電 + 幫 Muster 疊不同種類不死族 (+7% More/種)" },
-          { skill: "火山 (Volcano) / 烈焰之牆 (Flame Wall)", links: "Volcano: Overabundance I | Flame Wall: Rapid Casting I + Fortress I", note: "觸發怒炎之靈 + 點燃敵人" },
-          { skill: "輔助 Debuff 與指令", links: "Pain Offering + Prolonged Duration | Elemental Weakness + Heightened Curse | Frost Bomb + Potent Exposure | Hellhound + Loyalty", note: "地獄犬插 Loyalty 俾自己長駐 10% 減傷" }
+          { skill: "Act 1 Step 1 (Lv.1+)", links: "Volcano: Overabundance I, Fire Attunement | Skeletal Arsonist: Multishot I, Last Gasp | Contagion: Unleash | Skeletal Warrior: Last Gasp | Unearth | Frost Bomb", note: "裝備 Rattling Sceptre 後先多招 1 隻骷髏戰士；有 Lv3 縱火犯後減返戰士招 2 隻縱火犯" },
+          { skill: "Act 1 Step 2 (Lv.10+)", links: "Raging Spirits: Last Gasp, Rapid Attacks I | Volcano: Overabundance I, Arcane Surge | Arsonist: Multishot I, Last Gasp | Warrior: Last Gasp, Fire Attunement", note: "打完 Freythorn 迷霧之王拎 Lv4 精魂切 Raging Spirits（記得右鍵啟用！），拆除 Contagion" },
+          { skill: "Act 2 新輔助 (Lv.15+)", links: "Raging Spirits: Last Gasp, Minion Splash I, Elemental Armament II | Arsonist: Multishot II, Last Gasp, Elemental Armament II | Demon Magus: Entangle(≤Lv9), Thunderstorm | Ravenous Swarm: Brutality II, Overabundance I | Frost Bomb: Potent Exposure | Unearth: Brutality II", note: "失落之城 Golden Tomb 支線拎高等精魂升級狂靈；第 1 粒低階工匠石敲狂靈" },
+          { skill: "Act 3 新輔助 (Lv.30+)", links: "Demon Magus: Entangle(≤Lv9), Thunderstorm, Living Bomb(Lv3) | Pain Offering: Meat Shield II, Elemental Army | Infernal Hound: Last Gasp, Feeding Frenzy I, Rapid Attacks I | Warrior: Sacrificial Lamb I, Last Gasp, Essence Harvest | Raging Spirits: Last Gasp, Minion Splash I, Feeding Frenzy I | Arsonist: Multishot II, Feeding Frenzy I, Last Gasp | Ravenous Swarm: Brutality II, Overabundance I, Rapid Attacks I | Volcano: Overabundance I, Arcane Surge, Rapid Casting I", note: "拆掉 Frost Bomb 換入 Pain Offering；第 2 粒低階工匠石敲縱火犯；Lv36 塞 Lv3 活體炸彈入魔導士" },
+          { skill: "Act 4 轉瓦爾守衛 (Lv.40+)", links: "Spectre: Vaal Guard (32精魂炸彈手): Feeding Frenzy I, Multishot II, Brutality II, Muster | Vulnerability: Efficiency I, Cursed Ground | Pain Offering: Meat Shield II, Elemental Army, Danse Macabre | Unearth: Feeding Frenzy II, Brutality II | Volcano: Arcane Surge, Rapid Casting I, Mobility | Raging Spirits: Last Gasp, Feeding Frenzy II, Minion Splash I | Hound: Last Gasp, Feeding Frenzy I, Rapid Attacks II | Ravenous Swarm: Brutality II, Rapid Attacks II, Overabundance I", note: "Utzaal 捉投擲炸彈嘅 32 精魂瓦爾守衛（有近戰/遠程/炸彈手三種同名怪！）；電腦太卡可續用縱火犯" },
+          { skill: "Act 5–6 完章 (Lv.40+)", links: "Skeletal Cleric (新補 1–2 隻): Last Gasp, Rapid Casting II, Meat Shield II | Unearth: Feeding Frenzy II, Muster, Rage III, Brutality II | Raging Spirits: Last Gasp, Feeding Frenzy II, Minion Splash II, Muster | Ravenous Swarm: Rage III, Rapid Attacks II, Brutality II, Overabundance I | Hound: Last Gasp, Feeding Frenzy I, Rage III, Rapid Attacks II | Vaal Guard: Feeding Frenzy I, Multishot II, Brutality II, Muster", note: "牧師幫全隊補血兼多疊 1 層 Muster (+7% More/種不死復甦召喚物)！" }
         ],
         gearTips: [
-          "頭盔、權杖、項鍊優先搵：+# Level of all Minion Skills（+召喚等級係最大單項增傷！）",
-          "胸甲、項鍊、權杖搵：+# Spirit / % Increased Spirit，招越多縱火犯越痛",
-          "開荒平價暗金目標：Enfolding Dawn（海量精魂胸甲）、Bones of Ullr（減召喚精魂消耗鞋）",
-          "Act 3 Utzaal 可選抓 50 精魂投彈版 Vaal Guard 靈體，或等 Act 5 實測新靈體"
+          "武器/頭/項鍊第一優先：+# Level of all Minion Skills（任意帶 +召喚等級權杖都贏白板 Rattling Sceptre；若無 +等級先搵高點傷權杖）。",
+          "若權杖帶冰/電盟友點傷，Fire Attunement 收益變低，換 Rapid Attacks I 或 Elemental Armament I。",
+          "鞋必搵移速；裝補生命、三抗與 1–2 件敏捷；每 10–15 級換新藥水；低階抗性符文 (Lesser Desert Rune 等) 隨時補抗。",
+          "開荒市集平價暗金神裝：Enfolding Dawn (+100 精魂衣，Lv36 可用 Soul Mantle 過渡但符文鍛造 Enfolding Dawn 最佳)、Bones of Ullr (減不死保留鞋)、Bonemeld (+2 召喚鍊)；小號練等可帶 +2 召喚 Trenchtimbre + Rune of the Blossom。"
         ]
       },
-      demon: {
-        title: "路線 B：無上限惡魔形態植物流 (Uncapped Demon Form + Plants)",
-        badge: "A+/S-Tier · 高機動高上限",
+      early: {
+        title: "② 異界初期 (Early Mapping · Lv.55–79 瓦爾守衛)",
+        badge: "5+ 瓦爾守衛 · 魔導士全自動召狂靈",
         badgeCls: "tag-rework",
-        summary: "變身惡魔形態享受超遠超快閃避位移！章節靠 Entangle + Thunderstorm 兩鍵清圖、Bonestorm 單體秒王；終局配平價暗金胸甲 Reverie 疊到 200–250+ 層惡魔火焰（600%+ More 法傷）！",
+        summary: "正式進入異界圖譜！徹底解放 Volcano：改由惡魔魔導士 (Demon Magus) 塞「Lv 3 Living Bomb + Lv 12 Detonate Dead + Spell Cascade」全自動幫你召憤怒狂靈！先湊滿 5 隻瓦爾守衛，再加 1 隻骷髏風暴法師疊 Muster 兼掛感電。",
         ascendancy: [
-          "1st (Act 2)：Demonic Possession（解鎖惡魔形態 Demon Form，機動與傷害起飛）",
-          "2nd (Act 3)：Vassal of K'Tash（惡魔魔導士插 Thunderstorm + Vulnerability，自動幫植物淋雨 + 破甲！）",
-          "3rd / 4th (入手 Reverie 胸甲後)：Mastered Darkness（無上限疊層！）+ Altered Flesh"
+          "3 昇試煉：點 Altered Flesh（必帶 Dousing Charm 防點燃！）並將 Loyal Hellhound 洗成 Beidat's Will 搶大量精魂",
+          "4 昇試煉：把 Loyal Hellhound 點回來（Early Mapping 完整 8 點：Vassal + Altered Flesh + Beidat's Will + Loyal Hellhound）"
         ],
         rotation: {
-          clear: "Act 1 用 Entangle + Contagion + Unearth → Act 2 變惡魔後按 Entangle（魔導士自動放 Thunderstorm）+ 惡魔閃避跑圖",
-          boss: "放 Vulnerability 破甲 → 按住 Bonestorm (骨風暴) 單體連發秒殺！"
+          clear: "行路清圖交俾 5+ 瓦爾守衛 + 蟲群 + 魔導士自動招狂靈，對屍體補放 Unearth 召喚骨軍即可！",
+          boss: "① Pain Offering (獻祭免費骷髏戰士) → ② Vulnerability (脆弱詛咒地面) → 循環 Unearth。"
         },
+        subNote: "📊 推薦召喚物數量（Maxroll FAQ）：1–2 骷髏牧師 ＋ 1 骷髏風暴法師（先湊滿 5 隻瓦爾守衛再加！）＋ 2 免費骷髏戰士（權杖自帶，唔好額外招）＋ 貪婪蟲群 ＋ 憤怒狂靈 ＋ 5+ 瓦爾守衛幽魂。",
         gems: [
-          { skill: "纏繞 (Entangle)", links: "Upheaval I → Unleash II → Accelerated Growth", note: "主力清圖植物技；千祈唔好插 Brutality I（會砍走武器額外元素傷！）" },
-          { skill: "雷暴 (Thunderstorm)", links: "Magnified Area I → Prolonged Duration I", note: "淋濕 Entangle 大幅增傷；第 2 昇華後直接插落 Demon Magus 自動施放！" },
-          { skill: "骨風暴 (Bonestorm)", links: "Rapid Casting / 物理法術增傷輔助", note: "Lv 14 解鎖，單體打王主力輸出" },
-          { skill: "Act 1 過渡組 (Lv 1–13)", links: "Chaos Bolt + Zenith I | Contagion | Unearth | Bone Cage", note: "Act 1 開荒最順組合，Lv 14 後逐步轉植物 + 骨風暴" }
+          { skill: "Spectre: Vaal Guard (主力)", links: "Muster → Multishot II → Feeding Frenzy II → Brutality II → Heft", note: "優先用精魂招到 5 隻以上，才加風暴法師" },
+          { skill: "Demon Magus (全自動引擎)", links: "Detonate Dead (Lv 12) → Living Bomb (Lv 3) → Loyalty → Spell Cascade", note: "低等級省魔，配 Spell Cascade 每次保證自動召 2 隻狂靈！" },
+          { skill: "Raging Spirits (憤怒狂靈)", links: "Last Gasp → Feeding Frenzy II → Muster → Minion Splash II → Rage III", note: "由魔導士全自動觸發，唔使再手按 Volcano" },
+          { skill: "Ravenous Swarm (貪婪蟲群)", links: "Rage III → Brutality II → Rapid Attacks II → Armour Demolisher II → Overabundance I", note: "高頻破甲＋中毒＋主力清場幫手" },
+          { skill: "Skeletal Storm Mage (1隻)", links: "Feeding Frenzy I → Muster → Shock → Lightning Attunement", note: "幫全軍上感電增傷＋多疊 1 層 Muster" },
+          { skill: "Skeletal Warrior (權杖免費2隻)", links: "Sacrificial Lamb I → Last Gasp → Essence Harvest → Deathmarch", note: "專供 Pain Offering 獻祭與觸發精髓收割" },
+          { skill: "Skeletal Cleric (1–2隻)", links: "Rapid Casting II → Last Gasp → Essence Harvest → Meat Shield II", note: "補血復活隊友＋疊 Muster" },
+          { skill: "Pain Offering / Vulnerability", links: "Pain Offering: Danse Macabre, Meat Shield II, Efficiency II, Elemental Army | Vulnerability: Cursed Ground, Efficiency II, Prolonged Duration II, Ritualistic Curse", note: "打金怪與王必開雙增傷" },
+          { skill: "Unearth / Infernal Hound", links: "Unearth: Muster, Feeding Frenzy II, Minion Splash II, Brutality II | Hound: Last Gasp, Feeding Frenzy I, Rage III, Brutality II", note: "循環放 Unearth 補傷害兼肉盾" }
         ],
         gearTips: [
-          "武器 (Staff 或 Wand+Focus) 絕對核心：+# Level of all Spell / Physical Spell Skills > 法術/物理傷 > 額外元素傷 > 施法速",
-          "章節防具走「護甲 (Armour) + 生命回復 (Life Regen)」，確保惡魔形態燒血撐得住",
-          "終局核心裝：Reverie 暗金胸甲（儲 Orb of Chance 點白色 Shaman Mantle 或市集平買）",
-          "腰帶選高 Roll 稀有 Rawhide Belt（藥水生命回復 + 回復速率），撐到比 Shavronne's Satchel 多 50%+ 惡魔層數！"
+          "先衝滿 75% 元素抗與屬性需求；優先升級高 ES＋+2 召喚頭盔！",
+          "必備暗金三件：符文鍛造 Enfolding Dawn ＋ +2 召喚 Bonemeld（塗油 Essence Infusion）＋ Bones of Ullr（優先高保留效率，喺 Verisium Anvil 符文鍛造 +5% 額外移速）。",
+          "插槽符文/魂核：權杖插 Primate Idol；頭盔插 Idol of Ralakesh（第 2 洞插 Greater Iron Rune）；元素滿抗後改插 Greater Iron Rune (最大 ES) 與 Soul Core of Tacati (混沌抗)。",
+          "善用 Blazing / Chilling / Crackling / Void Flux 互相轉換元素抗詞綴，省錢快速滿抗！"
         ]
       },
-      mana: {
-        title: "路線 C：烈焰契約堆魔力流 (Pyromantic Pact Mana Stacker)",
-        badge: "1.0 新版本黑馬 · 建議中後期轉型",
-        badgeCls: "tag-nerf",
-        summary: "食正 1.0 Pyromantic Pact 徹底重製紅利：魔力高於 65% (High Mana) 時附加雙倍火焰傷害！搭配植物技 + Wildsurge Incantation（植物魔耗減半）解決極高魔耗。",
+      mid: {
+        title: "③ 中期異界 (Mid · Lv.80–84 聖潔衣＋康復護盾)",
+        badge: "6+ 瓦爾守衛 · 生存質變期",
+        badgeCls: "tag-rework",
+        summary: "生存與傷害雙重質變！身甲換成 Sacrosanctum (Corvus Mantle) 兼配 Prism Guardian 盾，精魂技能加入 Convalescence (康復) 捱打照強制充能護盾！血量達 ~1.8k + 護盾 ~3k 時將地獄犬洗成 Beidat's Hand！",
         ascendancy: [
-          "1st (Act 2)：先點 Vassal of K'Tash（惡魔魔導士自動放 Thunderstorm，前期千祈咪急住點烈焰契約！）",
-          "2nd / 3rd (有魔力裝後)：Pyromantic Pact（核心引擎，高魔力雙倍額外火傷）",
-          "4th (終局)：Infernal Covenant → Covenant of Beidat（區域法傷 More + 擊殺回魔）"
+          "當機體達約 1,800 生命 ＋ 3,000 能量護盾時：將 Loyal Hellhound 洗成 Beidat's Hand！",
+          "中期/後期常駐 4 昇：Vassal of K'Tash ＋ Altered Flesh ＋ Beidat's Will ＋ Beidat's Hand"
         ],
         rotation: {
-          clear: "行路狂放 Entangle，交俾惡魔魔導士自動放 Thunderstorm 觸發全屏紫花爆炸",
-          boss: "補上 Thrashing Vines + Sigil of Power，靠 Mana Remnants 維持魔力 >65% 觸發雙倍火傷"
+          clear: "行路全自動清圖，對屍體放 Unearth；ES 跌低即按 Convalescence 強制無間斷充能護盾！",
+          boss: "① Pain Offering → ② Vulnerability → ③ Convalescence (保命) → 循環 Unearth。"
         },
+        subNote: "📊 推薦召喚物數量（Maxroll FAQ）：1–2 骷髏牧師 ＋ 1 骷髏風暴法師 ＋ 2 免費骷髏戰士 ＋ 貪婪蟲群 ＋ 憤怒狂靈 ＋ 6+ 瓦爾守衛幽魂。",
         gems: [
-          { skill: "纏繞 (Entangle)", links: "Upheaval I → Unleash II → Accelerated Growth II", note: "配合 Wildsurge Incantation 減少 50% 植物魔耗" },
-          { skill: "雷暴 (Thunderstorm)", links: "Magnified Area I → Prolonged Duration I", note: "插落 Demon Magus 自動施放兼可試配感電輔助" },
-          { skill: "魔力殘骸 (Mana Remnants)", links: "長駐精魂技能", note: "維持 High Mana (>65%) 嘅核心續航引擎" },
-          { skill: "前期過渡 (Act 1–4)", links: "Essence Drain + Swift Affliction + Zenith | Contagion + Unleash", note: "開局靠 ED/Contagion 順推至拎到 Thunderstorm & Entangle" }
+          { skill: "Spectre: Vaal Guard (主力 6+)", links: "Muster → Multishot II → Feeding Frenzy II → Brutality II → Heft", note: "維持 6 連瓦爾守衛橫掃紅圖" },
+          { skill: "Convalescence (新加入 · 保命神技)", links: "Second Wind III → Cooldown Recovery II → Prolonged Duration II → Rapid Casting II", note: "捱打時照樣即刻啟動 ES 充能且不被中斷！" },
+          { skill: "Raging Spirits (升級族裔輔助)", links: "Muster → Feeding Frenzy II → Tecrod's Revenge → Minion Splash II → Rage III", note: "改插 Tecrod's Revenge 爆發大升" },
+          { skill: "Demon Magus (升級羅米拉)", links: "Living Bomb (Lv 3) → Detonate Dead (Lv 12) → Romira's Requital → Spell Cascade → Magnified Area II", note: "以 Romira's Requital 取代 Loyalty！" },
+          { skill: "Ravenous Swarm (升級熔煉)", links: "Rage III → Brutality II → Rapid Attacks II → Uruk's Smelting → Overabundance I", note: "以 Uruk's Smelting 取代 Armour Demolisher II，永久放大目標承受物傷！" },
+          { skill: "Skeletal Storm Mage (1隻)", links: "Feeding Frenzy I → Muster → Shock → Lightning Attunement → Elemental Penetration", note: "5 連補元素穿透提升感電穩定度" },
+          { skill: "Pain Offering / Vulnerability", links: "Pain Offering: Danse Macabre, Efficiency II, Meat Shield II, Elemental Army, Prolonged Duration II | Vulnerability: Prolonged Duration II, Cursed Ground, Efficiency II, Ritualistic Curse", note: "全面拉長持續時間減少按鍵頻率" },
+          { skill: "Unearth / Cleric / Warrior", links: "Unearth: Muster, Feeding Frenzy II, Rage III, Efficiency II | Cleric: Rapid Casting II, Last Gasp, Essence Harvest, Meat Shield II | Warrior: Last Gasp, Sacrificial Lamb I, Essence Harvest, Deathmarch", note: "維持多兵種滿層 Muster" }
         ],
         gearTips: [
-          "Act 3 毒液任務 (Servi) 永久三選一務必揀：+25% 魔力回復率！Act 4 Eye of Hinekora 必拎 +5% 最大魔力",
-          "進異界轉型平價起手裝：Midnight Braid 腰帶 + 高魔力 / 高 ES / 高施法速稀有裝",
-          "武器優先：+# 法術等級 > % 法術傷 > 施法速度 > 最大魔力",
-          "注意：SSF 較難早期成型，建議用召喚或植物順推完 Act 6 有資源先轉"
+          "身甲必換 Sacrosanctum (Corvus Mantle)（哪怕 0 精魂都值得著！要「臨時召喚物上限 +2」詞綴，承受傷害補償生命同步補償 ES，硬度翻倍！）",
+          "副手換 Prism Guardian 暗金盾（+50 精魂 + 全抗 + 依生命加 Buff 保留效率）；戒指用 Ventor's Gamble 補精魂＋三抗。",
+          "鞋 Bones of Ullr 符文鍛造 +5% 移速並插 Farrul's Rune of the Chase；項鍊改塗油 Warlord Leader；身甲插 Craiceann's Rune of Warding。",
+          "護符升級雙傳奇：Sanguis Heroum (奉獻地面) ＋ Nascent Hope (觸發護盾充能) ＋ Dousing Charm (免點燃)。"
+        ]
+      },
+      late: {
+        title: "④ 後期成型 (Late · Lv.85–94 刃鞭超越者 Bladelash Transcendent)",
+        badge: "12/27 更新主力 · 全自動猛攻",
+        badgeCls: "tag-set3",
+        summary: "Lv 92+ 入手「召喚物打擊擁有近戰擴散」腰帶後，去 Act 3 黑闇密室 (The Black Chambers) 捉「刃鞭超越者 (Bladelash Transcendent)」取代瓦爾守衛！配魔導士 Lv14–16 Triskelion Cascade + 權杖 Warding Rune 全自動幫幽魂掛猛攻 (Onslaught)！",
+        ascendancy: [
+          "常駐 4 昇：Vassal of K'Tash ＋ Altered Flesh ＋ Beidat's Will ＋ Beidat's Hand",
+          "⚠️ 換幽魂防坑：找 NPC「祛魔 / 分解 (Disenchant)」瓦爾守衛寶石拎返同等級同洞數乾淨寶石，千祈唔好「Reshape」！",
+          "⚙️ 自動猛攻條件：權杖插 Warding Rune of Bodyguards ＋ 魔導士插 Lv 14/15/16 Triskelion Cascade ＋ 符文鍛造 Corvus Mantle 與 Bones of Ullr 湊夠 Runic Ward！"
+        ],
+        rotation: {
+          clear: "刃鞭超越者自帶腰帶近戰擴散＋自動猛攻狂砍清圖，乾淨唔卡畫面；間中補 Unearth。",
+          boss: "① Pain Offering → ② Vulnerability (帶 Arcane Surge 回魔) → ③ Convalescence → 循環 Unearth。"
+        },
+        subNote: "💎 7 標籤門檻（Pale Sovereign's Demand · Greater Leadership）：必須穿齊 7 件含「Minion」詞綴標籤裝備 → ① 權杖 ② 頭盔 ③ 項鍊 ④ 戒指A ⑤ 戒指B ⑥ 擴散+召喚生命腰帶 ⑦ Corvus Mantle 身甲！",
+        gems: [
+          { skill: "Spectre: Bladelash Transcendent", links: "Muster → Rage III → Feeding Frenzy I → Brutality II → Heavy Swing", note: "腰帶已自帶近戰擴散，省出 1 格插 Heavy Swing 暴力增傷！" },
+          { skill: "Demon Magus (自動猛攻核心)", links: "Living Bomb → Detonate Dead → Romira's Requital → Magnified Area II → Triskelion Cascade (⚠️鎖 Lv14–16)", note: "Triskelion Cascade 必須剛好 14 / 15 / 16 級，配權杖 Warding Rune 自動觸發猛攻！" },
+          { skill: "Ravenous Swarm (12/23 改動)", links: "Rage III → Brutality II → Rapid Attacks II → Uruk's Smelting → Heft", note: "用 Heft 取代 Feeding Frenzy II（唔用 Heavy Swing 避免慢 10% 破甲）" },
+          { skill: "Raging Spirits", links: "Feeding Frenzy II → Muster → Rage III → Tecrod's Revenge → Rapid Attacks II", note: "5 連全傷配置" },
+          { skill: "Convalescence (升級星座)", links: "Cooldown Recovery II → Prolonged Duration II → Uhtred's Constellation → Rapid Casting II", note: "換上 Uhtred's Constellation 強化冷卻與保護" },
+          { skill: "Skeletal Storm Mage (1–2隻)", links: "Feeding Frenzy I → Muster → Shock → Lightning Attunement → Elemental Penetration", note: "穩定掛感電＋疊 Muster" },
+          { skill: "Skeletal Warrior / Cleric", links: "Warrior: Sacrificial Lamb I, Essence Harvest, Deathmarch, Meat Shield II, Elemental Army (或 Last Gasp) | Cleric: Rapid Casting II, Essence Harvest, Meat Shield II, Deathmarch, Minion Mastery", note: "補齊 5 輔助提升存活與功能" },
+          { skill: "Pain Offering / Vulnerability / Unearth", links: "Pain Offering: Danse Macabre, Meat Shield II, Efficiency II, Elemental Army, Prolonged Duration II | Vulnerability: Efficiency II, Cursed Ground, Prolonged Duration II, Ritualistic Curse, Arcane Surge | Unearth: Muster, Feeding Frenzy II, Rage III, Efficiency II, Rapid Attacks II", note: "詛咒串 Arcane Surge 解決魔耗，配魔水 Lavianga's Spirits" }
+        ],
+        gearTips: [
+          "必備核心腰帶：同時有「Minions' Strikes have Melee Splash (近戰擴散)」＋ 任一條 Minion 標籤詞綴（例如召喚物最大生命）以滿足 7 標籤！",
+          "身甲：符文鍛造高 ES/護甲/精魂 Corvus Mantle（提供第 7 個 Minion 標籤＋高 Runic Ward），插 Craiceann's Rune of Warding。",
+          "精魂達 390+ 後：Bones of Ullr 插 Amanamu's Gaze（每 15 精魂 +1% 移速最高 40%，可無視鞋自帶移速專追 ≥30% 保留效率！）。",
+          "手套插 Cadigan's Epiphany（毀洞變珠寶洞）；2 洞腐化 Prism Guardian 插 Ox Idol 撐到 50% 格擋＋Soul Core of Ticaba；權杖插 Warding Rune of Bodyguards（+4 召喚等級）；魔水轉 Lavianga's Spirits。"
+        ]
+      },
+      minmax: {
+        title: "⑤ 終局頂配 (Min-Max · Lv.90–95+ 疫源收割者 Plague Harvester / 法血版)",
+        badge: "12/29 最新更新 · 頂配最速清圖",
+        badgeCls: "tag-removed",
+        summary: "頂配階段 Act 2 無畏隊「疫源收割者 (Plague Harvester)」清圖速度勝過刃鞭超越者、打王相同！12/29 最新改版：拆 Unearth 換 1 隻骷髏巨獸 (Skeletal Brute)、拆 Raging Spirits 換 1 隻骷髏狙擊手 (Skeletal Sniper) 疊滿 Muster，詛咒轉 Despair（配合 Uul-Netol's Embrace 混沌增傷）！",
+        ascendancy: [
+          "常駐 4 昇：Vassal of K'Tash ＋ Altered Flesh ＋ Beidat's Will ＋ Beidat's Hand",
+          "🔥 無限盛怒三件套（解放 Rage III！）：頭盔用 Raven-Touched Shard 塗油「Blood of Rage」＋ 權杖上「Bloodvial of Komaki」後綴（近期得盛怒時盟友每秒回 3 盛怒）＋ 血水「Blood of the Warrior」",
+          "⚠️ 血水操作鐵則：千祈唔好喺滿盛怒時按 Blood of the Warrior（唔會觸發 Komaki 回怒）！等怒氣稍降再按，0 怒時分段按 3 下再間中補按即可。"
+        ],
+        rotation: {
+          clear: "疫源收割者＋骷髏巨獸＋風暴法師＋狙擊手＋貪婪蟲群全自動掃圖；魔導士自動觸發猛攻！",
+          boss: "① Pain Offering → ② Despair (絕望詛咒) → ③ Convalescence (保命) → ④ Skeletal Brute 指令技。"
+        },
+        subNote: "🔀 頂配兩大分支對照：①「+2 召喚擴散腰帶版」（幽魂免插擴散，直插 Brutality II，穿 Amanamu's Gaze 鞋）；②「Mageblood 法血版」（腰帶水銀/黃金/紫晶，副手需換 +1 召喚 Sacred Focus 保 7 標籤，鞋換 Farrul's Rune of the Chase，幽魂改插 Minion Splash II！）。",
+        gems: [
+          { skill: "🏆 幽魂：疫源收割者 (+2 擴散腰帶版)", links: "① Muster (召集) → ② Dialla's Desire (達拉的渴望) → ③ Uul-Netol's Embrace (烏爾尼多之擁) → ④ Feeding Frenzy II (豢養狂熱 II) → ⑤ Brutality II (野性殘暴 II)", note: "⚠️ 12/29 Maxroll 頂配 5 粒次序！靠 Komaki+Blood of Rage 無限盛怒省走 Rage III，靠腰帶省走 Minion Splash II！" },
+          { skill: "💎 幽魂：疫源收割者 (Mageblood 法血版)", links: "① Muster → ② Dialla's Desire → ③ Uul-Netol's Embrace → ④ Minion Splash II (召喚物擴散 II) → ⑤ Feeding Frenzy I", note: "用法血冇腰帶近戰擴散，改回插 Minion Splash II！" },
+          { skill: "Skeletal Brute (1隻 · 取代 Unearth)", links: "Master's Will → Prolonged Duration II → Efficiency II → Muster → Brutality II", note: "頂配新增兵種：主動技爆發＋多疊 1 層 Muster" },
+          { skill: "Skeletal Sniper (1隻 · 12/29 取代狂靈)", links: "Feeding Frenzy II → Muster → Rapid Attacks II → Essence Harvest → Maim", note: "12/29 最新改動：取代狂靈疊更高 Muster 層數兼掛 Maim 癱瘓" },
+          { skill: "Skeletal Storm Mage (1–2隻 · 升級艾許)", links: "Esh's Radiance → Feeding Frenzy II (法血版 I) → Muster → Shock → Overamplification", note: "以 Esh's Radiance 換元素穿透、Overamplification 換閃電同調！" },
+          { skill: "Ravenous Swarm (貪婪蟲群)", links: "Brutality II → Rapid Attacks II → Uruk's Smelting → Heavy Swing (法血版 Minion Mastery) → Heft", note: "破甲＋永久物理易傷核心" },
+          { skill: "Demon Magus (惡魔魔導士)", links: "Romira's Requital → Detonate Dead → Magnified Area II → Triskelion Cascade (Lv14–16) → Rapid Casting II", note: "唔再帶狂靈後拆掉 Living Bomb，補 Rapid Casting II 更密手上猛攻" },
+          { skill: "Despair (取代 Vulnerability)", links: "Cursed Ground → Efficiency II → Ritualistic Curse → Prolonged Duration II → Arcane Surge", note: "配合 Uul-Netol's Embrace 混沌增傷改放絕望詛咒！" },
+          { skill: "Convalescence (升級阿茲里)", links: "Cooldown Recovery II → Prolonged Duration II → Rapid Casting II → Uhtred's Constellation → Atziri's Communion", note: "補入 Atziri's Communion 終局極限護盾續航" },
+          { skill: "Pain Offering / Warrior / Cleric", links: "Pain Offering: Danse Macabre, Meat Shield II, Elemental Army (法血版 Sacrificial Offering), Efficiency II, Prolonged Duration II | Warrior: Last Gasp, Sacrificial Lamb I, Essence Harvest, Deathmarch, Meat Shield II | Cleric: Rapid Casting II, Meat Shield II, Essence Harvest, Deathmarch, Minion Mastery", note: "滿配全不死大軍，Muster 收益拉滿！" }
+        ],
+        gearTips: [
+          "權杖（Sanctified +5 召喚等級 Rattling Sceptre）：插 Primate Idol + Warding Rune of Bodyguards，並上 Bloodvial of Komaki 後綴（盟友每秒回 3 盛怒）。",
+          "頭盔（2 洞 Ancestral Tiara）：Raven-Touched Shard 塗油 Blood of Rage ＋ Idol of Ralakesh；項鍊（50% 品質 Solar Amulet +4 召喚 +65 精魂）：塗油 Warlord Leader。",
+          "戒指：頂配 Topaz Ring (+40% 召喚品質) ＋ Kalandra's Touch 鏡像複製；身甲：Corvus Mantle 插 Craiceann's Rune of Warding + Medved's Tending + Serle's Triumph。",
+          "3 洞 Prism Guardian 插 Ox Idol + Soul Core of Ticaba + Legacy of Aegis Aurora（省下天賦 Core of the Guardian 2 點＋免扣 20% 最大 ES！）。"
         ]
       }
     };
+
+    const INF_GEAR_STAGES = [
+      {
+        key: "campaign",
+        label: "① 章節 (Lv.1–54)",
+        summary: "無硬性暗金要求，但有崇高/混沌優先市集買 Enfolding Dawn、Bones of Ullr、Bonemeld。權杖/頭/鍊必追 +召喚等級。",
+        slots: [
+          { slot: "權杖 Weapon", item: "Rattling Sceptre (+2 召喚 / % 精魂 / 盟友傷)", augment: "Primate Idol", note: "任何帶 +召喚等級權杖都贏白板 Rattling；無 +等級先用高盟友點傷權杖" },
+          { slot: "副手 Offhand", item: "Emblem Crest Shield (25% 格擋 / 血 / 抗)", augment: "抗性符文", note: "撐血量、元素抗與混沌抗" },
+          { slot: "頭盔 Helmet", item: "高 ES 頭 (+1 召喚等級 / 血 / 抗)", augment: "Lesser Desert/Glacial/Storm Rune", note: "補齊章節三抗" },
+          { slot: "身甲 Body Armour", item: "Enfolding Dawn (+100 精魂 / +20% 全抗)", augment: "符文鍛造 Runeforge", note: "Lv36 可用 Soul Mantle 過渡，但符文鍛造 Enfolding Dawn 最佳" },
+          { slot: "鞋子 Boots", item: "Bones of Ullr (減不死保留效率 / 移速)", augment: "抗性符文", note: "開荒期必備移速與保留效率" },
+          { slot: "項鍊 / 雙戒 / 手 / 腰", item: "+1 召喚精魂鍊｜血抗雙戒｜Rawhide 腰帶", augment: "Storm / Desert / Glacial Rune", note: "補 1–2 件敏捷達寶石需求；小號可用 +2 召喚 Trenchtimbre + Rune of the Blossom" }
+        ]
+      },
+      {
+        key: "early",
+        label: "② 異界初期 (Lv.55–79)",
+        summary: "先滿 75% 三抗與屬性，優先換好頭盔＋符文鍛造 Enfolding Dawn＋+2 召喚 Bonemeld＋符文鍛造 Bones of Ullr (+5% 移速)！",
+        slots: [
+          { slot: "權杖 Weapon", item: "Rattling / Shrine Sceptre (+2 召喚 / +35% 精魂 / 盟友傷)", augment: "Primate Idol", note: "Rattling 最佳（免費 2 骷髏戰士），缺抗可用 Shrine Sceptre" },
+          { slot: "頭盔 Helmet", item: "Kamasan Tiara (+2 召喚 / 高 ES / 生命)", augment: "Idol of Ralakesh (+ Greater Iron Rune)", note: "進異界第一個優先升級部位！" },
+          { slot: "身甲 Body Armour", item: "符文鍛造 Enfolding Dawn (+100 精魂 / +20% 全抗)", augment: "抗性符文 → Greater Iron / Tacati", note: "滿元素抗後改插最大 ES 或混沌抗魂核" },
+          { slot: "項鍊 Amulet", item: "Bonemeld (+2 召喚等級 / 每不死 +1% 格擋)", augment: "塗油：Essence Infusion", note: "提供海量格擋與護甲，平價神鍊" },
+          { slot: "鞋子 Boots", item: "Bones of Ullr (優先保留效率，Verisium Anvil 鍛造 +5% 移速)", augment: "Greater 抗性符文 / Soul Core of Tacati", note: "Verisium Anvil 符文鍛造免費多 5% 移速！" },
+          { slot: "副手 / 手 / 戒 / 腰", item: "格擋血抗盾｜Vaal Gloves (ES+血)｜抗性+召喚傷戒｜雙護符血腰", augment: "Soul Core of Tacati (x3) / Greater 抗性符文", note: "用 Blazing/Chilling/Crackling/Void Flux 輕鬆調平三抗" }
+        ]
+      },
+      {
+        key: "mid",
+        label: "③ 中期異界 (Lv.80–84)",
+        summary: "換穿 Sacrosanctum 身甲（哪怕 0 精魂都必換！）＋ Prism Guardian 盾 ＋ Ventor's Gamble 精魂戒，生存質變！",
+        slots: [
+          { slot: "權杖 Weapon", item: "Rattling Sceptre (+3 召喚 / +31% 精魂 / 盟友 60% 傷)", augment: "Primate Idol", note: "追求 +3 召喚等級起跳" },
+          { slot: "副手 Offhand", item: "Prism Guardian 暗金盾 (+50 精魂 / 全抗 / Buff 保留)", augment: "Soul Core of Tacati", note: "核心過渡至終局暗金盾" },
+          { slot: "身甲 Body Armour", item: "Sacrosanctum (Corvus Mantle · 臨時召喚上限 +2)", augment: "Craiceann's Rune of Warding", note: "18% 承受傷害補償生命並同步補償 ES，硬度翻倍！" },
+          { slot: "頭盔 / 手套", item: "Kamasan Tiara (+2 召喚 / 250+ ES)｜Vaal Gloves (180+ ES)", augment: "Idol of Ralakesh + Greater Iron / Idol of Egrin", note: "全面拉高 ES 基礎池" },
+          { slot: "項鍊 / 鞋子", item: "Bonemeld (+2 召喚)｜Bones of Ullr (26% 保留 + 鍛造 5% 移速)", augment: "鍊塗油：Warlord Leader｜鞋插：Farrul's Rune of the Chase", note: "項鍊改塗 Warlord Leader 大幅增傷" },
+          { slot: "戒指 / 腰帶", item: "Ventor's Gamble (精魂+三抗) + 召喚傷戒｜高血三抗腰帶", augment: "Soul Core of Tacati", note: "兼顧精魂、生命與滿抗" }
+        ]
+      },
+      {
+        key: "late",
+        label: "④ 後期刃鞭 (Lv.85–94)",
+        summary: "核心：近戰擴散+召喚生命腰帶 ＋ 7 件 Minion 標籤裝備（配 Pale Sovereign's Demand）＋ 自動猛攻權杖/護盾鍛造！",
+        slots: [
+          { slot: "權杖 Weapon", item: "Rattling Sceptre (+4 召喚 / +55% 精魂 / 存在範圍 / 攻速)", augment: "Warding Rune of Bodyguards (+ Primate Idol)", note: "低 Runic Ward 時賦予召喚物猛攻！配魔導士 Lv14–16 Triskelion Cascade" },
+          { slot: "副手 Offhand", item: "腐化 2 洞 Prism Guardian（或腐化 +60 精魂）", augment: "Ox Idol (撐到 50% 格擋) + Soul Core of Ticaba", note: "滿 50% 格擋＋減少 50% 承受暴擊加成" },
+          { slot: "身甲 Body Armour", item: "符文鍛造 Corvus Mantle (+52 精魂 / 臨時召喚 +2 / 206 Ward)", augment: "Craiceann's Rune of Warding", note: "必須用 Corvus Mantle 湊第 7 個 Minion 標籤，並鍛造出足夠 Runic Ward！" },
+          { slot: "腰帶 Belt (⚠️必備)", item: "Linen Belt (近戰擴散 + 召喚物最大生命 + 血/抗)", augment: "—", note: "一定要同時有「Minions' Strikes have Melee Splash」＋ Minion 標籤詞綴！" },
+          { slot: "鞋子 Boots", item: "腐化 Bones of Ullr (≥30% 保留效率，鍛造 Runic Ward)", augment: "Amanamu's Gaze (390+ 精魂必插！) + Tacati/Topotante", note: "插 Amanamu's Gaze 後無視鞋移速，純追高保留效率（最高 +40% 移速）" },
+          { slot: "頭 / 手 / 鍊 / 雙戒", item: "+2 召喚頭｜Vaal 手｜+3 召喚精魂 ES 鍊 (塗 Warlord Leader)｜雙召喚傷+攻速戒", augment: "手插 Cadigan's Epiphany (變珠寶洞)｜頭插 Idol of Ralakesh + Iron", note: "雙戒必須有 Minion 詞綴才能湊齊 7 標籤！" }
+        ]
+      },
+      {
+        key: "minmax",
+        label: "⑤ 終局頂配 (Lv.95+ 雙路線)",
+        summary: "無限盛怒三件套 (Blood of Rage + Komaki + Blood of the Warrior) ＋ Kalandra's Touch ＋ 3 洞 Aegis 盾！可選 +2 召喚擴散腰帶或 Mageblood 法血版。",
+        slots: [
+          { slot: "權杖 Weapon", item: "Sanctified +5 召喚 Rattling Sceptre (65% 精魂 / 119% 盟友傷)", augment: "Primate Idol + Warding Rune + Bloodvial of Komaki", note: "Komaki 後綴：近期得盛怒時盟友每秒回 3 盛怒，徹底解放 Rage III！" },
+          { slot: "頭盔 Helmet", item: "2 洞 Ancestral Tiara (436+ ES / +2 召喚 / 8% 保留效率)", augment: "Raven-Touched Shard (塗油 Blood of Rage) + Idol of Ralakesh", note: "必須 2 洞同時裝涂油碎片與 Ralakesh" },
+          { slot: "身甲 Body Armour", item: "符文鍛造 Corvus Mantle (61–85 精魂 / 10% 血轉額外 ES / 12% 保留)", augment: "Craiceann's Rune + Medved's Tending + Serle's Triumph", note: "Serle's Triumph +1 後綴上限、Medved 允許出 Soul 詞綴" },
+          { slot: "項鍊 / 雙戒", item: "50% 品質 Sanctified Solar Amulet (+4 召喚 / +65 精魂)｜Topaz Ring (+40% 召喚品質) + Kalandra's Touch", augment: "項鍊塗油：Warlord Leader", note: "Kalandra's Touch 直接鏡像複製頂配召喚戒！" },
+          { slot: "副手 Offhand", item: "3 洞 Prism Guardian（或法血版配 +1 召喚 Sacred Focus 保 7 標籤）", augment: "Ox Idol + Soul Core of Ticaba + Legacy of Aegis Aurora", note: "插 Legacy of Aegis Aurora 後洗走天賦 Core of the Guardian 省 2 點且唔扣 20% ES！" },
+          { slot: "腰帶 / 鞋子", item: "路線 A：+2 召喚 + 近戰擴散腰帶 + Amanamu's Gaze 鞋｜路線 B：Mageblood (水銀/黃金/紫晶) + Farrul's Rune of the Chase 鞋", augment: "手套照插 Cadigan's Epiphany", note: "法血版記得鞋換 Farrul's Rune 食水銀移速，且幽魂補回 Minion Splash II！" }
+        ]
+      }
+    ];
 
     const CHECKLIST_DATA = [
       { act: "Act 1 · 奧格姆 (Ogham)", items: [
         { id: "a1-beira", loc: "Clearfell", task: "擊殺 Beira of the Rotten Pack", reward: "+10% 永久冰冷抗性", cat: "resist" },
         { id: "a1-varek", loc: "Clearfell", task: "救出 Varek 傭兵隊（開啟 1.0 新賽季軍隊）", reward: "解鎖 Conquerors 賽季系統", cat: "special" },
         { id: "a1-crowbell", loc: "Hunting Grounds", task: "擊殺 Crowbell", reward: "+2 武器天賦點", cat: "skill" },
-        { id: "a1-king", loc: "Freythorn", task: "完成祭壇召喚並擊殺 The King in the Mist", reward: "+30 永久精魂 + 必掉精魂寶石", cat: "spirit" },
+        { id: "a1-king", loc: "Freythorn", task: "擊殺 The King in the Mists（⚠️即刻切 Raging Spirits 並右鍵啟用！）", reward: "+30 永久精魂 + Lv4 精魂寶石", cat: "spirit" },
         { id: "a1-una", loc: "Ogham Farmlands", task: "搵 Una's Lute 交俾 Una", reward: "+2 武器天賦點", cat: "skill" },
         { id: "a1-renly", loc: "Ogham Village", task: "搵 Smithing Tools 交俾 Renly", reward: "解鎖拆解台 (Salvaging Bench)", cat: "special" },
         { id: "a1-candle", loc: "Ogham Manor", task: "點擊 Psalm of Madness 擊殺 Candlemass", reward: "+20 永久最大生命", cat: "special" }
       ]},
       { act: "Act 2 · 瓦斯提里 (Vastiri)", items: [
-        { id: "a2-asc", loc: "Trial of the Sekhemas", task: "完成絲克瑪試煉（第一次昇華！）", reward: "轉職 煉獄使者 (2 昇華點)", cat: "special" },
+        { id: "a2-asc", loc: "Trial of the Sekhemas", task: "完成第 1 次昇華：點 Vassal of K'Tash（魔導士塞 Entangle≤Lv9 + Thunderstorm）", reward: "轉職 煉獄使者 (2 昇華點)", cat: "special" },
         { id: "a2-kabala", loc: "Keth", task: "擊殺 Kabala（順便刷 Kabala Clan Relic）", reward: "+2 武器天賦點", cat: "skill" },
-        { id: "a2-titans", loc: "Valley of the Titans", task: "交出 Kabala + Sun Clan Relic 祭壇二選一（可隨時換）", reward: "+1 護符欄 + 護符充能/持續", cat: "special" },
+        { id: "a2-titans", loc: "Valley of the Titans", task: "【Maxroll 指定】Clan Relics 祭壇揀：+30% 護符充能獲取 (Charm Charges gained)", reward: "+1 護符欄 ＋ +30% 護符充能", cat: "special" },
+        { id: "a2-lostcity", loc: "The Lost City · Golden Tomb", task: "完成 Golden Tomb 支線拎高等精魂寶石（升級 Raging Spirits 或切 Ravenous Swarm）", reward: "高等未切割精魂寶石", cat: "spirit" },
         { id: "a2-deshar", loc: "Deshar", task: "執 Final Letter 交俾 Shambrin", reward: "+2 武器天賦點", cat: "skill" },
         { id: "a2-spires", loc: "Spires of Deshar", task: "點擊 Sisters of Garukhan Shrine", reward: "+10% 永久閃電抗性", cat: "resist" }
       ]},
       { act: "Act 3 · 瓦爾古都 (Utzaal)", items: [
-        { id: "a3-jewel", loc: "Sandswept Marsh", task: "搵 Orok Campfire 踢開籃子 (Basket)", reward: "必掉低階工匠石 (Lesser Jeweller's)", cat: "special" },
+        { id: "a3-jewel", loc: "Sandswept Marsh", task: "搵 Orok Campfire 踢開籃子（第 1 粒低階工匠石敲 Raging Spirits，第 2 粒敲 Arsonist）", reward: "必掉低階工匠石 (Lesser Jeweller's)", cat: "special" },
         { id: "a3-ape", loc: "Jungle Ruins", task: "擊殺 Mighty Silverfist", reward: "+2 武器天賦點", cat: "skill" },
         { id: "a3-bog", loc: "The Azak Bog", task: "擊殺 Ignagduk, The Bog Witch", reward: "+30 永久精魂 + 精魂寶石", cat: "spirit" },
-        { id: "a3-venom", loc: "The Venom Crypts", task: "交 Venom Vial 俾 Servi（⚠️永久不可改！魔力流揀回魔，通用揀異常門檻）", reward: "永久三選一 Buff", cat: "special" },
+        { id: "a3-venom", loc: "The Venom Crypts", task: "【Maxroll 指定】交 Venom Draught 俾 Servi 揀：+25% 魔力回復率 (Mana Regeneration Rate)", reward: "永久 +25% 魔力回復率", cat: "special" },
         { id: "a3-blackjaw", loc: "Jiquani's Machinarium", task: "放核心開門擊殺 Blackjaw", reward: "+10% 永久火焰抗性", cat: "resist" },
-        { id: "a3-forge", loc: "The Molten Vault", task: "擊殺 Mektul 後搵 Oswald", reward: "解鎖重鑄台（1.0 緋紅鐵鍛造必用！）", cat: "special" },
-        { id: "a3-heart", loc: "Aggorat / Utzaal", task: "打 Sacrificial Heart 放去祭壇獻祭", reward: "+2 武器天賦點", cat: "skill" },
-        { id: "a3-asc2", loc: "Trial of Chaos", task: "完成混沌試煉（第二次昇華！）", reward: "4 昇華點（解鎖魔導士 / 3犬）", cat: "special" }
+        { id: "a3-forge", loc: "The Molten Vault", task: "擊殺 Mektul 後搵 Oswald", reward: "解鎖重鑄台（符文鍛造必用）", cat: "special" },
+        { id: "a3-heart", loc: "Aggorat / Utzaal", task: "打 Sacrificial Heart 獻祭 ＋ 喺 Utzaal 捉 32 精魂炸彈手 Vaal Guard 幽魂！", reward: "+2 武器天賦點 ＋ 轉瓦爾守衛", cat: "skill" },
+        { id: "a3-asc2", loc: "Trial of Chaos", task: "完成第 2 次昇華：點 Loyal Hellhound（Lv36 記得塞 Lv3 Living Bomb 入魔導士）", reward: "4 昇華點（忠誠地獄犬）", cat: "special" }
       ]},
       { act: "Act 4 · 卡魯群島 (Karui Islands)", items: [
         { id: "a4-mist", loc: "Journey's End", task: "完成 Dark Mists 任務（殺 Omniphobia）", reward: "+2 武器天賦點", cat: "skill" },
         { id: "a4-mana", loc: "Eye of Hinekora", task: "喺 Silent Hall 致敬", reward: "+5% 永久最大魔力", cat: "special" },
-        { id: "a4-tattoo", loc: "Halls of the Dead", task: "完成 3 場刺青試煉（⚠️不可改！建議優先揀 +5% 火/冰/電抗）", reward: "3 次 屬性/抗性 永久二選一", cat: "resist" },
+        { id: "a4-tattoo", loc: "Halls of the Dead", task: "【Maxroll 指定】3 場刺青試煉全揀屬性：Tawhoa (+5 敏) / Tasalio (+5 智) / Ngamahu (+5 力)", reward: "+5 敏 / +5 智 / +5 力（補寶石裝需求）", cat: "special" },
         { id: "a4-yama", loc: "Trial of the Ancestors", task: "殺 Yama The White 並同 Hinekora 對話", reward: "+2 武器天賦點", cat: "skill" },
-        { id: "a4-prison", loc: "Abandoned Prison", task: "搵 Goddess of Justice 二選一（可隨時換；惡魔流必揀生命藥水回復！）", reward: "+30% 血瓶或魔瓶回復", cat: "special" },
-        { id: "a4-shark", loc: "Whakapanu Island", task: "殺大白鯊拎 Shark Fin 交俾 Kaimana", reward: "+30% 全防禦 或 減傷特效二選一", cat: "special" }
+        { id: "a4-prison", loc: "Abandoned Prison", task: "【Maxroll 指定】Goddess of Justice 揀：+30% 生命藥劑回復 (Life Recovery from Flasks)", reward: "+30% 生命藥劑回復", cat: "special" },
+        { id: "a4-shark", loc: "Whakapanu Island", task: "【Maxroll 指定】殺大白鯊交 Shark Fin 揀 Karui Lesson：+30% 全域護甲、閃避與能量護盾", reward: "+30% 全域護甲 / 閃避 / ES", cat: "special" }
       ]},
       { act: "Act 5 & 6 · 奧瑞亞斯 Oriath【1.0 全新章節】", items: [
-        { id: "a56-spirit", loc: "Act 5–6 地圖帶「+」標記王", task: "清完所有地圖帶「+」號嘅可選王（取代舊 Interlude 獎勵）", reward: "目標湊滿 100 永久精魂 & 24 天賦點", cat: "spirit" },
-        { id: "a56-battles", loc: "Act 5–6 賽季戰役", task: "順手打埋章節內 23 場新賽季戰役儲兵儲糧", reward: "軍隊與軍糧直接繼承入異界", cat: "special" },
-        { id: "a56-finale", loc: "Act 6 終章", task: "擊敗 Twilight Order 與巨獸完成全六章", reward: "正式開啟 1.0 新版 75 點異界圖譜！", cat: "special" }
+        { id: "a56-spirit", loc: "Act 5 · Blighted Crypt & 帶「+」王", task: "必打 Act 5 Blighted Crypt (+40 永久精魂！) ＋ 補切 1–2 隻 Skeletal Cleric 疊 Muster", reward: "湊滿 100 永久精魂 & 24 天賦點", cat: "spirit" },
+        { id: "a56-battles", loc: "Act 5–6 賽季戰役", task: "順手打埋章節內賽季據點與戰役儲兵儲糧", reward: "軍隊與軍糧直接繼承入異界", cat: "special" },
+        { id: "a56-finale", loc: "Act 6 終章", task: "擊敗最終王完成全六章 → 進異界轉 Early Mapping 魔導士自動召狂靈！", reward: "正式開啟 1.0 新版 75 點異界圖譜", cat: "special" }
       ]}
     ];
 
     const REGEX_ITEMS = [
-      { title: "💀 召喚軍團流 (Minion Army) — 完整版", note: "高亮 +召喚技能等級、精魂、移速、血/ES、元素抗性", code: `"level of all minion|spirit|movement speed|minion.*damage|to maximum life|to maximum energy|resist"` },
-      { title: "💀 召喚軍團流 — 精簡短版（防搜尋欄字數截斷）", note: "最精準搵出核心裝備", code: `"minion|spirit|ent spee|es to elem|all elem"` },
-      { title: "😈 惡魔形態植物流 (Demon Form + Plants)", note: "高亮法術/物理法傷、+全等級、移速、秒回血 (Life Regen)、高護甲、抗性", code: `"spell damage|spell phys|level of all|ent spee|Life per enemy|ies to elem|life regen|to armour$|ed armour$|from Mana when used"` },
-      { title: "🔥 烈焰契約堆魔力流 (Pyromantic Pact Mana)", note: "高亮 +全等級、法傷、施法速、最大魔力、回魔、移速、抗性", code: `"level of all|spell damage|cast speed|to maximum mana|mana regen|ent spee|es to elem"` }
+      {
+        title: "💀 Maxroll 召喚軍團 — 商人掃貨完整版（權杖/頭/鍊/鞋）",
+        note: "高亮 +召喚技能等級、精魂、移速、盟友/召喚傷、最大生命/ES、元素抗性",
+        code: `"level of all minion|spirit|movement speed|allies.*damage|minion.*damage|to maximum life|to maximum energy|resist"`
+      },
+      {
+        title: "💀 召喚軍團 — 精簡短版（防搜尋欄字數截斷）",
+        note: "最精準搵出 +召喚 / 精魂 / 移速 / 全抗裝備",
+        code: `"minion|spirit|allies|ent spee|es to elem|all elem"`
+      },
+      {
+        title: "🔥 後期腰帶 & 珠寶市集關鍵字（7 標籤 & 近戰擴散）",
+        note: "搵後期必備近戰擴散腰帶、召喚生命詞綴與藍寶石 ES/召喚傷珠寶",
+        code: `"melee splash|minion|maximum energy shield|all elemental resistances|attack and cast speed"`
+      }
     ];
 
     const STORAGE_KEY = "poe2_1_0_infernalist_checklist_v1";
@@ -1303,7 +1509,7 @@
     }
 
     function renderBuild(key) {
-      const b = BUILDS[key];
+      const b = BUILDS[key] || BUILDS.minmax;
       document.getElementById("build-detail").innerHTML = `
         <div class="card stack">
           <div class="row divider" style="margin-bottom:0;">
@@ -1311,9 +1517,10 @@
             <span class="badge ${b.badgeCls}">${b.badge}</span>
           </div>
           <p class="muted" style="margin:0;">${b.summary}</p>
+          ${b.subNote ? `<div class="subcard small">${b.subNote}</div>` : ""}
           <div class="grid-2">
             <div class="subcard">
-              <div style="font-weight:700; color:var(--primary);">🔥 1.0 昇華順序建議</div>
+              <div style="font-weight:700; color:var(--primary);">🔥 昇華與關鍵機制提醒</div>
               <ol class="small">${b.ascendancy.map(s => `<li>${s}</li>`).join("")}</ol>
             </div>
             <div class="subcard">
@@ -1325,16 +1532,16 @@
             </div>
           </div>
           <div>
-            <div style="font-weight:700; margin-bottom:6px;">💎 核心技能與輔助寶石連線</div>
+            <div style="font-weight:700; margin-bottom:6px;">💎 完整技能與輔助寶石次序 (Maxroll 原版逐組對照)</div>
             <div class="table-wrap">
               <table>
-                <thead><tr><th>技能名稱</th><th>建議輔助寶石 (Supports)</th><th>關鍵備註</th></tr></thead>
+                <thead><tr><th>技能 / 階段</th><th>輔助寶石次序 (Supports)</th><th>關鍵備註</th></tr></thead>
                 <tbody>
                   ${b.gems.map(g => `
                     <tr>
-                      <td style="font-weight:600; white-space:nowrap;">${g.skill}</td>
-                      <td class="mono small" style="color:var(--primary);">${g.links}</td>
-                      <td class="small muted">${g.note}</td>
+                      <td style="font-weight:600; white-space:nowrap; vertical-align:top;">${g.skill}</td>
+                      <td class="mono small" style="color:var(--primary); vertical-align:top;">${g.links}</td>
+                      <td class="small muted" style="vertical-align:top;">${g.note}</td>
                     </tr>
                   `).join("")}
                 </tbody>
@@ -1342,9 +1549,61 @@
             </div>
           </div>
           <div class="subcard">
-            <div style="font-weight:700; color:var(--primary);">🛡️ 裝備與暗金核心重點</div>
+            <div style="font-weight:700; color:var(--primary);">🛡️ 本階段裝備、暗金與符文核心</div>
             <ul class="small muted">${b.gearTips.map(t => `<li>${t}</li>`).join("")}</ul>
           </div>
+        </div>
+      `;
+    }
+
+    function renderInfPassivesAndJewels() {
+      const pEl = document.getElementById("inf-passive-list");
+      if (pEl) {
+        pEl.innerHTML = INF_PASSIVE_STAGES.map(s => `
+          <div class="subcard">
+            <div class="row" style="margin-bottom:4px;"><strong>${s.stage}</strong><span class="badge ${s.cls}">${s.badge}</span></div>
+            <p class="small muted" style="margin:0;">${s.notables}</p>
+          </div>
+        `).join("");
+      }
+      const jEl = document.getElementById("inf-jewels-flasks");
+      if (jEl) {
+        jEl.innerHTML = INF_JEWELS_FLASKS.map(j => `
+          <div class="subcard">
+            <div class="row" style="margin-bottom:6px;"><strong>${j.title}</strong><span class="badge ${j.cls}">${j.badge}</span></div>
+            <p class="small muted" style="margin:0;">${j.text}</p>
+          </div>
+        `).join("");
+      }
+    }
+
+    function renderInfGear(stageKey) {
+      const pillsEl = document.getElementById("inf-gear-pills");
+      const detailEl = document.getElementById("inf-gear-detail");
+      if (!pillsEl || !detailEl) return;
+      const stage = INF_GEAR_STAGES.find(s => s.key === stageKey) || INF_GEAR_STAGES[INF_GEAR_STAGES.length - 1];
+      pillsEl.innerHTML = INF_GEAR_STAGES.map(s => `
+        <button class="btn btn-sm build-pill inf-gear-pill" data-igear="${s.key}" aria-pressed="${s.key === stage.key ? "true" : "false"}">${s.label}</button>
+      `).join("");
+      pillsEl.querySelectorAll(".inf-gear-pill").forEach(btn => {
+        btn.addEventListener("click", () => renderInfGear(btn.dataset.igear));
+      });
+      detailEl.innerHTML = `
+        <div class="subcard small">${stage.summary}</div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>部位</th><th>目標暗金 / 稀有詞綴</th><th>符文 / 神像 / 魂核 / 塗油</th><th>要點</th></tr></thead>
+            <tbody class="small">
+              ${stage.slots.map(r => `
+                <tr>
+                  <td style="font-weight:700; white-space:nowrap; vertical-align:top;">${r.slot}</td>
+                  <td style="font-weight:600; vertical-align:top;">${r.item}</td>
+                  <td class="mono" style="color:var(--primary); vertical-align:top;">${r.augment}</td>
+                  <td class="muted" style="vertical-align:top;">${r.note}</td>
+                </tr>
+              `).join("")}
+            </tbody>
+          </table>
         </div>
       `;
     }
@@ -1470,8 +1729,10 @@
     let savedTheme = "dark";
     try { savedTheme = localStorage.getItem(THEME_KEY) || "dark"; } catch (e) {}
     applyTheme(savedTheme);
-    renderBuild("minion");
+    renderBuild("minmax");
     renderAscendancy();
+    renderInfPassivesAndJewels();
+    renderInfGear("minmax");
     renderChecklist();
     renderRegex();
 
@@ -2047,9 +2308,9 @@
         activateTabInNav("nav-chayula", "chayula-flow");
       } else {
         if (navInf) navInf.classList.remove("hidden");
-        if (hTitle) hTitle.textContent = "🔥 POE2 1.0 煉獄使者 (Infernalist) 開荒互動攻略面板";
-        if (hSub) hSub.textContent = "專為 1.0 整理：昇華重製速查、三大流派切換、Act 1–6 永久獎勵打勾追蹤、一鍵複製商人 Regex、核心 75 點輿圖 1→30 路線圖。";
-        if (hBadge) hBadge.textContent = "女巫 · 煉獄使者昇華";
+        if (hTitle) hTitle.textContent = "🔥 POE2 1.0 煉獄使者 召喚大軍 (Maxroll · Helm Breaker 12/29 最新版)";
+        if (hSub) hSub.textContent = "完全以 Maxroll Helm Breaker 12/29 最新版為準：5 階段技能次序（火山開荒→瓦爾守衛→刃鞭超越者→頂配疫源收割者/法血）、3昇洗意志/4昇洗之手、7 標籤珠寶與無限盛怒！";
+        if (hBadge) hBadge.textContent = "Maxroll Helm Breaker · 12/29 更新";
         activateTabInNav("nav-infernalist", "builds");
       }
       updateHeaderProgressForClass();
@@ -2720,7 +2981,7 @@
     renderChayulaAsc();
     renderChayulaGearAndQuests();
 
-    switchClass(activeClass);
+    switchClass("infernalist");
   </script>
 </body>
 </html>
