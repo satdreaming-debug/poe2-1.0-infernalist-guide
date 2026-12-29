@@ -5,11 +5,11 @@
 ## 📜 官方與 1.0 Patch Notes 總整理
 - **Path of Exile 2 官方網站（1.0 正式版專頁）**：https://pathofexile2.com/fullrelease
 - **Maxroll — PoE 2 1.0 Full Release 完整 Patch Notes 整理**：https://maxroll.gg/poe2/news/path-of-exile-2-1-0-full-release-patch-notes
-- **PoE-Vault — 1.0 全職業與昇華 Buff/Nerf 總覽（含煉獄使者完整重製條目）**：https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-patch-notes-every-class-and-ascendancy-buff-and-nerf
+- **PoE-Vault — 1.0 全職業與昇華 Buff/Nerf 總覽（含獄火師完整重製條目）**：https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-patch-notes-every-class-and-ascendancy-buff-and-nerf
 - **PoE-Vault — 1.0 終局 75 點異界天賦樹改動解析**：https://www.poe-vault.com/poe2/news/path-of-exile-2-patch-1-0-rebuilds-the-atlas-tree-and-changes-endgame-progression
-- **PoE2DB 繁中流亡編年史（獄火師 / 煉獄使者資料庫）**：https://poe2db.tw/tw/Infernalist
+- **PoE2DB 繁中流亡編年史（獄火師 / 獄火師資料庫）**：https://poe2db.tw/tw/Infernalist
 
-## 🔥 煉獄使者 (Infernalist) 1.0 開荒流派指南
+## 🔥 獄火師 (Infernalist) 1.0 開荒流派指南
 - **Maxroll — Minion Army Infernalist (Helm Breaker)**：https://maxroll.gg/poe2/build-guides/minion-army-infernalist-build-guide
 - **Mobalytics — [1.0] NEW Minion Infernalist Leveling (AaronActionRPG)**：https://mobalytics.gg/poe-2/builds/aaron-action-rpg-minion-infernalist-levelling
 - **Mobalytics — [1.0] Uncapped Demon Form - Plants Infernalist (FunkehChicken)**：https://mobalytics.gg/poe-2/builds/funkeh-chicken-demon-form-infernalist

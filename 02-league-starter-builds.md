@@ -1,6 +1,6 @@
-# 02 — 煉獄使者 (Infernalist) 1.0 三大開荒流派詳解
+# 02 — 獄火師 (Infernalist) 1.0 三大開荒流派詳解
 
-以下整理咗 2026 年 12 月 9–10 日各大社群（Maxroll / Mobalytics / Reddit）因應 1.0 Patch Notes 最新更新嘅三大煉獄使者開荒路線，你可以按自己鍾意嘅手感揀一條行！
+以下整理咗 2026 年 12 月 9–10 日各大社群（Maxroll / Mobalytics / Reddit）因應 1.0 Patch Notes 最新更新嘅三大獄火師開荒路線，你可以按自己鍾意嘅手感揀一條行！
 
 ---
 

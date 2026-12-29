@@ -1,4 +1,4 @@
-# POE2 1.0 煉獄使者：召喚軍團全階段攻略（Maxroll · Helm Breaker 2026-12-29 最新版）
+# POE2 1.0 獄火師：召喚軍團全階段攻略（Maxroll · Helm Breaker 2026-12-29 最新版）
 
 > **資料來源**：[Maxroll — Minion Army Infernalist Build Guide (POE2 1.0 Conquerors of Wraeclast)](https://maxroll.gg/poe2/build-guides/minion-army-infernalist-build-guide#skills-header)（作者：Helm Breaker，最後更新：2026-12-29）
 

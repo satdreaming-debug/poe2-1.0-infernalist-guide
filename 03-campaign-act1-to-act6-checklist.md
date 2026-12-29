@@ -21,9 +21,9 @@
 ---
 
 ## 🏜️ Act 2 — 瓦斯提里 (Vastiri)
-**總計必拎**：`+4 天賦點` / `+10% 電抗` / `+1 護符欄二選一` / **第一次昇華（煉獄使者！）**
+**總計必拎**：`+4 天賦點` / `+10% 電抗` / `+1 護符欄二選一` / **第一次昇華（獄火師！）**
 
-- [ ] **Trial of the Sekhemas（絲克瑪試煉）**：完成第一次昇華 → 正式轉職 **煉獄使者 (Infernalist)**！
+- [ ] **Trial of the Sekhemas（絲克瑪試煉）**：完成第一次昇華 → 正式轉職 **獄火師 (Infernalist)**！
 - [ ] **Keth（凱斯）**：擊殺 `Kabala, Constrictor Queen` → **+2 武器天賦點**（順便刷小怪跌 `Kabala Clan Relic`）
 - [ ] **The Bone Pits（骸骨坑）**：刷怪跌 `Sun Clan Relic`
 - [ ] **Valley of the Titans（泰坦之谷）**：將上述兩件聖物放上祭壇二選一（**之後隨時可返去切換**）：
