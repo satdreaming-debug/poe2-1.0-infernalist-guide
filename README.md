@@ -1,16 +1,16 @@
-# Path of Exile 2 (POE2) 1.0 / 1.0.1 — 四職業互動開荒攻略專案
+# Path of Exile 2 (POE2) 1.0 / 1.0.1 — 五職業互動開荒攻略專案
 
-> **最後更新日期**：2026 年 12 月 27 日（針對 **1.0 / 1.0.1 正式版《Conquerors of Wraeclast / 瓦爾克拉斯征服者》**）
-> **收錄職業**：① 女巫 → **獄火師 (Infernalist)** ｜ ② 決鬥者 → **萬兵之王 (Master at Arms · 旋風斬)** ｜ ③ 傭兵 → **戰術家→女巫獵人 (Pohx 永凍碎冰)** ｜ ④ 武僧 → **夏烏拉侍僧 (CaptainLance9 混沌雙匕首幽影)**
+> **最後更新日期**：2026 年 12 月 31 日（針對 **1.0 / 1.0.1 正式版《Conquerors of Wraeclast / 瓦爾克拉斯征服者》**）
+> **收錄職業**：① 女巫 → **獄火師 (Infernalist)** ｜ ② 決鬥者 → **萬兵之王 (Master at Arms · 旋風斬)** ｜ ③ 傭兵 → **戰術家→女巫獵人 (Pohx 永凍碎冰)** ｜ ④ 武僧 → **夏烏拉侍僧 (CaptainLance9 混沌雙匕首幽影)** ｜ ⑤ 遊俠 → **銳眼 (Fubgun 冰霜射擊)**
 
 ---
 
 ## 🎯 專案簡介
 
-呢個 Project 整理咗 POE2 **1.0 / 1.0.1 正式版** 嘅四職業互動開荒與終局攻略（**獄火師** ＋ **萬兵之王旋風斬** ＋ **傭兵 Pohx 永凍碎冰** ＋ **武僧夏烏拉混沌雙匕首幽影**），涵蓋昇華配置、章節拓荒、商人 Regex、核心 75 點輿圖 1→30 實戰路線圖與最新 1.0.1 改動。
+呢個 Project 整理咗 POE2 **1.0 / 1.0.1 正式版** 嘅五職業互動開荒與終局攻略（**獄火師** ＋ **萬兵之王旋風斬** ＋ **傭兵 Pohx 永凍碎冰** ＋ **武僧夏烏拉混沌雙匕首幽影** ＋ **遊俠銳眼 Fubgun 冰霜射擊**），涵蓋昇華配置、章節拓荒、商人 Regex、核心 75 點輿圖 1→30 實戰路線圖、裝備手工製作與最新 1.0.1 改動。
 
 > [!IMPORTANT]
-> **1.0 重大警告**：獄火師昇華全面重製；決鬥者「萬兵之王」於 1.0.1 獲旋風斬 +28% More 與蝙蝠魔偶強化；傭兵「Pohx 永凍碎冰」對王可 3 次碎冰；武僧「夏烏拉混沌雙匕首」則係 1.0 少數能滿暴擊嘅流派，開局需先開暗影刺客小號過水雙匕首＋暗影斗篷！
+> **1.0 重大警告**：獄火師昇華全面重製；決鬥者「萬兵之王」於 1.0.1 獲旋風斬 +28% More 與蝙蝠魔偶強化；傭兵「Pohx 永凍碎冰」對王可 3 次碎冰；武僧「夏烏拉混沌雙匕首」係 1.0 少數能滿暴擊流派；遊俠「銳眼冰霜射擊 (Fubgun)」則以冰爆速刷＋彈幕完美狙擊秒王稱霸 1.0 弓系！
 
 ---
 
@@ -27,6 +27,7 @@
 | [07-duelist-master-at-arms-cyclone.md](./07-duelist-master-at-arms-cyclone.md) | **第二職業：萬兵之王 (`Master at Arms`) 旋風斬／充能斬完整中文攻略**（Ronarray 1.0.1 版：雙武器組 Set 1/3、3 階段連線、昇華、裝備 Regex、排錯清單） |
 | [08-mercenary-pohx-permafrost-tactician-witchhunter.md](./08-mercenary-pohx-permafrost-tactician-witchhunter.md) | **第三職業：傭兵「戰術家 → 女巫獵人」Pohx 永凍碎冰流中文攻略**（1.0 SSF 友好：單弩鎖雙武器組、精魂階梯、巫術護盾轉型、6詞做弩、群魔殿＆Regex） |
 | [09-monk-chayula-chaos-dagger-shades.md](./09-monk-chayula-chaos-dagger-shades.md) | **第四職業：武僧「夏烏拉侍僧」混沌雙匕首幽影流中文攻略**（CaptainLance9 1.0 版：暗影刺客小號偷雙匕首、Set 2 絕望快照、夏烏拉龍捲風、日蝕幽影、CI 終局轉型） |
+| [10-ranger-fubgun-ice-shot-deadeye.md](./10-ranger-fubgun-ice-shot-deadeye.md) | **第五職業：遊俠「銳眼」Fubgun 冰霜射擊中文全攻略**（1.0 開荒＋異界 Hybrid/Uber：閃電箭過渡、Lv16反曲弓、彈幕完美狙擊、希望之焰Set 2、4部位手工製作＆Act 1/2+ Regex） |
 | [sources.md](./sources.md) | 線上最新參考資料與開服後追蹤更新連結（Maxroll / Mobalytics / PoE-Vault / PoE2DB） |
 
 ---

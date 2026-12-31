@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>POE2 1.0 四職業互動攻略面板｜獄火師 & 萬兵之王 & 傭兵永凍 & 夏烏拉匕首</title>
+  <title>POE2 1.0 五職業互動攻略面板｜獄火師 & 萬兵之王 & 傭兵永凍 & 夏烏拉匕首 & 銳眼冰射</title>
   <style>
     :root, [data-theme="dark"] {
       --bg: #0f1117;
@@ -148,10 +148,11 @@
           <button class="btn class-btn" data-class="infernalist" aria-pressed="false">🔥 職業一：獄火師</button>
           <button class="btn class-btn" data-class="duelist" aria-pressed="false">⚔️ 職業二：萬兵之王 (旋風斬)</button>
           <button class="btn class-btn" data-class="merc" aria-pressed="false">❄️ 職業三：傭兵 戰術家→女巫獵人</button>
-          <button class="btn class-btn" data-class="chayula" aria-pressed="true">🟣 職業四：武僧 夏烏拉混沌雙匕首</button>
+          <button class="btn class-btn" data-class="chayula" aria-pressed="false">🟣 職業四：武僧 夏烏拉混沌雙匕首</button>
+          <button class="btn class-btn" data-class="deadeye" aria-pressed="false">🏹 職業五：遊俠 銳眼冰霜射擊</button>
         </div>
         <div class="row" style="gap:8px;">
-          <span class="small muted">更新：2026-12-27 (1.0.1)</span>
+          <span class="small muted">更新：2026-12-31 (1.0.1)</span>
           <button id="theme-toggle" class="btn btn-sm" title="切換深/淺色主題">☀️ 淺色</button>
         </div>
       </div>
@@ -208,6 +209,14 @@
         <button class="btn tab-btn" data-tab="chayula-gems" aria-selected="false" role="tab">💎 寶石連線 & Lineage</button>
         <button class="btn tab-btn" data-tab="chayula-asc" aria-selected="false" role="tab">🏛️ 夏烏拉昇華 & CI 防禦</button>
         <button class="btn tab-btn" data-tab="chayula-gear" aria-selected="false" role="tab">🗡️ 裝備 / 任務 / Regex</button>
+        <button class="btn tab-btn" data-tab="atlas" aria-selected="false" role="tab">🗺️ 輿圖 1→30 & 五大刷D圖</button>
+      </nav>
+
+      <nav id="nav-deadeye" class="tabs hidden" role="tablist">
+        <button class="btn tab-btn" data-tab="deadeye-flow" aria-selected="true" role="tab">🏹 開荒與打王循環</button>
+        <button class="btn tab-btn" data-tab="deadeye-gems" aria-selected="false" role="tab">💎 技能連線 & 優先次序</button>
+        <button class="btn tab-btn" data-tab="deadeye-asc" aria-selected="false" role="tab">🏛️ 銳眼昇華 & 防禦/回藍</button>
+        <button class="btn tab-btn" data-tab="deadeye-gear" aria-selected="false" role="tab">🛠️ 裝備 / 製作 / Regex</button>
         <button class="btn tab-btn" data-tab="atlas" aria-selected="false" role="tab">🗺️ 輿圖 1→30 & 五大刷D圖</button>
       </nav>
     </header>
@@ -1089,6 +1098,191 @@
       </div>
     </section>
 
+
+    <!-- ========================================================= -->
+    <!-- CLASS 5: RANGER (FUBGUN ICE SHOT DEADEYE 1.0) -->
+    <!-- ========================================================= -->
+    <section id="tab-deadeye-flow" class="tab-panel hidden stack">
+      <div class="card stack-sm">
+        <div class="row divider">
+          <div>
+            <h2>🏹 Fubgun 1.0 遊俠「銳眼 冰霜射擊 (Ice Shot Deadeye)」全攻略總覽</h2>
+            <p class="small muted" style="margin:2px 0 0;">整合 Fubgun 開荒 (12/18) ＋ 異界終局 Hybrid Swap / Uber (12/20)：全場冰爆神速清圖 ＋ 彈幕完美狙擊一箭秒王！</p>
+          </div>
+          <div class="badges">
+            <span class="badge tag-new">1.0 最強弓系開荒/打寶</span>
+            <span class="badge tag-rework">彈幕＋完美狙擊秒王</span>
+            <span class="badge tag-set3">頂配可轉單鍵冰霜射擊</span>
+          </div>
+        </div>
+        <div class="subcard stack-sm">
+          <div class="row">
+            <strong style="color:var(--primary);">🧭 Act 1 順暢起手 & 換弓存貨黃金時間表</strong>
+            <span class="badge tag-removed">Lv 24 前切勿用掉 Lv 6 / Lv 7 技能原石！</span>
+          </div>
+          <ol class="small muted">
+            <li><strong>Act 1 必打王順序：</strong><code>吞噬者 Devourer (泥濘巢穴)</code> ＞ <code>貝拉 Beira (清風林)</code> ＞ <strong><code>阿蕾涅 Areagne (格雷林小屋 · 必打掉輔助！)</code></strong> ＞ <code>鏽王 Rust King (赤谷)</code>。</li>
+            <li><strong>開荒換弓 3 節點：</strong>Lv 5 赤谷必換 <strong><code>短弓 (Shortbow)</code></strong>（每換弓/箭袋即點蛻變＋增幅）→ Lv 11 換高 DPS <strong><code>守望弓 (Warden Bow)</code></strong>（<strong>唔好花通貨改造！</strong>）→ <strong>Lv 16 集中所有工匠/崇高/富豪/點金打造 6 詞綴＋雙洞 <code>反曲弓 (Recurve Bow)</code></strong>！</li>
+            <li><strong>藥劑更新節點：</strong>每到 <code>Lv 10 / 16 / 23 / 30 / 40 / 50 / 60</code> 即刻搵商人換新一階血藍瓶！血瓶必洗 <strong><code>#% 回復量立即套用</code></strong>，藍瓶搵回復量提升／每秒自動充能。</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="card stack-sm">
+        <div class="row">
+          <h2>🎮 三階段實戰連招循環與爆發教學（點擊切換）</h2>
+          <div class="badges">
+            <button class="btn btn-sm rstage-pill" data-rstage="act1" aria-pressed="false">⚡ Lv 1–13（閃電箭＋避雷針）</button>
+            <button class="btn btn-sm rstage-pill" data-rstage="mid" aria-pressed="false">❄️ Lv 14–60（冰霜射擊＋狙擊）</button>
+            <button class="btn btn-sm rstage-pill" data-rstage="endgame" aria-pressed="true">🏹 異界 Hybrid / 單鍵終局</button>
+          </div>
+        </div>
+        <div id="deadeye-stage-detail"></div>
+      </div>
+
+      <div class="card stack-sm">
+        <div class="row divider">
+          <h2>⚔️ 雙武器組配置（Weapon Set 1 主戰弓 vs Set 2 希望之焰＋冰凍印記）</h2>
+          <span class="badge tag-set3">希望之焰取代龍捲風射擊！</span>
+        </div>
+        <div class="grid-2 small">
+          <div class="subcard stack-sm">
+            <div class="row"><strong style="color:var(--error);">🔴 Weapon Set 1（最高 DPS 物理/元素主弓）</strong><span class="badge tag-new">插高階鋼鐵符文</span></div>
+            <div><strong>綁定技能：</strong><code>冰霜射擊</code>、<code>狙擊</code>、<code>冰尖箭矢</code>、<code>彈幕</code>、<code>冰霜之捷</code>、<code>鬼魂之舞</code>、<code>幻影弓手</code>、<code>幻影銳眼</code>。</div>
+            <div class="muted">全數 DPS 技能綁 Set 1；配高點傷／弓傷／投射物速度箭袋（箭袋有投射物速度必點天賦 <code>羽箭 Feathered Fletching</code>！）。</div>
+          </div>
+          <div class="subcard stack-sm">
+            <div class="row"><strong style="color:#38bdf8;">🔵 Weapon Set 2（希望之焰 The Flame of Hope）</strong><span class="badge tag-set3">綁熾熱漩渦 & 冰凍印記</span></div>
+            <div><strong>綁定技能：</strong><strong><code>熾熱漩渦 (Blazing Vortex)</code></strong>（由 Lv 50 暗金弓 <code>The Flame of Hope</code> 賦予，前期未有前用 <code>龍捲風射擊</code>）＋ <strong><code>冰凍印記 (Freezing Mark)</code></strong>！</div>
+            <div class="muted">Set 2 專配印記／技能強化天賦點，切副手放完 <code>熾熱漩渦</code>＋<code>冰凍印記</code>（20 秒長駐增益）即自動切返 Set 1 輸出！</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card stack-sm">
+        <div class="row">
+          <div>
+            <h2>✅ 銳眼冰霜射擊 6 步核心檢查清單</h2>
+            <p class="small muted" style="margin:2px 0 0;">打勾進度自動儲存並同步到右上角（防禦脆、斷藍或秒唔到王必查！）：</p>
+          </div>
+          <div class="row" style="gap:8px;">
+            <span id="deadeye-check-progress" class="badge mono tag-rework">0 / 6</span>
+            <button id="reset-deadeye-check" class="btn btn-sm">重置</button>
+          </div>
+        </div>
+        <div id="deadeye-check-list" class="stack-sm"></div>
+      </div>
+    </section>
+
+    <section id="tab-deadeye-gems" class="tab-panel hidden stack">
+      <div class="card stack-sm">
+        <div class="row divider">
+          <div>
+            <h2>💎 技能寶石與輔助連線（開荒 Act 1–6 / 異界 Hybrid 10 組全連線）</h2>
+            <p class="small muted" style="margin:2px 0 0;">輔助均按優先次序排列（未滿 6 連刪最後一粒）！⚠️ <strong>嚴禁用 <code>元素武裝 III</code>，只用 <code>元素武裝 II</code>！</strong></p>
+          </div>
+          <div class="badges">
+            <button class="btn btn-sm rgem-pill" data-rgem="leveling" aria-pressed="false">🌱 開荒 Act 1–6</button>
+            <button class="btn btn-sm rgem-pill" data-rgem="endgame" aria-pressed="true">❄️ 異界 Hybrid (120精魂)</button>
+          </div>
+        </div>
+        <div id="deadeye-gems-grid" class="grid-2"></div>
+        <div id="deadeye-gems-notes" class="subcard stack-sm small"></div>
+      </div>
+    </section>
+
+    <section id="tab-deadeye-asc" class="tab-panel hidden stack">
+      <div class="card stack-sm">
+        <div class="row divider">
+          <div>
+            <h2>🏛️ 銳眼 (Deadeye) 4 試煉昇華順序</h2>
+            <p class="small muted" style="margin:2px 0 0;">屬性口訣：缺咩點咩，默認點敏捷，<strong>到 <code>161 Dex</code> 後剩餘屬性點全部改點力量 (STR) 撐最大生命！</strong></p>
+          </div>
+          <span class="badge tag-new">近距專精 → 無盡彈藥 → 聚風 → 幻影銳眼</span>
+        </div>
+        <div id="deadeye-asc-grid" class="grid-2"></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card stack-sm">
+          <h3 class="divider">🛡️ 異界 Hybrid Swap 防禦核心 & 💧 弓手回藍 3 大對策</h3>
+          <div class="subcard small">
+            <strong style="color:var(--primary);">🪖 防禦鐵三角：高 ES 頭 ＋ 高閃避胸 ＋ 20%Q 鬼魂之舞</strong>
+            <p class="muted" style="margin:4px 0 0;">天賦點 <strong><code>詭計面具 (Subterfuge Mask)</code></strong>（買 <strong>450–500+ ES 頭盔</strong>兼補智慧）＋ <strong><code>野獸之皮 (Beastial Skin)</code></strong>（最高純閃避胸甲插高階鋼鐵符文）＋ <strong><code>鬼魂之舞 (Ghost Dance)</code> 20% 品質</strong>（唯一 ES 回復來源！）。三抗 75%、混抗 30–50%。</p>
+          </div>
+          <div class="subcard small">
+            <strong style="color:var(--success);">💧 回藍必備：插 1 粒「擊殺回復 2% 魔力」珠寶！</strong>
+            <p class="muted" style="margin:4px 0 0;">⚠️ 冰霜射擊主玩元素傷，<strong>物理偷魔係廢詞！</strong>Fubgun 三選一解法：① 普通高回復藍水＋2%擊殺回魔珠寶；② 花 3 點天賦點 <strong><code>保守施法 (Conservative Casting)</code></strong>；③ 把風舞者換 <strong><code>魔力痕跡 (Mana Remnants)</code></strong>（串和諧痕跡 II＋痕跡效能 III＋卡塔爾的恢復，需搭 <code>Dialla's Desire</code> 或點 1 點捷保留）。</p>
+          </div>
+        </div>
+
+        <div class="card stack-sm">
+          <h3 class="divider">❓ 實戰 Q&A & Fubgun 進階提醒</h3>
+          <div class="subcard small">
+            <strong style="color:var(--primary);">Q1：<code>狙擊 (Snipe)</code> 完美時機 (Perfect Timing) 點捉？</strong>
+            <p class="muted" style="margin:4px 0 0;">按住蓄力約 <strong>3 秒</strong>時角色身上會有<strong>閃光動畫特效</strong>，見到閃光即刻鬆手！一定要喺 <strong>Boss 被凍結</strong>狀態下配 <code>彈幕 (Barrage)</code> 放（彈幕會複製完美時機），否則傷害大跌！</p>
+          </div>
+          <div class="subcard small">
+            <strong style="color:var(--primary);">Q2：點解攻略天賦見到 5 粒珠寶但我只有 4 個孔？</strong>
+            <p class="muted" style="margin:4px 0 0;">日常輸出項鍊塗油揀 <strong><code>磨利之刃 (Honed Blade)</code></strong>；如果跟 Uber 終局要插第 5 粒珠寶，項鍊塗油改為 <strong><code>Zarokh's Gift</code></strong> 會額外送 1 個珠寶孔！</p>
+          </div>
+          <div class="subcard small">
+            <strong style="color:var(--primary);">Q3：暗金藍瓶食唔食到天賦 <code>Imbibed Power</code>？</strong>
+            <p class="muted" style="margin:4px 0 0;"><strong>唔會！</strong>該天賦條件為「若近期使用過藥劑」，而標註「無法主動使用」嘅暗金藍瓶唔會觸發。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-deadeye-gear" class="tab-panel hidden stack">
+      <div class="card stack-sm">
+        <div class="row">
+          <div>
+            <h2>🔍 Fubgun 專屬商人篩選 Regex（Act 1 / Act 2+ 一鍵複製）</h2>
+            <p class="small muted" style="margin:2px 0 0;">配合官方開荒過濾器（登入官網 Follow 即同步遊戲）：<a href="https://www.pathofexile.com/item-filter/orPBmkto" target="_blank" style="color:var(--primary);">pathofexile.com/item-filter/orPBmkto</a></p>
+          </div>
+          <div class="badges">
+            <button id="copy-deadeye-regex1" class="btn btn-primary btn-sm">📋 複製 Act 1 Regex</button>
+            <button id="copy-deadeye-regex2" class="btn btn-sm">📋 複製 Act 2+ Regex</button>
+          </div>
+        </div>
+        <div class="small muted" style="font-weight:700;">Act 1 商人 Regex：</div>
+        <pre id="deadeye-regex-code1">"!Mace|Staff|Spear|Cross|Plate|Cuira|Robe|Raime|Vest|Mantl|Raise|Parry" "s: (am|ri|be|bow)|movem|[edgl] to.att|[3-9]\d% to.*Bow Skill|[2-4]\d% to.*res|[5-9]\d to.*life|to.*(int|str)"</pre>
+        <div class="small muted" style="font-weight:700;">Act 2+ 商人 Regex：</div>
+        <pre id="deadeye-regex-code2">"!Mace|Staff|Spear|Cross|Plate|Cuira|Greathe|Mitts|Greav|Robe|Raime|Circle|Tiara|Vest|Mantl|Crown|Cuffs|Raise|Parry" "s: (am|ri|be|bow)|movem|to.*(int|str)|[edgl] to.att|[3-9]\d% to.*Bow Skill|[2-4]\d% to.*res|[5-9]\d to.*life"</pre>
+      </div>
+
+      <div class="card stack-sm">
+        <div class="row divider">
+          <div>
+            <h2>🛠️ Fubgun 1.0 四大核心部位手工製作指南（點擊切換部位）</h2>
+            <p class="small muted" style="margin:2px 0 0;">涵蓋 1.0 製作改動後最實用嘅弓、箭袋（平價＋破裂頂配）、+3 項鍊與詭計面具 ES 頭盔製作流程！</p>
+          </div>
+          <div class="badges">
+            <button class="btn btn-sm rcraft-pill" data-rcraft="bow" aria-pressed="true">🏹 弓 (ilvl 75)</button>
+            <button class="btn btn-sm rcraft-pill" data-rcraft="quiver" aria-pressed="false">🎯 箭袋 (ilvl 75)</button>
+            <button class="btn btn-sm rcraft-pill" data-rcraft="amulet" aria-pressed="false">📿 +3 項鍊 (ilvl 80/82)</button>
+            <button class="btn btn-sm rcraft-pill" data-rcraft="helmet" aria-pressed="false">🪖 ES 頭盔 (ilvl 78)</button>
+          </div>
+        </div>
+        <div id="deadeye-craft-detail"></div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card stack-sm">
+          <h3 class="divider">🏹 裝備詞綴優先順序 & 終局暗金目標</h3>
+          <div id="deadeye-gear-list" class="stack-sm"></div>
+        </div>
+        <div class="card stack-sm">
+          <h3 class="divider">✅ Fubgun 指定章節永久任務獎勵</h3>
+          <div id="deadeye-quest-list" class="stack-sm"></div>
+          <div class="subcard small muted">
+            <strong style="color:var(--primary);">💰 開荒經濟小貼士：</strong>帶品質武器必拆磨刀石 (Whetstones)、帶洞裝可拆工匠石；<strong>所有黃裝 (Rares) 寧願賣商人換金幣</strong>，儲到 Act 3 / Act 4 賭博抽極品弓同鞋！
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- Footer Markdown Docs Links -->
     <footer class="card" style="padding:14px 18px;">
       <div class="row">
@@ -1104,6 +1298,7 @@
           <a href="./07-duelist-master-at-arms-cyclone.md">07-萬兵之王旋風斬</a>
           <a href="./08-mercenary-pohx-permafrost-tactician-witchhunter.md">08-傭兵永凍碎冰</a>
           <a href="./09-monk-chayula-chaos-dagger-shades.md">09-夏烏拉混沌匕首</a>
+          <a href="./10-ranger-fubgun-ice-shot-deadeye.md">10-銳眼冰霜射擊</a>
           <a href="./sources.md">參考來源</a>
         </div>
       </div>
@@ -2210,6 +2405,12 @@
         if (lbl) lbl.textContent = "夏烏拉起手檢查";
         if (txt) txt.textContent = `${done} / ${CHAYULA_CHECKLIST.length}`;
         if (pct) pct.textContent = `${p}%`;
+      } else if (activeClass === "deadeye") {
+        const done = DEADEYE_CHECKLIST.filter(i => deadeyeCheckState[i.id]).length;
+        const p = Math.round((done / DEADEYE_CHECKLIST.length) * 100);
+        if (lbl) lbl.textContent = "銳眼核心檢查";
+        if (txt) txt.textContent = `${done} / ${DEADEYE_CHECKLIST.length}`;
+        if (pct) pct.textContent = `${p}%`;
       } else {
         const all = CHECKLIST_DATA.flatMap(g => g.items);
         const done = all.filter(i => checkedMap[i.id]).length;
@@ -2279,6 +2480,7 @@
       const navDue = document.getElementById("nav-duelist");
       const navMerc = document.getElementById("nav-merc");
       const navChayula = document.getElementById("nav-chayula");
+      const navDeadeye = document.getElementById("nav-deadeye");
       const hTitle = document.getElementById("header-title");
       const hSub = document.getElementById("header-subtitle");
       const hBadge = document.getElementById("header-class-badge");
@@ -2287,6 +2489,7 @@
       if (navDue) navDue.classList.add("hidden");
       if (navMerc) navMerc.classList.add("hidden");
       if (navChayula) navChayula.classList.add("hidden");
+      if (navDeadeye) navDeadeye.classList.add("hidden");
 
       if (cls === "duelist") {
         if (navDue) navDue.classList.remove("hidden");
@@ -2306,6 +2509,12 @@
         if (hSub) hSub.textContent = "基於 CaptainLance9 1.0 (12/21) Lv97 實戰攻略：開局暗影刺客偷雙匕首＋暗影斗篷 → 紫炎 +100%+ 額外混沌傷 ＋ 夏烏拉龍捲風 ＋ 日蝕幽影複製 ＋ Weapon Set 2 絕望快照 → CI 終局！";
         if (hBadge) hBadge.textContent = "CaptainLance9 · 滿暴混沌雙匕首";
         activateTabInNav("nav-chayula", "chayula-flow");
+      } else if (cls === "deadeye") {
+        if (navDeadeye) navDeadeye.classList.remove("hidden");
+        if (hTitle) hTitle.textContent = "🏹 POE2 1.0 遊俠：銳眼 冰霜射擊 (Fubgun) 中文全攻略面板";
+        if (hSub) hSub.textContent = "整合 Fubgun 1.0 開荒 (12/18) ＋ 異界 Hybrid / Uber 終局 (12/20)：Act 1 閃電箭過渡 → Lv 16 6詞反曲弓 → 冰霜射擊＋彈幕完美狙擊秒王 ＋ 希望之焰副手 ＋ 四部位製作指南！";
+        if (hBadge) hBadge.textContent = "Fubgun 1.0 · 開荒至異界製作";
+        activateTabInNav("nav-deadeye", "deadeye-flow");
       } else {
         if (navInf) navInf.classList.remove("hidden");
         if (hTitle) hTitle.textContent = "🔥 POE2 1.0 獄火師 召喚大軍 (Maxroll · Helm Breaker 12/29 最新版)";
@@ -2975,13 +3184,354 @@
     renderMercAsc();
     renderMercUniques();
 
+
+    // =========================================================
+    // CLASS 5: RANGER (FUBGUN ICE SHOT DEADEYE 1.0)
+    // =========================================================
+    const DEADEYE_STAGES = {
+      act1: {
+        title: "⚡ Lv 1–13 開荒過渡：閃電箭矢 ＋ 避雷針 ＋ 寒霜爆（Ice Shot 要 Lv 14 先解鎖）",
+        badge: "Act 1 必殺阿蕾涅拎輔助",
+        badgeCls: "tag-rework",
+        req: "先拿【避雷針】再拿【寒霜爆】（清風林傳點旁小營地寶箱必掉 Lv 1 原石）；早期輔助順序：激勵 ＞ 元素武裝 I ＞ 集中效應 ＞ 第 2 粒元素武裝 I",
+        steps: [
+          "① 日常清怪：直接用【閃電箭矢 (Lightning Arrow)】自動連鎖清場，精魂 30 先開【閃電之捷 (Herald of Thunder)】。",
+          "② 打王起手：每 8 秒補一發【寒霜爆 (Frost Bomb)】施加 -20% 元素抗性（升到 Lv 3 用到 Act 2 中缺智慧就棄用）。",
+          "③ 打王爆發：王腳下先插 3–4 支【避雷針 (Lightning Rod)】，配【彈幕 (Barrage)】狂射【閃電箭矢】令箭矢喺王同避雷針之間瘋狂連鎖引爆！",
+          "④ 缺輔助換寶石技巧：前期只有 1 粒『元素武裝 I』或唔夠力量插 2 粒時，打王記得把『元素武裝 I』從閃電箭拆落去插【避雷針】！"
+        ],
+        tip: "⚠️ 重要警告：Lv 24 會做一次技能小切換，之前千祈唔好用掉任何 Lv 6 或 Lv 7 未雕琢原石！（可選副手帶低力法器用『猛撲 Pounce』趕路，Act 2–3 棄用）"
+      },
+      mid: {
+        title: "❄️ Lv 14–60 正式轉型：冰霜射擊清圖凍結 ＋ 冰凍印記 ＋ 彈幕完美狙擊秒王！",
+        badge: "Lv 16 做 6 詞反曲弓起飛",
+        badgeCls: "tag-new",
+        req: "Lv 14 解鎖【冰霜射擊】＋【狙擊】；Lv 16 集中工匠/崇高/富豪/點金整 6 詞雙洞【反曲弓】；Lv 31 轉開【冰霜之捷】＋【戰鬥狂怒】",
+        steps: [
+          "① 日常刷圖：【冰霜射擊 (Ice Shot)】配【冰霜之捷 (Herald of Ice)】大範圍凍結連鎖冰爆；未夠裝速凍時補一發【冰霜齊射 (Freezing Salvo)】快速拉滿凍結條！",
+          "② 狂怒球引擎：常駐精魂技【戰鬥狂怒 (Combat Frenzy)】，每次凍結敵人免費獲得 1 粒狂怒球（令【彈幕】下一次狙擊增傷高達 +20%！）。",
+          "③ 打王必做：先對 Boss 掛上【冰凍印記 (Freezing Mark)】（大幅加速凍結＋凍結時額外增傷；後續串『充能印記』再送高額感電！）。",
+          "④ 一箭融王連招：凍住隻王後即開【彈幕 (Barrage)】→ 按住【狙擊 (Snipe)】蓄力約 3 秒見閃光即放手（彈幕會完美複製完美時機，1–2 輪凍結直接秒王！）。"
+        ],
+        tip: "💡 跑速鞋係神！就算係藍裝跑速鞋都唔好換做冇跑速嘅黃鞋；打單一元素王可留各類抗性戒指臨時替換！"
+      },
+      endgame: {
+        title: "🏹 異界 Hybrid Swap / Uber 終局：希望之焰 Set 2 快照 ＋ 雙幻影轟炸 → 單鍵冰霜射擊！",
+        badge: "Fubgun Lv 92+ 實戰循環",
+        badgeCls: "tag-set3",
+        req: "項鍊 ≥ 30 精魂（120 精魂開 冰霜之捷30＋鬼魂之舞30＋幻影弓手60）＋ Set 2 裝備 Lv 50 暗金弓【希望之焰 (The Flame of Hope)】＋ 450–500+ ES 頭盔",
+        steps: [
+          "① 日常速刷：保持【冰凍印記 (Set 2)】20 秒長駐增益，全程只需狂射【冰霜射擊】配雙分身（幻影弓手＋4昇幻影銳眼）與冰霜之捷清屏；只有地圖王先出狙擊。",
+          "② 異界大王起手：先用 Set 2 預放【熾熱漩渦 (Blazing Vortex)】（由『希望之焰』賦予，前期用龍捲風射擊）並掛上【冰凍印記 (Set 2)】。",
+          "③ 凍結鋪墊：切返 Set 1 開【冰尖箭矢 (Ice-Tipped Arrows)】→ 狂射【冰霜射擊】直到 Boss 被凍結（打巔峰大王時把『分裂 Fork』換成『凍結 Freeze』！）。",
+          "④ 終極秒殺：確認場上仍有熾熱漩渦／龍捲風 → 按【彈幕 (Barrage)】→ 完美時機【狙擊 (Snipe)】一箭帶走！（Uber 終局神裝後可直接刪走狙擊，進化為單鍵冰霜射擊刷圖兼秒王！）"
+        ],
+        tip: "🛡️ 若你有 150 精魂，可放棄『冰尖箭矢』（或幻影弓手）加開『風舞者 Wind Dancer』增防或『戰鬥狂怒』補狂怒球！"
+      }
+    };
+
+    const DEADEYE_CHECKLIST = [
+      { id: "dc-areagne", text: "Act 1 必殺格雷林小屋「阿蕾涅 (Areagne)」拎輔助寶石，並留起工匠/崇高/富豪/點金到 Lv 16 打造 6 詞雙洞「反曲弓」。" },
+      { id: "dc-gem-lv24", text: "Lv 24 轉型前保留 Lv 6 / Lv 7 未雕琢技能原石，且切記「千萬唔好用元素武裝 III，只用元素武裝 II」！ " },
+      { id: "dc-set2", text: "Weapon Set 2 裝上「希望之焰 (The Flame of Hope)」並專綁【熾熱漩渦】與【冰凍印記】，所有 DPS 技全綁 Set 1。" },
+      { id: "dc-hybrid", text: "異界 Hybrid 防禦：天賦點【詭計面具】配 450–500+ ES 頭盔 ＋【野獸之皮】配極致高閃避胸甲 ＋【鬼魂之舞】升滿 20% 品質！" },
+      { id: "dc-mana", text: "弓手防斷藍：必插 1 粒「擊殺回復 2% 魔力」珠寶（物理偷魔係廢詞！），並視手感加點保守施法或轉開魔力痕跡。" },
+      { id: "dc-spirit", text: "項鍊湊至少 +30 精魂開齊 120 精魂（冰霜之捷 30＋鬼魂之舞 30＋幻影弓手 60），敏捷過 161 後全點力量撐血！" }
+    ];
+
+    const DEADEYE_GEMS = {
+      leveling: {
+        gems: [
+          { num: 1, name: "閃電箭矢 (Lightning Arrow) → Lv 14 換 冰霜射擊", tag: "Act 1 主力清怪", tagCls: "tag-new", supports: ["元素武裝 I (Elemental Armament I)", "激勵 (Innervate)"], note: "開荒自然連鎖清場；Lv 14 解鎖冰霜射擊、Lv 24 小換裝後全面轉冰系！" },
+          { num: 2, name: "避雷針 (Lightning Rod) → Lv 14 換 狙擊 (Snipe)", tag: "單體打王主力", tagCls: "tag-removed", supports: ["集中效應 (Concentrated Area)", "元素武裝 I (缺力量/寶石時打王從閃電箭拆過嚟！)"], note: "Act 1 插 3–4 支避雷針用閃電箭引爆；轉冰後改由【彈幕＋完美時機狙擊】秒王！" },
+          { num: 3, name: "寒霜爆 (Frost Bomb) → Lv 14+ 換 冰凍印記 / 冰霜齊射", tag: "破抗 & 凍結輔助", tagCls: "tag-rework", supports: ["寒霜爆：每 8 秒按一次減 -20% 抗（Act 2 中棄用）", "冰凍印記：充能印記 (Charged Mark) 掛感電"], note: "清風林傳點旁小營地寶箱固定掉 Lv 1 原石，打吞噬者／貝拉前就拎齊避雷針＋寒霜爆！" },
+          { num: 4, name: "閃電之捷 (Herald of Thunder) → Lv 31 換 冰霜之捷", tag: "精魂 30", tagCls: "tag-set3", supports: ["集中效應 (Concentrated Area)", "Lv 31 換冰霜之捷＋戰鬥狂怒 (Combat Frenzy)"], note: "Lv 31 前先開閃電之捷，Lv 31 會有第 2 粒精魂原石轉冰霜之捷＋戰鬥狂怒。" },
+          { num: 5, name: "彈幕 (Barrage) & 感電箭 / 猛撲 (選配)", tag: "爆發倍增 & 趕路", tagCls: "tag-nerf", supports: ["彈幕：配避雷針或複製完美狙擊時機！", "猛撲 (Pounce)：副手帶低力法器趕路，Act 2–3 可棄"], note: "唔想按太多掣可直接跳過猛撲；感電箭作 Act 1 輔助控制。" }
+        ],
+        notes: [
+          "🎯 <strong>Act 1 早期輔助順序</strong>：<code>激勵 (Innervate)</code>（殺吞噬者）＞ <code>元素武裝 I</code>（殺阿蕾涅）＞ <code>集中效應</code> ＞ 第 2 粒 <code>元素武裝 I</code>。",
+          "⚠️ <strong>存寶石防呆</strong>：Lv 24 會進行冰系切換，之前<strong>絕對唔好用掉 Lv 6 / Lv 7 未雕琢技能原石</strong>！"
+        ]
+      },
+      endgame: {
+        gems: [
+          { num: 1, name: "冰霜射擊 (Ice Shot)", tag: "Set 1 · 6連第2順位", tagCls: "tag-new", supports: ["元素武裝 II", "寒冰咬噬 II (Ice Bite II)", "疾速攻擊 II", "分裂 (Fork) ※巔峰王換凍結 Freeze", "重型投射物 II"], note: "日常清圖＋凍結王主技；Uber 終局神裝後可直接做單鍵全能技。" },
+          { num: 2, name: "狙擊 (Snipe)", tag: "Set 1 · ★ 6連第1順位", tagCls: "tag-removed", supports: ["元素武裝 II", "集中效應", "元素專注 (Elemental Focus)", "機會之窗 II (Window of Opportunity II)", "重型投射物 II"], note: "Boss 被凍結時配彈幕放完美時機（蓄力約 3 秒閃光鬆手），一箭秒王！" },
+          { num: 3, name: "熾熱漩渦 (Blazing Vortex)", tag: "Set 2 · 希望之焰賦予", tagCls: "tag-set3", supports: ["多重射擊 II (Multishot II)", "冷卻恢復 II", "耐久 II (Durability II)", "集中效應"], note: "由 Lv 50 暗金弓『希望之焰』自帶，取代龍捲風射擊幫王增傷！" },
+          { num: 4, name: "冰尖箭矢 (Ice-Tipped Arrows)", tag: "Set 1 · 可換精魂技", tagCls: "tag-rework", supports: ["範圍擴大 II", "元素武裝 II", "短引信 I (Short Fuse I)", "遠射 II (Longshot II)"], note: "若你有 150 精魂且缺格仔，可放棄此技換『風舞者』或『戰鬥狂怒』。" },
+          { num: 5, name: "冰凍印記 (Freezing Mark)", tag: "Set 2 · ★ 品質第1順位", tagCls: "tag-set3", supports: ["激勵 (Innervate)", "充能印記 (Charged Mark)", "永恆印記 (Eternal Mark)", "延長持續時間 II"], note: "刷圖長駐 20 秒增益，打王同時掛凍結加速＋巨額感電！" },
+          { num: 6, name: "彈幕 (Barrage)", tag: "Set 1 · 複製完美狙擊", tagCls: "tag-new", supports: ["冷卻恢復 II", "永續充能 (Perpetual Charge)", "快速施法 II"], note: "開彈幕再放狙擊會複製完美時機判定，傷害幾何級爆發。" },
+          { num: 7, name: "冰霜之捷 (Herald of Ice)", tag: "精魂 30 · 6連第3順位", tagCls: "tag-new", supports: ["範圍擴大 II", "元素武裝 II", "遠射 II", "冰冷調諧 (Cold Attunement)", "元素專注"], note: "刷圖全螢幕連鎖冰爆清屏引擎！品質優先第 2 位。" },
+          { num: 8, name: "鬼魂之舞 (Ghost Dance)", tag: "精魂 30 · ★ 必須 20% 品質！", tagCls: "tag-removed", supports: ["冷卻恢復 II"], note: "Hybrid Swap 唯一 ES 回復來源，一定要打滿 20% 品質！" },
+          { num: 9, name: "幻影弓手 (Mirage Archer)", tag: "精魂 60", tagCls: "tag-rework", supports: ["冰霜射擊", "元素武裝 II", "審慎 (Deliberation)", "重型投射物 II", "冷卻恢復 II"], note: "免費多一隻自動射冰霜射擊嘅分身；唔鍾意亦可換風舞者／戰鬥狂怒。" },
+          { num: 10, name: "幻影銳眼 (Mirage Deadeye)", tag: "4 昇華自帶", tagCls: "tag-new", supports: ["冰霜射擊", "元素武裝 II", "重型投射物 II", "審慎", "冷卻恢復 II"], note: "4 昇解鎖第二隻冰霜射擊分身，刷圖與單體輸出再上一個台階！" }
+        ],
+        notes: [
+          "⭐ <strong>6 連優先次序</strong>：<code>狙擊 (Snipe)</code> ＞ <code>冰霜射擊</code> ＞ <code>冰霜之捷</code>。｜<strong>20% 品質優先次序</strong>：<code>冰凍印記</code> ＞ <code>冰霜之捷</code> ＞ <code>狙擊</code> ＞ <code>冰霜射擊</code>（＋<strong><code>鬼魂之舞</code> 必 20%Q</strong>！）。",
+          "🚫 <strong>重大警告</strong>：千祈唔好用 <code>元素武裝 III (Elemental Armament III)</code>，<strong>只用 Level II</strong>！打巔峰王前記得把冰霜射擊嘅 <code>Fork</code> 換成 <code>Freeze</code>！"
+        ]
+      }
+    };
+
+    const DEADEYE_ASC = [
+      { order: "1 昇 · Act 2", choice: "近距投射物專精 (Point Blank)", node: "Projectile Proximity Specialisation", cls: "tag-new", desc: "近中距離投射物大量更多傷害，開荒打王爆發最直接嘅首選昇華！" },
+      { order: "2 昇 · Act 3", choice: "無盡彈藥", node: "Endless Munitions", cls: "tag-rework", desc: "額外投射物令冰霜射擊清圖範圍、凍結覆蓋率與冰爆連鎖全面起飛！" },
+      { order: "3 昇 · Act 4/異界", choice: "聚風 (順風 Tailwind)", node: "Gathering Winds", cls: "tag-set3", desc: "極速疊滿順風，帶來頂級跑速、攻速與閃避率，速刷手感拉滿！" },
+      { order: "4 昇 · 終局", choice: "幻影銳眼", node: "Mirage Deadeye", cls: "tag-removed", desc: "自帶專屬 6 連冰霜射擊幻影分身，配合幻影弓手形成雙分身冰霜彈幕！" }
+    ];
+
+    const DEADEYE_CRAFTS = {
+      bow: {
+        title: "🏹 做弓（ilvl 75 · 首選底材 Obliterator Bow 或 Warmonger Bow）",
+        badge: "插高階鋼鐵符文最高 DPS",
+        badgeCls: "tag-new",
+        steps: [
+          "① 買或拾取底材，用蛻變石/增幅石洗出高 <code>% 物理傷害 (%phys)</code>（記得先增幅補滿 2 條詞綴）。",
+          "② 使用 <strong><code>高階磨損精髓 (Greater Essence of Abrasion)</code></strong>，必定賦予 T3 物理點傷。",
+          "③ 使用 <strong><code>左旋死靈預兆 (Sinistral Necromancy)</code> ＋ <code>顎骨 (Jawbone)</code></strong> 揭露前綴（視市價搭深淵迴響），目標揭出高階元素點傷（<strong>冰冷最佳</strong>）。",
+          "④ 按弓嘅底子好壞，用 <strong><code>高階/完美崇高石</code> ＋ <code>高階崇高預兆 (Omen of Greater Exaltation)</code></strong> 填滿最後 2 條詞綴！"
+        ]
+      },
+      quiver: {
+        title: "🎯 做箭袋（ilvl 75 · 平價版 vs 頂配破裂版）",
+        badge: "目標 3–4 條輸出詞",
+        badgeCls: "tag-rework",
+        steps: [
+          "【平價版】① 完美蛻變/增幅洗出 2 好詞（前綴點傷/弓傷 ＋ 後綴 +1/暴/攻速）→ ② 完美富豪賭第 3 好詞（中壞詞可用高階混沌賭 1/3 救）→ ③ <strong><code>右旋死靈 + 顎骨</code></strong>（3 GG 詞再配深淵迴響）→ ④ 中好後綴用完美崇高＋雙崇高預兆收尾。",
+          "【頂配破裂版】若洗中 <strong><code>+2 等級/暴擊</code> ＋ <code>T1 點傷</code></strong>，用顎骨點後綴拼 1/3 <strong>破裂 (Fracture)</strong>！",
+          "【破裂中點傷後】前綴先崇高 1 詞，再用 <strong><code>歇斯底里精髓 (Essence of Hysteria)</code> ＋ <code>左旋結晶精髓 (Sinistral Crystal)</code></strong> 100% 必出弓傷前綴！",
+          "【最後收尾】最後前綴拍完美崇高（祈禱唔中命中）；湊齊 5 GG 詞後用深淵迴響＋光明預兆洗最後一條後綴直到出暴擊或攻速！"
+        ]
+      },
+      amulet: {
+        title: "📿 做項鍊（ilvl 80，或 ilvl 82 出 T1 抗性 · 高穩定度頂配流）",
+        badge: "必備 ≥ 30 精魂 ＋ +3 投射物",
+        badgeCls: "tag-set3",
+        steps: [
+          "① 買或自己破裂一條 <strong><code>+3 投射物等級</code></strong> 項鍊 → 剝離到只剩 2 詞（破裂＋隨機）→ 混沌石洗出 <strong>T1 或 T2 精魂 (Spirit)</strong>。",
+          "② 用 <strong><code>右旋崇高 (Dextral Exaltation)</code> ＋ 1 崇高</strong>加 1 條後綴 → 用 <strong><code>右旋結晶 (Dextral Crystallisation)</code> ＋ <code>強化精髓 (Essence of Enhancement)</code></strong>。",
+          "③ 用目標元素催化劑（<code>Tul / Xoph / Esh</code>）塗滿 20% 品質 → 用 <strong><code>完美崇高 + 右旋崇高 + 催化崇高 (Catalysing Exaltation)</code></strong> 高機率中抗性（中抗就重複一次！唔中好詞就剝離或鎖骨＋右旋死靈＋光明預兆清走再嚟）。",
+          "④ 最後用 <strong><code>鎖骨 (Collarbone) + 深淵迴響 + 光明預兆</code></strong> 洗出最後一條理想前綴！日常塗油 <code>磨利之刃 (Honed Blade)</code>。"
+        ]
+      },
+      helmet: {
+        title: "🪖 做高 ES 頭盔（ilvl 78 · 目標 450–500+ ES 配詭計面具）",
+        badge: "平價穩陣 / 拚三 T1 前綴",
+        badgeCls: "tag-removed",
+        steps: [
+          "【平價穩陣法】① 洗出 <strong>T1 <code>+能量護盾</code></strong> → ② 用 <strong><code>高階強化精髓 (Greater Essence of Enhancement)</code></strong> → ③ <strong><code>左旋死靈 + 保存肋骨 (Preserved Rib)</code></strong> 揭出任何複合 <code>%ES</code> → ④ 若複合係 T1 用完美崇高＋高階崇高預兆，否則高階崇高補滿後綴。",
+          "【平價隨機三 T1 法】洗出 T1 <code>%ES</code> 或 <code>+ES</code>（配好後綴抗/暴/稀有度用抗性或稀有度精髓）→ <code>左旋死靈 + 保存肋骨</code> ＋ 高階崇高＋預兆；中 T1–T3 複合前綴用深淵迴響拚高階！",
+          "【終極收尾】前後綴極品時，<strong>先打好插槽</strong>再使用 <strong><code>瓦爾灌注器 (Vaal Infusers)</code></strong>（有機會腐化但唔會變廢！）。"
+        ]
+      }
+    };
+
+    const DEADEYE_GEAR = [
+      { title: "弓 (Set 1) & 希望之焰 (Set 2)", tag: "高階鋼鐵符文", cls: "tag-new", desc: "主手找最高總 DPS 元素/物理弓（開荒：<code>%物理</code>＞點傷＞攻速＞+投射物；<strong>開荒暴擊係廢詞</strong>）。副手 Set 2 必換 <strong><code>希望之焰 (The Flame of Hope)</code></strong> 取代龍捲風射擊。" },
+      { title: "箭袋 / 戒指 / 手套", tag: "物理偷魔係廢詞！", cls: "tag-removed", desc: "箭袋追 <code>+投射物等級</code>、點傷、弓傷/投射物速、攻速；戒指與手套專追<strong>高冰冷／物理攻擊點傷</strong>、攻速（手套）、血抗。" },
+      { title: "頭盔 (450–500+ ES) & 胸甲 (極致閃避)", tag: "Hybrid 防禦關鍵", cls: "tag-set3", desc: "頭盔配 <code>詭計面具</code> 追最高 ES＋補智慧；胸甲配 <code>野獸之皮</code> 追最高純閃避＋插 <code>高階鋼鐵符文</code>！" },
+      { title: "鞋子 / 項鍊 / 腰帶", tag: "獵首終局目標", cls: "tag-rework", desc: "鞋必追最高移動速度（開荒藍跑速鞋＞無跑速黃鞋）！項鍊必帶 <strong>≥ 30 精魂</strong> ＋ +投射物等級（塗油 <code>Honed Blade</code>）。腰帶血/力/抗 → 終局換 <strong><code>獵首 (Headhunter)</code></strong>！" },
+      { title: "珠寶 & 打寶稀有度", tag: "必插 2% 擊殺回魔", cls: "tag-new", desc: "必備 1 粒 <strong><code>2% 擊殺回魔</code></strong>；其餘追攻擊/元素/投射物傷、跑速、箭袋加成、攻速；終局配雙「額外傷害」<strong><code>井之心 (Heart of the Well)</code></strong>。不缺傷防時目標堆 <strong>100% 稀有度 (Rarity)</strong>！" }
+    ];
+
+    const DEADEYE_QUESTS = [
+      { loc: "Act 2 泰坦山谷獎章 (Medallion)", pick: "30% 護符充能獲得 ＋ +1 護符欄位", cls: "tag-set3" },
+      { loc: "Act 3 毒液墓穴 (Venom Draught)", pick: "★ 25% 暈眩門檻 (Stun Threshold)", cls: "tag-removed" },
+      { loc: "Act 4 鯊魚鰭 (Great White One)", pick: "+30% 全域護甲、閃避與能量護盾", cls: "tag-new" },
+      { loc: "Act 4 亡者大廳 (Halls of the Dead)", pick: "+5 敏 ｜ +5% 冰抗 ｜ +5% 火抗 ｜ +30% 全域防禦", cls: "tag-new" },
+      { loc: "Act 4 正義女神 (Goddess of Justice)", pick: "30% 藥劑生命回復 (Life Recovery from Flasks)", cls: "tag-rework" }
+    ];
+
+    const DEADEYE_CHECK_KEY = "poe2_1_0_deadeye_check_v1";
+    let deadeyeCheckState = {};
+    try { deadeyeCheckState = JSON.parse(localStorage.getItem(DEADEYE_CHECK_KEY) || "{}"); } catch (e) {}
+
+    function renderDeadeyeStage(key) {
+      const s = DEADEYE_STAGES[key] || DEADEYE_STAGES.endgame;
+      const el = document.getElementById("deadeye-stage-detail");
+      if (!el) return;
+      el.innerHTML = `
+        <div class="subcard stack-sm" style="padding:12px; border-radius:10px; background:var(--content, var(--surface)); border:1px solid var(--card-border, var(--border)); display:flex; flex-direction:column; gap:8px;">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px;">
+            <strong style="font-size:14px;">${s.title}</strong>
+            <span class="badge ${s.badgeCls}" style="font-size:11px; padding:2px 8px; border-radius:999px; font-weight:600;">${s.badge}</span>
+          </div>
+          <div style="font-size:12px; padding:10px; border-radius:8px; background:var(--card); border:1px solid var(--border);">
+            <strong style="color:var(--primary);">啟動條件：</strong>${s.req}
+          </div>
+          <div style="display:flex; flex-direction:column; gap:6px; font-size:12px;">
+            ${s.steps.map(st => `<div style="padding:8px 10px; border-radius:8px; background:var(--card); border:1px solid var(--border);">${st}</div>`).join("")}
+          </div>
+          <div style="font-size:12px; color:var(--muted, var(--muted-foreground));">${s.tip}</div>
+        </div>
+      `;
+    }
+
+    function renderDeadeyeChecklist() {
+      const el = document.getElementById("deadeye-check-list");
+      const prog = document.getElementById("deadeye-check-progress");
+      const done = DEADEYE_CHECKLIST.filter(i => deadeyeCheckState[i.id]).length;
+      if (prog) prog.textContent = `${done} / ${DEADEYE_CHECKLIST.length}`;
+      if (activeClass === "deadeye") updateHeaderProgressForClass();
+      if (!el) return;
+      el.innerHTML = DEADEYE_CHECKLIST.map((it, idx) => {
+        const isDone = !!deadeyeCheckState[it.id];
+        return `
+          <label class="check-item" style="display:flex; align-items:flex-start; gap:8px; padding:8px 10px; border-radius:8px; background:var(--content, var(--surface)); border:1px solid var(--card-border, var(--border)); cursor:pointer;">
+            <input type="checkbox" data-dc-id="${it.id}" ${isDone ? "checked" : ""} style="margin-top:2px;" />
+            <span class="badge mono ${isDone ? "tag-new" : "tag-rework"}" style="flex-shrink:0; font-size:11px; padding:1px 7px; border-radius:999px; font-weight:700;">${idx + 1}</span>
+            <span style="font-size:12px; flex:1; ${isDone ? "text-decoration:line-through; opacity:0.6;" : ""}">${it.text}</span>
+          </label>
+        `;
+      }).join("");
+      el.querySelectorAll('input[data-dc-id]').forEach(cb => {
+        cb.addEventListener("change", e => {
+          deadeyeCheckState[e.target.dataset.dcId] = e.target.checked;
+          try { localStorage.setItem(DEADEYE_CHECK_KEY, JSON.stringify(deadeyeCheckState)); } catch (err) {}
+          renderDeadeyeChecklist();
+        });
+      });
+    }
+
+    function renderDeadeyeGems(key) {
+      const v = DEADEYE_GEMS[key] || DEADEYE_GEMS.endgame;
+      const gridEl = document.getElementById("deadeye-gems-grid");
+      const notesEl = document.getElementById("deadeye-gems-notes");
+      if (gridEl) {
+        gridEl.innerHTML = v.gems.map(g => `
+          <div style="padding:12px; border-radius:10px; background:var(--content, var(--surface)); border:1px solid var(--card-border, var(--border)); display:flex; flex-direction:column; gap:8px;">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:6px;">
+              <div style="font-weight:700; font-size:13px;"><span style="font-family:monospace; color:var(--primary); margin-right:6px;">#${g.num}</span>${g.name}</div>
+              <span class="badge ${g.tagCls}" style="font-size:11px; padding:2px 8px; border-radius:999px; font-weight:600;">${g.tag}</span>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:6px;">
+              ${g.supports.map(sp => `<span style="font-size:11px; padding:2px 8px; border-radius:6px; background:var(--card); border:1px solid var(--border);">${sp}</span>`).join("")}
+            </div>
+            <div style="font-size:12px; color:var(--muted, var(--muted-foreground));">${g.note}</div>
+          </div>
+        `).join("");
+      }
+      if (notesEl) {
+        notesEl.innerHTML = v.notes.map(n => `<div>${n}</div>`).join("");
+      }
+    }
+
+    function renderDeadeyeAsc() {
+      const el = document.getElementById("deadeye-asc-grid");
+      if (!el) return;
+      el.innerHTML = DEADEYE_ASC.map(a => `
+        <div style="padding:12px; border-radius:10px; background:var(--content, var(--surface)); border:1px solid var(--card-border, var(--border)); display:flex; flex-direction:column; gap:6px;">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:6px;">
+            <span class="badge ${a.cls}" style="font-size:11px; padding:2px 8px; border-radius:999px; font-weight:600;">${a.order}</span>
+            <span style="font-size:12px; font-weight:700; color:var(--primary);">▶ ${a.choice}</span>
+          </div>
+          <div style="font-weight:700; font-size:13px;">${a.node}</div>
+          <div style="font-size:12px; color:var(--muted, var(--muted-foreground));">${a.desc}</div>
+        </div>
+      `).join("");
+    }
+
+    function renderDeadeyeCraft(key) {
+      const c = DEADEYE_CRAFTS[key] || DEADEYE_CRAFTS.bow;
+      const el = document.getElementById("deadeye-craft-detail");
+      if (!el) return;
+      el.innerHTML = `
+        <div style="padding:12px; border-radius:10px; background:var(--content, var(--surface)); border:1px solid var(--card-border, var(--border)); display:flex; flex-direction:column; gap:8px;">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px;">
+            <strong style="font-size:14px;">${c.title}</strong>
+            <span class="badge ${c.badgeCls}" style="font-size:11px; padding:2px 8px; border-radius:999px; font-weight:600;">${c.badge}</span>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:6px; font-size:12px;">
+            ${c.steps.map(st => `<div style="padding:8px 10px; border-radius:8px; background:var(--card); border:1px solid var(--border);">${st}</div>`).join("")}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderDeadeyeGearAndQuests() {
+      const gEl = document.getElementById("deadeye-gear-list");
+      if (gEl) {
+        gEl.innerHTML = DEADEYE_GEAR.map(g => `
+          <div style="padding:10px; border-radius:8px; background:var(--content, var(--surface)); border:1px solid var(--card-border, var(--border)); display:flex; flex-direction:column; gap:4px; font-size:12px;">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:6px;">
+              <strong>${g.title}</strong>
+              <span class="badge ${g.cls}" style="font-size:11px; padding:2px 8px; border-radius:999px; font-weight:600;">${g.tag}</span>
+            </div>
+            <div style="color:var(--muted, var(--muted-foreground));">${g.desc}</div>
+          </div>
+        `).join("");
+      }
+      const qEl = document.getElementById("deadeye-quest-list");
+      if (qEl) {
+        qEl.innerHTML = DEADEYE_QUESTS.map(q => `
+          <div style="padding:10px; border-radius:8px; background:var(--content, var(--surface)); border:1px solid var(--card-border, var(--border)); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:6px; font-size:12px;">
+            <span style="color:var(--muted, var(--muted-foreground)); font-weight:600;">${q.loc}</span>
+            <span class="badge ${q.cls}" style="font-size:11px; padding:2px 8px; border-radius:999px; font-weight:600;">${q.pick}</span>
+          </div>
+        `).join("");
+      }
+    }
+
+    document.querySelectorAll(".rstage-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".rstage-pill").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderDeadeyeStage(btn.dataset.rstage);
+      });
+    });
+
+    document.querySelectorAll(".rgem-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".rgem-pill").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderDeadeyeGems(btn.dataset.rgem);
+      });
+    });
+
+    document.querySelectorAll(".rcraft-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".rcraft-pill").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderDeadeyeCraft(btn.dataset.rcraft);
+      });
+    });
+
+    function bindCopyBtn(btnId, codeId, defaultTxt) {
+      const btn = document.getElementById(btnId);
+      if (!btn) return;
+      btn.addEventListener("click", () => {
+        const code = document.getElementById(codeId).textContent;
+        navigator.clipboard.writeText(code).then(() => {
+          btn.textContent = "✅ 已複製！";
+          setTimeout(() => { btn.textContent = defaultTxt; }, 1800);
+        }).catch(() => {
+          btn.textContent = "請手動全選複製";
+        });
+      });
+    }
+    bindCopyBtn("copy-deadeye-regex1", "deadeye-regex-code1", "📋 複製 Act 1 Regex");
+    bindCopyBtn("copy-deadeye-regex2", "deadeye-regex-code2", "📋 複製 Act 2+ Regex");
+
+    const resetDeadeyeCheckBtn = document.getElementById("reset-deadeye-check");
+    if (resetDeadeyeCheckBtn) {
+      resetDeadeyeCheckBtn.addEventListener("click", () => {
+        deadeyeCheckState = {};
+        try { localStorage.removeItem(DEADEYE_CHECK_KEY); } catch (e) {}
+        renderDeadeyeChecklist();
+      });
+    }
+
     renderChayulaStage("endgame");
     renderChayulaChecklist();
     renderChayulaGems("endgame");
     renderChayulaAsc();
     renderChayulaGearAndQuests();
 
-    switchClass("infernalist");
+    renderDeadeyeStage("endgame");
+    renderDeadeyeChecklist();
+    renderDeadeyeGems("endgame");
+    renderDeadeyeAsc();
+    renderDeadeyeCraft("bow");
+    renderDeadeyeGearAndQuests();
+
+    switchClass("deadeye");
   </script>
 </body>
 </html>

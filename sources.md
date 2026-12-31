@@ -22,3 +22,8 @@
 - **Maxroll — 全章節永久獎勵清單 (Permanent Stats)**：https://maxroll.gg/poe2/getting-started/permanent-stats-from-campaign
 - **Mobalytics — Conquerors of Wraeclast 賽季機制總覽 (Dreamcore)**：https://mobalytics.gg/poe-2/guides/conquerors-of-wraeclast-league-mechanic
 - **Dving — Conquerors of Wraeclast 100 座城堡與陣營戰指南**：https://dving.net/guides/poe-2-conquerors-of-wraeclast-league-castles-guide
+
+## 🏹 遊俠：銳眼 冰霜射擊 (Fubgun 1.0)
+- **Mobalytics — [1.0] Ice Shot Deadeye Leveling Guide by Fubgun**：https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide
+- **Mobalytics — [1.0] Fubgun Ice Shot Deadeye (Endgame / Hybrid / Uber)**：https://mobalytics.gg/poe-2/builds/ice-shot-deadeye
+- **Path of Exile 官方開荒過濾器 (Fubgun Leveling Filter)**：https://www.pathofexile.com/item-filter/orPBmkto
