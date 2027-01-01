@@ -27,3 +27,10 @@
 - **Mobalytics — [1.0] Ice Shot Deadeye Leveling Guide by Fubgun**：https://mobalytics.gg/poe-2/builds/ice-shot-deadeye-leveling-guide
 - **Mobalytics — [1.0] Fubgun Ice Shot Deadeye (Endgame / Hybrid / Uber)**：https://mobalytics.gg/poe-2/builds/ice-shot-deadeye
 - **Path of Exile 官方開荒過濾器 (Fubgun Leveling Filter)**：https://www.pathofexile.com/item-filter/orPBmkto
+
+## 🛏️ 決鬥者：斷罪驍騎 0 按鍵侍從擔架流 (Squire Knight 1.0)
+- **Mobalytics — [1.0] Allie's Squire Aurabot Guide**：https://mobalytics.gg/poe-2/builds/allie-s-squire-aurabot-guide
+- **Mobalytics — [1.0] Ruetoo Whirling Assault Squire Chair**：https://mobalytics.gg/poe-2/builds/ruetoo-whirling-assault-squire-knight
+- **Mobalytics — [1.0] Jorgen's Strength Stacking Squire Knight**：https://mobalytics.gg/poe-2/builds/strength-stacking-squire-knight
+- **Mobalytics — [1.0] Pillar Squire Knight (Prevy / Lowepe)**：https://mobalytics.gg/poe-2/builds/squire-endgame-lowepe
+- **InsaneBuild — PoE 2 1.0 Holyflame Link Squire Knight Ladder Analysis**：https://insanebuild.gg/blog/path-of-exile-2/build-guide/poe-2-holyflame-link-squire-knight-build-1-0

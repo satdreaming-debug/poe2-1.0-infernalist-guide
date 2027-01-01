@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>POE2 1.0 五職業互動攻略面板｜獄火師 & 萬兵之王 & 傭兵永凍 & 夏烏拉匕首 & 銳眼冰射</title>
+  <title>POE2 1.0 五職業互動攻略面板｜獄火師 & 萬兵之王 & 傭兵永凍 & 騎士0鍵侍從 & 銳眼冰射</title>
   <style>
     :root, [data-theme="dark"] {
       --bg: #0f1117;
@@ -148,11 +148,11 @@
           <button class="btn class-btn" data-class="infernalist" aria-pressed="false">🔥 職業一：獄火師</button>
           <button class="btn class-btn" data-class="duelist" aria-pressed="false">⚔️ 職業二：萬兵之王 (旋風斬)</button>
           <button class="btn class-btn" data-class="merc" aria-pressed="false">❄️ 職業三：傭兵 戰術家→女巫獵人</button>
-          <button class="btn class-btn" data-class="chayula" aria-pressed="false">🟣 職業四：武僧 夏烏拉混沌雙匕首</button>
+          <button class="btn class-btn" data-class="squire" aria-pressed="false">🛏️ 職業四：決鬥者 騎士0鍵侍從擔架流</button>
           <button class="btn class-btn" data-class="deadeye" aria-pressed="false">🏹 職業五：遊俠 銳眼冰霜射擊</button>
         </div>
         <div class="row" style="gap:8px;">
-          <span class="small muted">更新：2026-12-31 (1.0.1)</span>
+          <span class="small muted">更新：2027-01-01 (1.0.1)</span>
           <button id="theme-toggle" class="btn btn-sm" title="切換深/淺色主題">☀️ 淺色</button>
         </div>
       </div>
@@ -162,15 +162,15 @@
           <div class="badges">
             <span class="badge tag-rework">Patch 1.0 / 1.0.1</span>
             <span class="badge tag-new">Conquerors of Wraeclast</span>
-            <span id="header-class-badge" class="badge tag-set3">CaptainLance9 · 滿暴混沌雙匕首</span>
+            <span id="header-class-badge" class="badge tag-set3">斷罪驍騎 · #1 零按鍵擔架流</span>
           </div>
-          <h1 id="header-title">🟣 POE2 1.0 武僧：夏烏拉侍僧 混沌雙匕首幽影流 (CaptainLance9) 中文攻略面板</h1>
+          <h1 id="header-title">🛏️ POE2 1.0 決鬥者・斷罪驍騎「0 按鍵侍從擔架流 (Squire Knight)」攻略面板</h1>
           <p id="header-subtitle" class="muted small" style="margin:4px 0 0;">
-            基於 CaptainLance9 1.0 (12/21) Lv97 實戰攻略：開局暗影刺客偷雙匕首＋暗影斗篷 → 紫炎 +100%+ 額外混沌傷 ＋ 夏烏拉龍捲風 ＋ 日蝕幽影複製 ＋ Weapon Set 2 絕望快照 → CI 終局！
+            整合 Allie / Ruetoo / Prevy / Jorgen 1.0 最新實戰：萬兵之王 Lv54–66+ 無痛洗昇華轉騎士 → 聖潔君王侍從偷詞綴免費獵首 ＋ 囚神杵/800 PDPS細杖 0 按鍵逛街清 200% 譫妄！
           </p>
         </div>
         <div class="subcard" style="padding:8px 12px;">
-          <div id="header-progress-label" class="small muted">夏烏拉起手檢查</div>
+          <div id="header-progress-label" class="small muted">侍從擔架檢查</div>
           <div class="mono" style="font-weight:700; font-size:14px;">
             <span id="header-progress-text">0 / 6</span>
             <span id="header-progress-pct" style="color:var(--primary); margin-left:4px;">0%</span>
@@ -204,11 +204,11 @@
         <button class="btn tab-btn" data-tab="atlas" aria-selected="false" role="tab">🗺️ 輿圖 1→30 & 五大刷D圖</button>
       </nav>
 
-      <nav id="nav-chayula" class="tabs" role="tablist">
-        <button class="btn tab-btn" data-tab="chayula-flow" aria-selected="true" role="tab">🟣 過水開局與連招</button>
-        <button class="btn tab-btn" data-tab="chayula-gems" aria-selected="false" role="tab">💎 寶石連線 & Lineage</button>
-        <button class="btn tab-btn" data-tab="chayula-asc" aria-selected="false" role="tab">🏛️ 夏烏拉昇華 & CI 防禦</button>
-        <button class="btn tab-btn" data-tab="chayula-gear" aria-selected="false" role="tab">🗡️ 裝備 / 任務 / Regex</button>
+      <nav id="nav-squire" class="tabs hidden" role="tablist">
+        <button class="btn tab-btn" data-tab="squire-flow" aria-selected="true" role="tab">🛏️ 轉型與0鍵機制</button>
+        <button class="btn tab-btn" data-tab="squire-gems" aria-selected="false" role="tab">💎 侍從 & 光環連線</button>
+        <button class="btn tab-btn" data-tab="squire-asc" aria-selected="false" role="tab">🏛️ 騎士昇華 & 精魂算術</button>
+        <button class="btn tab-btn" data-tab="squire-gear" aria-selected="false" role="tab">🛡️ 侍從神裝 / 主角配裝</button>
         <button class="btn tab-btn" data-tab="atlas" aria-selected="false" role="tab">🗺️ 輿圖 1→30 & 五大刷D圖</button>
       </nav>
 
@@ -933,61 +933,61 @@
     </section>
 
     <!-- ========================================================= -->
-    <!-- CLASS 4: MONK (ACOLYTE OF CHAYULA CHAOS DAGGER SHADES) -->
+    <!-- CLASS 4: DUELIST KNIGHT (0-BUTTON SQUIRE STRETCHER BUILD) -->
     <!-- ========================================================= -->
-    <section id="tab-chayula-flow" class="tab-panel hidden stack">
+    <section id="tab-squire-flow" class="tab-panel hidden stack">
       <div class="card stack-sm">
         <div class="row divider">
           <div>
-            <h2>🟣 CaptainLance9 1.0 武僧「夏烏拉混沌雙匕首幽影流」總覽</h2>
-            <p class="small muted" style="margin:2px 0 0;">實戰 Lv 97 <code>LanceChaosDagger</code>（12/21 更新）｜武僧昇華 <code>夏烏拉侍僧</code> ＋ 1.0 暗影刺客全新雙匕首／幽影技能組！</p>
+            <h2>🛏️ 決鬥者・斷罪驍騎「0 按鍵侍從擔架流 (Squire Knight)」全攻略總覽</h2>
+            <p class="small muted" style="margin:2px 0 0;">整合 Allie / Ruetoo / Prevy / Jorgen 1.0 (12/30–1/1 最新版)：技能欄空晒都能躺贏全圖，侍從幫你清爆 200% 譫妄與 3–4 下秒巔峰王！</p>
           </div>
           <div class="badges">
-            <span class="badge tag-new">1.0 罕見滿暴擊流派</span>
-            <span class="badge tag-rework">紫炎 +100%+ 額外混沌</span>
-            <span class="badge tag-set3">暗影斗篷擊殺重置 CD</span>
+            <span class="badge tag-new">網上 #1 零按鍵擔架流</span>
+            <span class="badge tag-rework">侍從自帶免費獵首 60 秒</span>
+            <span class="badge tag-set3">決鬥者洗昇華免重練！</span>
           </div>
         </div>
         <div class="subcard stack-sm">
           <div class="row">
-            <strong style="color:var(--primary);">🥷 開局 2 分鐘必做黑科技：「暗影刺客小號過水 (Shadow Mule)」</strong>
-            <span class="badge tag-removed">任務原石必須先切技能先可入倉！</span>
+            <strong style="color:var(--primary);">🔄 無痛轉型提醒：先用萬兵之王升到 Lv 54–66+，再洗昇華轉「斷罪驍騎」！</strong>
+            <span class="badge tag-removed">切忌 1 級用侍從開荒！</span>
           </div>
           <ol class="small muted">
-            <li>先開一隻 <strong>暗影刺客 (Shadow)</strong> 入海灘執第 1 把匕首 → <strong>放背包唔好裝備</strong> → 按「重生於檢查點 (Respawn at Checkpoint)」再執第 2 把湊齊 <strong>雙持匕首</strong>！</li>
-            <li>拎埋第 1 張圖自帶嘅 <strong><code>暗影斗篷 (Shroud)</code></strong>（位移＋潛行＋擊殺重置 CD），再用第一個任務未雕琢原石<strong>即場切出 <code>毒蛇打擊 (Viper Strike)</code></strong>，順手掃一次商人搵高點傷匕首或移速鞋。</li>
-            <li>把 <strong>雙匕首 ＋ 暗影斗篷 ＋ 毒蛇打擊</strong> 存倉 → <strong>建立主角「武僧 (Monk)」</strong>，打完米勒即刻去倉庫拎全套雙匕首起飛！</li>
+            <li><strong>點解咁變態？</strong>1 昇 <code>尊崇導師 (Esteemed Mentor)</code> 召喚 <strong>80% 減傷＋死亡自動復活</strong> 嘅侍從，仲可以直接幫佢穿整套神裝（<code>囚神杵</code>／<code>800+ PDPS 細杖</code>＋<code>深淵頭</code>＋<code>怒氣甲</code>），再靠天賦 <strong><code>堅實盟友 (Sturdy Ally)</code></strong> 把主角 <strong>1,000–1,800+ 力量</strong> 轉移俾侍從！</li>
+            <li><strong>侍從免費獵首黑科技：</strong>主角戴 Lv 54 平價頭盔 <strong><code>聖潔君王 (The Hallowed Monarch)</code></strong>（約 1.5D），開圖按一次 <code>聖焰連線</code> 把主角 <strong>2% 最大生命轉火焰點傷</strong>加落侍從，而且<strong>侍從殺完稀有怪會直接偷走怪物詞綴 60 秒</strong>，越刷越快！</li>
+            <li><strong>無痛轉型：</strong>直接用你隻 <strong>決鬥者（萬兵之王旋風斬）</strong> 升到 Lv 54–66+ 並儲約 2D–10D 買齊入門裝，去試煉大廳用金幣直接洗昇華換 <code>斷罪驍騎 (Knight)</code> 即可起飛！</li>
           </ol>
         </div>
       </div>
 
       <div class="card stack-sm">
         <div class="row">
-          <h2>🎮 三階段實戰連招循環與爆發教學（點擊切換）</h2>
+          <h2>🪜 三階段預算演進與實戰玩法（點擊切換預算檔次）</h2>
           <div class="badges">
-            <button class="btn btn-sm cstage-pill" data-cstage="act1" aria-pressed="false">🌱 Act 1 前期（毒蛇＋虛空匕首）</button>
-            <button class="btn btn-sm cstage-pill" data-cstage="campaign" aria-pressed="false">🗡️ 章節中後期（潛影突襲＋戰旗）</button>
-            <button class="btn btn-sm cstage-pill" data-cstage="endgame" aria-pressed="true">🟣 異界完全體（日蝕＋夢魘＋龍捲風）</button>
+            <button class="btn btn-sm sstage-pill" data-sstage="budget" aria-pressed="false">🌱 2D–10D 入門擔架版</button>
+            <button class="btn btn-sm sstage-pill" data-sstage="mid" aria-pressed="false">🔥 15D–50D 力量光環版</button>
+            <button class="btn btn-sm sstage-pill" data-sstage="endgame" aria-pressed="true">👑 80D–150D+ 不死 AFK 完全體</button>
           </div>
         </div>
-        <div id="chayula-stage-detail"></div>
+        <div id="squire-stage-detail"></div>
       </div>
 
       <div class="card stack-sm">
         <div class="row divider">
-          <h2>⚔️ 雙武器組快照設定（Weapon Set 1 雙匕首 vs Set 2 絕望/日蝕快照）</h2>
-          <span class="badge tag-set3">絕望必須升滿等先對高階王生效！</span>
+          <h2>⚔️ 主角本體兩大流派選擇（盾牌不死石牆 vs 副手綠獠牙招架）</h2>
+          <span class="badge tag-set3">日常刷圖皆可 0 按鍵逛街！</span>
         </div>
         <div class="grid-2 small">
           <div class="subcard stack-sm">
-            <div class="row"><strong style="color:var(--error);">🔴 Weapon Set 1（主戰物理雙匕首）</strong><span class="badge tag-removed">物理優於元素！</span></div>
-            <div><strong>綁定技能：</strong>除 <code>絕望</code> 與 <code>日蝕</code> 外嘅<strong>所有攻擊、位移、精魂與夢魘技能</strong>。</div>
-            <div class="muted">點解要物理匕首？因為要食 <strong>魔力偷取 (Mana Leech)</strong>，而且幽影攻擊會自動將物理轉為混沌傷！</div>
+            <div class="row"><strong style="color:#38bdf8;">🛡️ 路線 A：權杖 ＋ 斯瓦林盾牌（58.4% 最硬躺平！）</strong><span class="badge tag-new">連翻滾都唔使按</span></div>
+            <div><strong>武器：</strong>+100 精魂權杖 (Sceptre) ＋ <strong><code>斯瓦林 (Svalinn)</code></strong>（或高格擋黃盾）。</div>
+            <div class="muted">配合 4 昇 <code>正義堡壘</code>（格擋 25% 轉 4 秒護衛）＋ <code>格擋時施放</code> 自動放 <code>元素要害 + 寒霜爆</code>，企喺 200% 譫妄怪堆都打唔死！</div>
           </div>
           <div class="subcard stack-sm">
-            <div class="row"><strong style="color:#38bdf8;">🔵 Weapon Set 2（絕望快照＋日蝕副手組）</strong><span class="badge tag-set3">僅綁絕望 & 日蝕</span></div>
-            <div><strong>武器方案：</strong>① 帶 <code>The Runefather's Alloy</code> 詞綴單手錘 ＋ 高智/施法速法器；或 ② 若缺智慧，直接拿 <strong>高智慧＋詛咒強度＋施法速法杖 (Staff)</strong> 插滿智慧符文！</div>
-            <div class="muted">Weapon Set 2 天賦過路點全部改點 <strong>智慧 (INT) ＋ 詛咒效果</strong>，放大 <code>絕望 (Despair)</code> 高達 -41%~-49% 減混抗！</div>
+            <div class="row"><strong style="color:var(--error);">⚔️ 路線 B：副手綠獠牙招架流（Ruetoo · 24.4%）</strong><span class="badge tag-rework">侍從 +50%–105% 更多傷</span></div>
+            <div><strong>武器：</strong>直接沿用你萬兵之王嘅 <strong><code>綠獠牙 (Greentusk)</code></strong> 副手劍！</div>
+            <div class="muted">刷圖全程唔使按；遇大王時用 <code>無畏突刺 (Engage)</code> 觸發 <strong>招架 (Parried)</strong>，令侍從攻擊傷害直接暴升 +50%～105% 更多！</div>
           </div>
         </div>
       </div>
@@ -995,109 +995,116 @@
       <div class="card stack-sm">
         <div class="row">
           <div>
-            <h2>✅ 夏烏拉混沌匕首 6 步起手與排錯清單</h2>
-            <p class="small muted" style="margin:2px 0 0;">打勾進度自動儲存並同步到右上角（覺得唔夠傷或日蝕轉唔切必查！）：</p>
+            <h2>✅ 侍從擔架流 6 步啟動檢查清單</h2>
+            <p class="small muted" style="margin:2px 0 0;">打勾進度自動儲存並同步到右上角（開唔齊光環或侍從唔夠痛必查！）：</p>
           </div>
           <div class="row" style="gap:8px;">
-            <span id="chayula-check-progress" class="badge mono tag-rework">0 / 6</span>
-            <button id="reset-chayula-check" class="btn btn-sm">重置</button>
+            <span id="squire-check-progress" class="badge mono tag-rework">0 / 6</span>
+            <button id="reset-squire-check" class="btn btn-sm">重置</button>
           </div>
         </div>
-        <div id="chayula-check-list" class="stack-sm"></div>
+        <div id="squire-check-list" class="stack-sm"></div>
       </div>
     </section>
 
-    <section id="tab-chayula-gems" class="tab-panel hidden stack">
+    <section id="tab-squire-gems" class="tab-panel hidden stack">
       <div class="card stack-sm">
         <div class="row divider">
           <div>
-            <h2>💎 技能寶石與輔助連線（Act 1 精確順序 / 異界完全體切換）</h2>
-            <p class="small muted" style="margin:2px 0 0;">PoE2DB 官方繁中＋英文原名對照；前期屬性門檻約 <code>力 25 · 敏 40 · 智 20</code>，手套強烈建議插 <strong>榮耀生成符文</strong>！</p>
+            <h2>💎 侍從輸出連線 & 主角光環技能組（點擊切換）</h2>
+            <p class="small muted" style="margin:2px 0 0;">⚠️ 侍從介面內<strong>只可插近戰攻擊、戰吼與印記</strong>！主技 <code>迴旋擊 (Whirling Assault)</code> <strong>必須幫侍從裝細杖 (Quarterstaff)</strong> 先用到！</p>
           </div>
           <div class="badges">
-            <button class="btn btn-sm cgem-pill" data-cgem="leveling" aria-pressed="false">🌱 Act 1–6 開荒連線</button>
-            <button class="btn btn-sm cgem-pill" data-cgem="endgame" aria-pressed="true">🟣 異界完全體 & Lineage</button>
+            <button class="btn btn-sm sgem-pill" data-sgem="squire" aria-pressed="true">🤖 侍從技能槽 (輸出核心)</button>
+            <button class="btn btn-sm sgem-pill" data-sgem="player" aria-pressed="false">🛡️ 主角光環 & 選按輔助</button>
           </div>
         </div>
-        <div id="chayula-gems-grid" class="grid-2"></div>
-        <div id="chayula-gems-notes" class="subcard stack-sm small"></div>
+        <div id="squire-gems-grid" class="grid-2"></div>
+        <div id="squire-gems-notes" class="subcard stack-sm small"></div>
       </div>
     </section>
 
-    <section id="tab-chayula-asc" class="tab-panel hidden stack">
+    <section id="tab-squire-asc" class="tab-panel hidden stack">
       <div class="card stack-sm">
         <div class="row divider">
           <div>
-            <h2>🏛️ 夏烏拉侍僧 (Acolyte of Chayula) 4 試煉昇華路線</h2>
-            <p class="small muted" style="margin:2px 0 0;">重點提醒：<strong>4 昇「夏烏拉統治者」必須先打完異界輿圖起點「正西南方」嘅裂痕任務線</strong>先會解鎖！</p>
+            <h2>🏛️ 斷罪驍騎 (Knight) 4 試煉昇華順序</h2>
+            <p class="small muted" style="margin:2px 0 0;">天賦樹必搶 <strong><code>堅實盟友 (Sturdy Ally)</code></strong>（主角力量全轉侍從！）＋ 下方大量盟友範圍／攻傷大點 ＋ 護甲套用元素傷！</p>
           </div>
-          <span class="badge tag-new">100%+ 額外混沌 ＋ 龍捲風凋零</span>
+          <span class="badge tag-new">尊崇導師 → 旗手領主 → 引領聖戰 → 正義堡壘</span>
         </div>
-        <div id="chayula-asc-grid" class="grid-2"></div>
+        <div id="squire-asc-grid" class="grid-2"></div>
       </div>
 
       <div class="grid-2">
         <div class="card stack-sm">
-          <h3 class="divider">🛡️ 三段式防禦演進（千萬唔好太早點 CI！）</h3>
+          <h3 class="divider">🧮 精魂算術 (305 滿配 vs 180 平價) & 雙淨化配裝</h3>
           <div class="subcard small">
-            <strong style="color:var(--success);">① 開荒首選：混合生命 ＋ 閃避 ＋ 能量護盾 (Hybrid)</strong>
-            <p class="muted" style="margin:4px 0 0;">裝備未齊前提供最高有效血量 (EHP)，配 <code>暗影斗篷</code> 致盲敵人與機動拉扯最安全。</p>
+            <strong style="color:var(--primary);">✨ 滿配 305 精魂點湊？</strong>
+            <p class="muted" style="margin:4px 0 0;">章節永久獎勵 <strong>100</strong>（Act 1/3/5）＋ <code>墮落陣型</code> 胸甲 <strong>60</strong> ＋ 主手權杖 <strong>100</strong> ＋ 項鍊 <strong>45+</strong> ＝ <strong>305 精魂</strong>！<br>記得把 <strong><code>褻瀆光環 (Blasphemy)</code> 升滿 20% 品質</strong>（額外 +10% 保留效率！）。</p>
           </div>
           <div class="subcard small">
-            <strong style="color:var(--warning);">② 進階特化：貧血 Low Life ＋ EV/ES（較脆）</strong>
-            <p class="muted" style="margin:4px 0 0;">需要特定裝啟動，但可以食到貧血增傷同速度（例如 <code>Execute III</code> / <code>Tecrod's Gaze</code>）。</p>
+            <strong style="color:var(--success);">🌈 雙元素淨化 ＋ <code>Impurity</code> 塗油省抗黑科技</strong>
+            <p class="muted" style="margin:4px 0 0;">開任意 <strong>2 招唔同元素淨化</strong>（例如火淨化＋冰淨化）並喺項鍊塗油 <strong><code>Impurity</code></strong>，裝備只需要補齊第 3 種抗性約 40% 就輕鬆全滿抗，剩低詞綴全塞力量＋血量＋稀有度！</p>
           </div>
           <div class="subcard small">
-            <strong style="color:var(--primary);">③ 終局畢業最硬：異靈之體 (Chaos Inoculation / CI)</strong>
-            <p class="muted" style="margin:4px 0 0;"><strong>做齊高 ES＋高閃避頭／胸／鞋先好轉！</strong>免疫全混沌傷，配合高 ES 胸（或洗出 Max ES 嘅 <code>澤佛伊披肩</code>）穩刷 T16。</p>
+            <strong style="color:var(--warning);">💰 平價唔夠精魂點算？</strong>
+            <p class="muted" style="margin:4px 0 0;">先拆掉 <code>Blasphemy</code> 入面嘅 <code>Heightened Curse</code>，再暫時拎走 <code>Her Declaration</code> / <code>Cool Headed</code> / <code>Vitality I</code>，就算項鍊冇精魂（180–260 精魂）都照樣順玩！</p>
           </div>
         </div>
 
         <div class="card stack-sm">
-          <h3 class="divider">❓ 實戰 Q&A & 常見痛點排錯</h3>
+          <h3 class="divider">❓ 侍從擔架流常見 Q&A 排錯</h3>
           <div class="subcard small">
-            <strong style="color:var(--primary);">Q1：點解感覺 <code>日蝕 (Eclipse)</code> 覆蓋率唔夠高？</strong>
-            <p class="muted" style="margin:4px 0 0;">① 手套一定要插 <strong>榮耀生成符文 (Glory Generation Rune)</strong>；② 中後期開 <code>幽冥血契</code> 靠高暴擊產黑暗；③ 確保有串 <code>Glorious Carnage</code>。</p>
+            <strong style="color:var(--primary);">Q1：點解話開荒唔好 1 級直接玩侍從？</strong>
+            <p class="muted" style="margin:4px 0 0;">未到 Lv 54 戴 <code>聖潔君王</code>、力量未破 800 前，侍從攻速同傷害都偏慢；用你原本隻 <strong>決鬥者（萬兵之王）</strong> 刷到 Lv 54–66+ 再一次洗昇華轉騎士最舒服！</p>
           </div>
           <div class="subcard small">
-            <strong style="color:var(--primary);">Q2：點解 <code>絕望 (Despair)</code> 放唔出或對高階王冇效？</strong>
-            <p class="muted" style="margin:4px 0 0;">① 寶石等級太低會無視高等怪，必須持續升級！② 唔夠智慧需求就將 Set 2 過路點全點 <code>INT</code>＋副手拿高智慧法杖插智慧符文！</p>
+            <strong style="color:var(--primary);">Q2：侍從用「囚神杵」定「800+ PDPS 稀有細杖」好？</strong>
+            <p class="muted" style="margin:4px 0 0;"><strong>前期/平價（2D–30D）</strong>必用符文強化版 <code>囚神杵</code>，靠力量白嫖超大範圍同攻速；<strong>大後期（80D+）</strong>換 <code>800+ PDPS ＋ +3 近戰/攻擊技能</code> 稀有 <code>Dreaming Quarterstaff</code> 傷害暴漲，仲可以拆走風暴之鐘直接靠迴旋擊秒王！</p>
           </div>
           <div class="subcard small">
-            <strong style="color:var(--primary);">Q3：<code>蒼白君主的號令</code> 點買先唔會做水魚？</strong>
-            <p class="muted" style="margin:4px 0 0;">大點理想搵 <strong><code>Greater Assault Affinity</code></strong>；中／小點非常彈性，市集執平貨就得，唔好花天價硬抄完全一模一樣！</p>
+            <strong style="color:var(--primary);">Q3：主角舉盾 (Raise Shield) 點解要插 3 粒紅輔助？</strong>
+            <p class="muted" style="margin:4px 0 0;">Allie 進階小技巧：湊滿全身 <strong>10 粒紅色輔助寶石</strong> 可以觸發 <code>Gem Enthusiast</code>（+5% 最大生命），血量愈高，<code>聖焰連線</code> 轉俾侍從嘅火焰點傷就愈痛！</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="tab-chayula-gear" class="tab-panel hidden stack">
+    <section id="tab-squire-gear" class="tab-panel hidden stack">
       <div class="card stack-sm">
-        <div class="row">
+        <div class="row divider">
           <div>
-            <h2>🔍 CaptainLance9 專屬商人篩選 Regex（一鍵複製）</h2>
-            <p class="small muted" style="margin:2px 0 0;">同時篩選高點傷 / %物理匕首、移速鞋、+近戰技能與防具飾品；過濾器推薦使用 <strong>FilterBlade</strong>。</p>
+            <h2>🤖 侍從三大配裝流派切換（囚神杵怒氣 vs 鐵握邪眼力量轉傷 vs 800 PDPS 畢業細杖）</h2>
+            <p class="small muted" style="margin:2px 0 0;">點擊切換查看不同預算下幫 <code>The Squire</code> 穿咩裝備、插咩符文與靈魂核心最暴力！</p>
           </div>
-          <button id="copy-chayula-regex" class="btn btn-primary btn-sm">📋 一鍵複製夏烏拉 Regex</button>
+          <div class="badges">
+            <button class="btn btn-sm sbuild-pill" data-sbuild="pillar" aria-pressed="true">🔥 囚神杵怒氣暴擊 (最熱門)</button>
+            <button class="btn btn-sm sbuild-pill" data-sbuild="irongrasp" aria-pressed="false">💪 鐵握＋邪眼 (Allie 力量轉傷)</button>
+            <button class="btn btn-sm sbuild-pill" data-sbuild="staff" aria-pressed="false">👑 800+ PDPS 稀有細杖 (畢業)</button>
+          </div>
         </div>
-        <pre id="chayula-regex-code">"adds \d+ to \d+ (ph|co|fi|li)|% increased physical|ent sp|ee sk" "dagger|helmet|body armour|gloves|boots|ring|amulet"</pre>
+        <div id="squire-build-detail"></div>
       </div>
 
       <div class="grid-2">
         <div class="card stack-sm">
-          <h3 class="divider">🗡️ 裝備詞綴優先順序 & 核心暗金</h3>
-          <div id="chayula-gear-list" class="stack-sm"></div>
+          <h3 class="divider">🛡️ 主角本體 (Knight Aurabot) 全身裝備優先順序</h3>
+          <div id="squire-player-gear" class="stack-sm"></div>
         </div>
         <div class="card stack-sm">
-          <h3 class="divider">✅ CaptainLance9 指定章節永久獎勵</h3>
-          <div id="chayula-quest-list" class="stack-sm"></div>
-          <div class="subcard small muted">
-            <strong style="color:var(--primary);">⭐ 終局 Lineage 傳奇輔助目標：</strong><code>Vorana's Siege</code>、<code>Uul-Netol's Embrace</code>、<code>Rigwald's Ferocity</code>、<code>Her Declaration</code>、<strong><code>卡塔爾的恢復 (Khatal's Rejuvenation)</code></strong>（插落 <code>遁入裂痕</code> 免費拎大量 CDR！）。
+          <h3 class="divider">✅ 侍從騎士章節永久任務獎勵</h3>
+          <div id="squire-quest-list" class="stack-sm"></div>
+          <div class="subcard stack-sm small">
+            <div class="row">
+              <strong style="color:var(--primary);">🔍 裝備／商人篩選 Regex（血力抗＋跑速＋精魂）</strong>
+              <button id="copy-squire-regex" class="btn btn-primary btn-sm">📋 複製 Regex</button>
+            </div>
+            <pre id="squire-regex-code">"spirit|strength|maximum life|movement speed|all elemental|rarity of items"</pre>
           </div>
         </div>
       </div>
     </section>
-
 
     <!-- ========================================================= -->
     <!-- CLASS 5: RANGER (FUBGUN ICE SHOT DEADEYE 1.0) -->
@@ -1297,7 +1304,7 @@
           <a href="./06-atlas-tree-routing-1.0.md">06-輿圖走法</a>
           <a href="./07-duelist-master-at-arms-cyclone.md">07-萬兵之王旋風斬</a>
           <a href="./08-mercenary-pohx-permafrost-tactician-witchhunter.md">08-傭兵永凍碎冰</a>
-          <a href="./09-monk-chayula-chaos-dagger-shades.md">09-夏烏拉混沌匕首</a>
+          <a href="./09-duelist-knight-squire-0button.md">09-騎士0鍵侍從擔架流</a>
           <a href="./10-ranger-fubgun-ice-shot-deadeye.md">10-銳眼冰霜射擊</a>
           <a href="./sources.md">參考來源</a>
         </div>
@@ -2253,10 +2260,10 @@
       ]}
     ];
 
-    let activeClass = "chayula";
+    let activeClass = "squire";
     try {
       const savedClass = localStorage.getItem("poe2_1_0_active_class_v1");
-      if (savedClass === "infernalist" || savedClass === "duelist" || savedClass === "merc" || savedClass === "chayula") activeClass = savedClass;
+      if (savedClass === "infernalist" || savedClass === "duelist" || savedClass === "merc" || savedClass === "squire" || savedClass === "deadeye") activeClass = savedClass;
     } catch (e) {}
 
     const DUELIST_TS_KEY = "poe2_1_0_duelist_ts_v1";
@@ -2399,11 +2406,11 @@
         if (lbl) lbl.textContent = "傭兵轉型檢查";
         if (txt) txt.textContent = `${done} / ${MERC_CHECKLIST.length}`;
         if (pct) pct.textContent = `${p}%`;
-      } else if (activeClass === "chayula") {
-        const done = CHAYULA_CHECKLIST.filter(i => chayulaCheckState[i.id]).length;
-        const p = Math.round((done / CHAYULA_CHECKLIST.length) * 100);
-        if (lbl) lbl.textContent = "夏烏拉起手檢查";
-        if (txt) txt.textContent = `${done} / ${CHAYULA_CHECKLIST.length}`;
+      } else if (activeClass === "squire") {
+        const done = SQUIRE_CHECKLIST.filter(i => squireCheckState[i.id]).length;
+        const p = Math.round((done / SQUIRE_CHECKLIST.length) * 100);
+        if (lbl) lbl.textContent = "侍從擔架檢查";
+        if (txt) txt.textContent = `${done} / ${SQUIRE_CHECKLIST.length}`;
         if (pct) pct.textContent = `${p}%`;
       } else if (activeClass === "deadeye") {
         const done = DEADEYE_CHECKLIST.filter(i => deadeyeCheckState[i.id]).length;
@@ -2479,7 +2486,7 @@
       const navInf = document.getElementById("nav-infernalist");
       const navDue = document.getElementById("nav-duelist");
       const navMerc = document.getElementById("nav-merc");
-      const navChayula = document.getElementById("nav-chayula");
+      const navSquire = document.getElementById("nav-squire");
       const navDeadeye = document.getElementById("nav-deadeye");
       const hTitle = document.getElementById("header-title");
       const hSub = document.getElementById("header-subtitle");
@@ -2488,7 +2495,7 @@
       if (navInf) navInf.classList.add("hidden");
       if (navDue) navDue.classList.add("hidden");
       if (navMerc) navMerc.classList.add("hidden");
-      if (navChayula) navChayula.classList.add("hidden");
+      if (navSquire) navSquire.classList.add("hidden");
       if (navDeadeye) navDeadeye.classList.add("hidden");
 
       if (cls === "duelist") {
@@ -2503,12 +2510,12 @@
         if (hSub) hSub.textContent = "基於 Pohx 1.0 (12/22) 最新版整理：章節戰術家「支援火力」橫掃開荒 → 異界轉女巫獵人「狂熱審判＋單弩鎖雙武器組」→ Lv80–90+「巫術護盾」4,000–5,000 全傷害坦克。";
         if (hBadge) hBadge.textContent = "Pohx 1.0 SSF · 戰術家→女巫獵人";
         activateTabInNav("nav-merc", "merc-flow");
-      } else if (cls === "chayula") {
-        if (navChayula) navChayula.classList.remove("hidden");
-        if (hTitle) hTitle.textContent = "🟣 POE2 1.0 武僧：夏烏拉侍僧 混沌雙匕首幽影流 (CaptainLance9) 中文攻略面板";
-        if (hSub) hSub.textContent = "基於 CaptainLance9 1.0 (12/21) Lv97 實戰攻略：開局暗影刺客偷雙匕首＋暗影斗篷 → 紫炎 +100%+ 額外混沌傷 ＋ 夏烏拉龍捲風 ＋ 日蝕幽影複製 ＋ Weapon Set 2 絕望快照 → CI 終局！";
-        if (hBadge) hBadge.textContent = "CaptainLance9 · 滿暴混沌雙匕首";
-        activateTabInNav("nav-chayula", "chayula-flow");
+      } else if (cls === "squire") {
+        if (navSquire) navSquire.classList.remove("hidden");
+        if (hTitle) hTitle.textContent = "🛏️ POE2 1.0 決鬥者・斷罪驍騎「0 按鍵侍從擔架流 (Squire Knight)」攻略面板";
+        if (hSub) hSub.textContent = "整合 Allie / Ruetoo / Prevy / Jorgen 1.0 最新實戰：萬兵之王 Lv54–66+ 無痛洗昇華轉騎士 → 聖潔君王侍從偷詞綴免費獵首 ＋ 囚神杵/800 PDPS細杖 0 按鍵逛街清 200% 譫妄！";
+        if (hBadge) hBadge.textContent = "斷罪驍騎 · #1 零按鍵擔架流";
+        activateTabInNav("nav-squire", "squire-flow");
       } else if (cls === "deadeye") {
         if (navDeadeye) navDeadeye.classList.remove("hidden");
         if (hTitle) hTitle.textContent = "🏹 POE2 1.0 遊俠：銳眼 冰霜射擊 (Fubgun) 中文全攻略面板";
@@ -2919,181 +2926,213 @@
     renderDuelistAtlasStrat("abyss");
 
     // =========================================================
-    // CLASS 4: MONK (ACOLYTE OF CHAYULA CHAOS DAGGER SHADES)
+    // CLASS 4: DUELIST KNIGHT (0-BUTTON SQUIRE STRETCHER BUILD)
     // =========================================================
-    const CHAYULA_STAGES = {
-      act1: {
-        title: "🌱 Act 1 前期連招：夜刃上黑暗 → 暗影斗篷潛行 → 虛空匕首 20 層穿刺 → 毒蛇打擊伏擊",
-        badge: "Shadow 小號過水即啟動",
+    const SQUIRE_STAGES = {
+      budget: {
+        title: "🌱 2D–10D 入門擔架版（Lv 54–66 無痛啟動，輕鬆躺刷 T15 紅圖！）",
+        badge: "性價比最高起步",
         badgeCls: "tag-new",
-        req: "已用暗影刺客小號過水：雙匕首 ＋ 暗影斗篷 (Shroud) ＋ 毒蛇打擊 (Viper Strike)，武僧首粒原石切「虛空匕首 (Ethereal Knives)」，鏽王 Lv3 切「夜刃 (Blade of Night)」",
+        req: "用萬兵之王升到 Lv 54–66+ 後洗昇華轉【斷罪驍騎 Knight】＋ 買【聖潔君王】頭盔 (~1.5D) ＋【囚神杵】細杖 ＋ 天賦點出【堅實盟友 (Sturdy Ally)】",
         steps: [
-          "① 清小怪：【暗影斗篷 (Shroud)】衝入／脫離（擊殺重置 CD！）→ 潛行狀態下用【夜刃 (Blade of Night)】大範圍伏擊橫掃，兼掛『沒於影中』減益！",
-          "② 打王起手：【夜刃】× 1（上『沒於影中』，每次穿刺都自動儲黑暗！）→ 【暗影斗篷】拉開進入潛行。",
-          "③ 潛行疊穿刺：喺潛行狀態下連放【虛空匕首 (Ethereal Knives)】× 2（⚠️ 潛行使用唔會破潛行！緊密幽影飛刀瞬間疊滿 20 層強力靈體穿刺 Impale！）。",
-          "④ 伏擊爆發：即刻按【毒蛇打擊 (Viper Strike)】從潛行伏擊突進觸發額外毒爆，連續平打到【暗影斗篷】CD 好再重複循環！"
+          "① 侍從配裝：幫侍從裝上【囚神杵 (Pillar of the Caged God)】（800–900 力量已可橫掃 T15！），技能槽插【迴旋擊 (Whirling Assault)】＋【風暴之鐘 (Tempest Bell)】。",
+          "② 主角配裝：戴上【聖潔君王 (The Hallowed Monarch)】，權杖＋高格擋黃盾（或現成副手綠獠牙），全身盡量撐高力量與最大生命！",
+          "③ 日常刷圖操作：入圖對侍從按一次【聖焰連線 (Holyflame Link)】，開住【褻瀆光環＋元素要害】，跟住你只需要行路執寶——侍從每殺一隻稀有怪就會自動偷詞綴 60 秒化身免費獵首！",
+          "④ 打王加傷（選按）：遇地圖王可插一下【戰爭之旗 (War Banner)】或掟一發【寒霜爆】減抗，侍從敲響風暴之鐘瞬間融王！"
         ],
-        tip: "💡 泥濘巢穴 Lv2 輔助插「閃電調諧」掛早期感電；記得不斷去商人用 Regex 換高點傷匕首！"
+        tip: "💡 預算緊時唔使急買墮落陣型或星芒，先用高血高力黃胸/黃項鍊（180 精魂）已經完全玩得順！"
       },
-      campaign: {
-        title: "🗡️ 章節中後期：潛影突襲 (Shadow Assault) 正式取代毒蛇打擊＋戰爭之旗",
-        badge: "Act 1 尾 Lv5 起飛",
+      mid: {
+        title: "🔥 15D–50D 力量光環版（Allie / Jorgen 千力架構，半 AFK 橫掃 T16！）",
+        badge: "千力 ＋ 免費獵首",
         badgeCls: "tag-rework",
-        req: "Lv 5 原石切出【潛影突襲 (Shadow Assault)】＋ 弗雷索恩 30 精魂開【戰爭之旗 (War Banner)】＋ 1–2 昇夏烏拉紫炎",
+        req: "主角入手【墮落陣型 (The Fallen Formation)】(60 精魂＋盟友每秒回 2–4% 主角血) ＋【星芒 Astramentis】衝破 1,000+ 力量 ＋【斯瓦林 Svalinn】盾牌",
         steps: [
-          "① 清圖：【暗影斗篷】＋【夜刃】（串近身戰 / 範圍擴大 / 閃電調諧）全圖穿梭，1 昇『夢醒』撿夏烏拉紫炎開始疊巨量額外混沌傷。",
-          "② 打王循環：【夜刃】× 1 → 【暗影斗篷】拉開進潛行 → 【虛空匕首】疊滿 20 層靈體穿刺 → 插【戰爭之旗 (War Banner)】→ 【潛影突襲 (Shadow Assault)】終結技召喚並傳送全場幽影連環衝刺！",
-          "③ 2 昇質變：『清晰夢境 (Lucid Dreaming)』揀【力量抉擇 (Choice of Power)】，以後所有痕跡 100% 都係紫炎，長駐 +100%+ 額外混沌傷害！",
-          "④ 3 昇清圖爆發：點【夏烏拉之捷 (Herald of Chayula)】享受全螢幕紫色混沌連鎖爆炸（若想先控場穩刷可暫用『解線 Unravelling of Frost』混沌冰凍過渡）。"
+          "① 力量轉攻傷大爆發：主角 1,000+ 力量經【堅實盟友】全數傳俾侍從！侍從可選【鐵握＋邪眼之冠】（1,000 力＝+500% 攻擊傷害！）或【深淵頭＋Bristleboar 怒氣甲】！",
+          "② 精魂滿配光環：湊齊 260–305 精魂開齊【褻瀆元素要害 (20%Q)】＋【雙元素淨化＋項鍊塗油 Impurity】＋【壓倒性存在】，主角防禦同侍從輸出同步倍增！",
+          "③ 自動觸發減抗：盾牌配【格擋時施放】自動放【元素要害＋寒霜爆】，加上 4 昇【正義堡壘】格擋轉 25% 護衛，主角企喺怪堆飲茶都唔扣血！",
+          "④ 進階清屏技（選按）：補開【鮮血之捷＋撲殺＋Amanamu's Tithe】偷深淵詞綴，或按一下【詛咒低語 (Whispers of the Damned)】連結整群怪俾侍從一秒清屏！"
         ],
-        tip: "💡 記得將『虛空匕首』補上撤退 (Retreat) 與疾速攻擊，手感會流暢幾倍！"
+        tip: "💡 若想專攻單體王，侍從武器亦可嘗試雙持【布魯圖斯的鉛製灑水器 (Brutus' Lead Sprinkler)】或換【大地震擊 (Sunder)】！"
       },
       endgame: {
-        title: "🟣 異界完全體：夢魘偷跑 ＋ Set 2 絕望快照 ＋ 日蝕幽影無限複製 ＋ 夏烏拉龍捲風",
-        badge: "CaptainLance9 Lv97 實戰循環",
+        title: "👑 80D–150D+ 不死神裝 AFK 完全體（200% 譫妄逛街＋3–4 下秒巔峰王！）",
+        badge: "真・零按鍵躺贏全遊戲",
         badgeCls: "tag-set3",
-        req: "完成異界起點「正西南方」裂痕任務線解鎖 4 昇【夏烏拉統治者】＋ 設好 Set 2 絕望/日蝕快照 ＋ 手套插榮耀生成符文",
+        req: "侍從換 800+ PDPS ＋ +3 近戰/攻擊技能稀有【Dreaming Quarterstaff】（或三元素神杖）＋ 主角【法血 Mageblood】/【卡蘭德之觸】＋ 滿稀有度 Rarity 疊加",
         steps: [
-          "① 開場白偷跑 (RP Phase)：Boss 仲講緊對白時，先狂按【潛影突襲】叫滿場幽影，再開【夢魘 (Nightmare)】將所有幽影化為無敵夢魘生物開局直接轟王！",
-          "② Set 2 快照起手：按綁喺 Weapon Set 2 嘅滿等【絕望 (Despair)】（高智慧法杖＋詛咒天賦快照減 -41%~-49% 混抗）並開啟榮耀大招【日蝕 (Eclipse)】！",
-          "③ Set 1 幽影狂轟：切返雙物理匕首！喺【日蝕】持續期間，每次攻擊皆視同潛行且全場幽影同步重複攻擊【唔會消耗幽影】；配合【幽冥血契 (Grim Bargain)】暴擊回黑暗續航！",
-          "④ 夏烏拉統治者龍捲風：累積混沌榮耀變身【夏烏拉統治者 (Archon of Chayula)】，自動放出追蹤混沌龍捲風疊滿凋零 (Wither) 撕碎一切！"
+          "① 終極武器質變：侍從把囚神杵換成 800+ PDPS ＋ +3 技能稀有【Dreaming Quarterstaff】（插 Saqawal's + Idol of the Sycophant 拎 35% 額外傷），直接拔掉風暴之鐘改插【閃電調諧】維持感電！",
+          "② 侍從極限細節：鞋做 2+ 洞＋『60% 增加插槽增強物效果』插滿 Perfect Robust Rune；手套插【Cadigan's Epiphany】多開 1 個珠寶孔；Lv 91 切出 Lv 21【迴旋擊】！",
+          "③ 305 精魂不死光環人：主角全身撐爆最大生命（配 10 紅輔助 Gem Enthusiast +5% 血）、高格擋、高護甲套用元素傷，再把剩餘後綴全部換成【物品稀有度 (Rarity)】！",
+          "④ 實戰體驗：200% 譫妄、大型遠征、T4 巔峰王全程連翻滾都唔使按，開完聖焰連線全程衝刺逛街執神聖石，侍從 3–4 下帶走巔峰大王！"
         ],
-        tip: "🛡️ 終局做齊高 ES＋高閃避頭／胸／鞋後，正式洗點轉【異靈之體 (CI)】免疫全混沌傷！"
+        tip: "🐾 仲可以帶多一隻馴獸夥伴【疫源收割者 (Plague Harvester)】進一步拉高清圖與光環上限！"
       }
     };
 
-    const CHAYULA_CHECKLIST = [
-      { id: "cc-mule", text: "開暗影刺客小號於第 1 區執匕首→放背包重生檢查點湊「雙持匕首」＋暗影斗篷＋切好「毒蛇打擊」存倉俾武僧。" },
-      { id: "cc-phys", text: "主力 Set 1 雙匕首優先揀「物理傷＋高暴擊率」（確保食到魔力偷取＋幽影物轉混沌！）。" },
-      { id: "cc-set2", text: "Weapon Set 2 專綁【絕望 (Despair)】與【日蝕 (Eclipse)】，配高智慧法杖（或 Runefather 錘＋法器）＋全智慧/詛咒天賦。" },
-      { id: "cc-despair", text: "確認【絕望】寶石持續升級（低等絕望對高階地圖王完全唔生效！）。" },
-      { id: "cc-glory", text: "手套插上【榮耀生成符文 (Glory Generation Rune)】並開【幽冥血契】，大幅拉高【日蝕】覆蓋率。" },
-      { id: "cc-breach", text: "入異界後直奔起點「正西南方」打完裂痕任務線，解鎖 4 昇隱藏天賦【夏烏拉統治者 (Archon of Chayula)】！" }
+    const SQUIRE_CHECKLIST = [
+      { id: "sq-asc", text: "由萬兵之王升到 Lv 54–66+ 後洗昇華轉【斷罪驍騎 Knight】，1 昇必點【尊崇導師 (Esteemed Mentor)】召喚侍從。" },
+      { id: "sq-helm", text: "主角戴上 Lv 54 核心暗金頭盔【聖潔君王 (The Hallowed Monarch)】，入圖按【聖焰連線】送 2% 血轉火傷＋60 秒免費獵首！" },
+      { id: "sq-sturdy", text: "天賦樹必點【堅實盟友 (Sturdy Ally)】把主角千力全轉侍從，並幫侍從裝備細杖 (Quarterstaff) 先用到【迴旋擊】！" },
+      { id: "sq-vorana", text: "侍從【迴旋擊】必串核心輔助【沃拉納的圍城 (Vorana's Siege)】＋【先祖呼喚 II】＋【元素武裝 II】＋【狂噬 II】。" },
+      { id: "sq-spirit", text: "把【褻瀆光環 (Blasphemy)】升滿 20% 品質 (+10% 保留效率)，並湊齊 180–305 精魂（章節100＋墮落陣型60＋權杖100＋項鍊45+）。" },
+      { id: "sq-purity", text: "開 2 招唔同元素淨化配項鍊塗油【Impurity】輕鬆滿抗；4 昇點【正義堡壘】配斯瓦林盾達成不死站樁！" }
     ];
 
-    const CHAYULA_GEMS = {
-      leveling: {
+    const SQUIRE_GEMS = {
+      squire: {
         gems: [
-          { num: 1, name: "毒蛇打擊 (Viper Strike) → Lv5 換 潛影突襲", tag: "單體開荒主力", tagCls: "tag-rework", supports: ["閃電調諧 (Lightning Attunement)", "激勵 (Innervate)", "Lv5 潛影突襲換：漸強 I + 近身戰 I"], note: "Shadow 小號任務原石切出；Lv5 拎到潛影突襲後即取代毒蛇打擊。" },
-          { num: 2, name: "夜刃 (Blade of Night)", tag: "Lv3 鏽王 · 主力清圖", tagCls: "tag-new", supports: ["範圍擴大 I (Magnified Area I)", "閃電調諧 (Lightning Attunement)"], note: "潛行伏擊超大範圍橫掃，施加『沒於影中』並產出黑暗痕跡。" },
-          { num: 3, name: "暗影斗篷 (Shroud)", tag: "核心位移＋潛行", tagCls: "tag-set3", supports: ["隱匿 (Conceal)", "爆炸幽影 (Volatile Shades)"], note: "擊殺自動重置 CD！腐化德魯伊輔助必先串隱匿。" },
-          { num: 4, name: "虛空匕首 (Ethereal Knives)", tag: "武僧首粒原石 · 疊 20 穿刺", tagCls: "tag-rework", supports: ["撤退 I (Retreat I)", "疾速攻擊 I (Rapid Attacks I)"], note: "潛行中使用唔破潛行，2 發疊滿 20 層靈體穿刺幫王增傷！" },
-          { num: 5, name: "戰爭之旗 (War Banner) / 遁入裂痕", tag: "前期精魂技能", tagCls: "tag-new", supports: ["戰爭之旗：延長持續時間 I", "遁入裂痕：充沛痕跡 I + 痕跡效能 I + 和諧痕跡 I"], note: "弗雷索恩 30 精魂開戰爭之旗打王；1 昇解鎖遁入裂痕起飛！" },
-          { num: 6, name: "功能與後期補位組", tag: "章節進階", tagCls: "tag-nerf", supports: ["Jagged Edge + 延長持續時間 I", "Whispers of the Damned + Tireless + Echoing Cry", "Pounce + Voltaic Mark + Eternal Mark", "幽冥血契 / 夢魘 / 日蝕"], note: "前期屬性需求參考：力 25 · 敏 40 · 智 20。" }
+          { num: 1, name: "迴旋擊 (Whirling Assault)", tag: "★ 侍從主力 (需裝細杖！)", tagCls: "tag-new", supports: ["沃拉納的圍城 (Vorana's Siege · 必插！)", "先祖呼喚 II (Ancestral Call II)", "元素武裝 II (Elemental Armament II)", "狂噬 II (Feeding Frenzy II)", "疾速攻擊 II (Rapid Attacks II) / 怒火 III"], note: "天梯 63.3% 第一首選！食天賦下方巨量盟友範圍加成，瘋狂轉圈清場＋單體（Lv 91 可切 Lv 21）。" },
+          { num: 2, name: "風暴之鐘 (Tempest Bell)", tag: "侍從第 2 格 · 前期打王", tagCls: "tag-rework", supports: ["插在侍從第二主動槽（無需手動按）", "後期換 800 PDPS 細杖後拆掉 → 改插 閃電調諧 (Lightning Attunement)"], note: "用囚神杵階段打王必放，迴旋擊自動敲鐘觸發巨量元素連鎖傷害！" },
+          { num: 3, name: "大地震擊 (Sunder)（選配變體）", tag: "純打王省預算替換", tagCls: "tag-set3", supports: ["怒火 III (Rage III)", "疾速攻擊 II (Rapid Attacks II)", "近身戰 II (Close Combat II)"], note: "若你目標純打單體王且預算極低，可把侍從換成大地震擊（清圖速度會慢過迴旋擊）。" }
         ],
         notes: [
-          "🥷 <strong>任務原石防呆</strong>：Shadow 小號第 1 粒任務未雕琢原石「唔可以放倉庫」，必須<strong>先切做毒蛇打擊</strong>先搬去倉！",
-          "⚔️ <strong>Act 1 必打支線</strong>：殺冰女巫 Beira (+10% 冰抗)、永恆墓地開棺 50/50 執鐵戒補物理點傷。"
+          "⚠️ <strong>侍從插槽規則</strong>：侍從只能使用 <strong>近戰攻擊、戰吼、印記</strong> 類技能；<code>迴旋擊</code> 綁定武器類型為 <strong>細杖 (Quarterstaff)</strong>！",
+          "💎 <strong>Lineage 必插輔助</strong>：<code>沃拉納的圍城 (Vorana's Siege)</code> 在天梯幾乎 100% 綁定侍從主技；若預算夠亦可搭 <code>Medved's Felling</code>！"
         ]
       },
-      endgame: {
+      player: {
         gems: [
-          { num: 1, name: "夜刃 (Blade of Night)", tag: "Set 1 · 全屏清圖", tagCls: "tag-new", supports: ["近身戰 II (Close Combat II)", "疾速攻擊 II", "範圍擴大 II (Magnified Area II)", "動能 (Momentum)"], note: "配合夏烏拉之捷引發全螢幕紫色混沌連鎖爆炸。" },
-          { num: 2, name: "潛影突襲 (Shadow Assault)", tag: "Set 1 · 單體爆發", tagCls: "tag-removed", supports: ["漸強 I (Crescendo I)", "近身戰 II", "疾速攻擊 II", "集中效應 (Concentrated Area)"], note: "終結技生成並傳送全部幽影連環衝刺，配日蝕唔耗幽影傷害極誇張！" },
-          { num: 3, name: "虛空匕首 (Ethereal Knives)", tag: "Set 1 · 20 穿刺＋凋零", tagCls: "tag-rework", supports: ["撤退 III (Retreat III)", "疾速攻擊 II", "凋零之觸 (Withering Touch)", "連鎖 II (Chain II)"], note: "潛行施放零風險疊滿穿刺＋凋零增傷。" },
-          { num: 4, name: "暗影斗篷 (Shroud)", tag: "Set 1 · 神級位移", tagCls: "tag-set3", supports: ["隱匿 (Conceal)", "疾速攻擊 II", "冷卻恢復 II (Cooldown Recovery II)"], note: "全遊戲最絲滑位移技，致盲周遭敵人兼生幽影。" },
-          { num: 5, name: "遁入裂痕 (Into the Breach)", tag: "1 昇自帶 · 紫炎引擎", tagCls: "tag-new", supports: ["和諧痕跡 II", "痕跡效能 II", "充沛痕跡 I/II", "★ 卡塔爾的恢復 (Khatal's Rejuvenation)"], note: "2 昇力量抉擇強制全紫炎 (+100%+ 額外混沌)；插「卡塔爾的恢復」撿紫炎免費白嫖大量 CDR！" },
-          { num: 6, name: "日蝕 (Eclipse) ＋ 絕望 (Despair)", tag: "★ Weapon Set 2 快照！", tagCls: "tag-set3", supports: ["日蝕：榮耀屠殺 (Glorious Carnage) + 快速施法 II", "絕望：詛咒強度／範圍／施法速（務必升滿等！）"], note: "手套必插「榮耀生成符文」＋開「幽冥血契」維持日蝕覆蓋率！" },
-          { num: 7, name: "夢魘 (Nightmare)", tag: "Set 1 · 王前偷跑大招", tagCls: "tag-rework", supports: ["延長持續時間 III", "近身戰 II", "疾速攻擊 II"], note: "Boss 開場白先召喚滿場幽影並轉為無敵夢魘生物直接融王！" },
-          { num: 8, name: "幽冥血契 / 夏烏拉之捷 / 夏烏拉統治者", tag: "精魂 & 3/4 昇華自帶", tagCls: "tag-new", supports: ["幽冥血契 (Grim Bargain)：暴擊回黑暗", "夏烏拉之捷：紫色衰敗爆炸", "夏烏拉統治者：追蹤混沌龍捲風＋凋零"], note: "1.0 已修復龍捲風打破潛行及禁用元素傷嘅問題！" }
+          { num: 1, name: "聖焰連線 (Holyflame Link)", tag: "聖潔君王頭盔自帶", tagCls: "tag-removed", supports: ["火焰專精 (Fire Mastery)", "效能 II (Efficiency II)", "快速施法 II (Rapid Casting II)"], note: "入圖按一下掛落侍從，主角 2% 最大生命轉火傷＋侍從殺稀有怪偷詞綴 60 秒！" },
+          { num: 2, name: "褻瀆光環 (Blasphemy)", tag: "★ 必須 20% 品質！", tagCls: "tag-new", supports: ["元素要害 (Elemental Weakness · 72.3%必帶)", "擴大範圍 / 強化詛咒 (缺精魂時先拆 Heightened Curse)"], note: "行過怪身邊自動減全元素抗！20% 品質送 10% 保留效率大幅慳精魂。" },
+          { num: 3, name: "雙元素淨化光環 (Purity × 2)", tag: "配項鍊塗油 Impurity", tagCls: "tag-set3", supports: ["火 / 冰 / 電淨化任選 2 招", "可搭 壓倒性存在 (Overwhelming Presence) / 寒冰之心"], note: "開 2 招淨化＋Impurity 塗油，全身裝只需補第 3 種抗性 ~40% 即滿抗！" },
+          { num: 4, name: "舉盾 (Raise Shield) ＋ 格擋時施放", tag: "10 紅輔助 +5% 血黑科技", tagCls: "tag-rework", supports: ["舉盾插 3 粒紅輔助湊滿 10 紅觸發 Gem Enthusiast (+5% 最大生命)", "格擋時施放：元素要害 ＋ 寒霜爆 (強力曝曬)"], note: "連打王減抗都全自動！亦可用共鳴之盾 (Resonating Shield) 順手破甲。" },
+          { num: 5, name: "鮮血之捷 (Herald of Blood) / 馴獸夥伴", tag: "選配清圖＆光環", tagCls: "tag-new", supports: ["鮮血之捷：撲殺 (Culling Strike) ＋ Amanamu's Tithe (偷深淵詞綴！)", "馴獸夥伴：疫源收割者 (Plague Harvester)"], note: "精魂充裕時極大幅提升清圖爽感與額外增益！" },
+          { num: 6, name: "戰爭之旗 / 詛咒低語 / 無畏突刺", tag: "打王選按爆發（刷圖免按）", tagCls: "tag-nerf", supports: ["戰爭之旗：3 昇自動產榮耀免費插旗加海量攻速！", "詛咒低語 (Whispers of the Damned)：連結全屏怪秒清", "副手綠獠牙：無畏突刺 (Engage) 上招架 +50%–105% 更多傷！"], note: "日常刷圖完全唔使按，打 T4 巔峰王時按一兩下秒得更快！" }
         ],
         notes: [
-          "🌟 <strong>終局 5 大 Lineage 傳奇輔助目標</strong>：<code>Vorana's Siege</code>、<code>Uul-Netol's Embrace</code>、<code>Rigwald's Ferocity</code>、<code>Her Declaration</code>、<strong><code>卡塔爾的恢復 (Khatal's Rejuvenation)</code></strong>（由神聖蓄水池異象王 Zahmir 掉落，插落遁入裂痕極強！）。",
-          "🧤 <strong>手套神級小技巧</strong>：插 <strong>榮耀生成符文 (Glory Generation Rune)</strong>，<code>日蝕 (Eclipse)</code> 充能手感直接脫胎換骨！"
+          "🧮 <strong>滿配 305 精魂算式</strong>：章節 100 ＋ <code>墮落陣型</code> 60 ＋ 權杖 100 ＋ 項鍊 45+ ＝ 305 精魂（若精魂再多出空間可補 <code>Seraph's Heart</code> 拎 ~10% 減傷）。",
+          "🔥 <strong>為何要湊 10 粒紅輔助？</strong> 觸發 <code>Gem Enthusiast</code> 加 5% 最大生命 → 直接同步放大 <code>聖焰連線</code> 給侍從嘅火焰點傷！"
         ]
       }
     };
 
-    const CHAYULA_ASC = [
-      { order: "1 昇 · Act 2", choice: "夢醒 (Waking Dream)", node: "賦予核心技能：遁入裂痕 (Into the Breach)", cls: "tag-new", desc: "周圍生成夏烏拉之炎痕跡（1.0 紫炎持續 8 秒且離玩家更近），配合痕跡輔助開始起飛。" },
-      { order: "2 昇 · Act 3", choice: "清晰夢境 (Lucid Dreaming)", node: "★ 必選：力量抉擇 (Choice of Power)", cls: "tag-rework", desc: "強制所有生成嘅夏烏拉之炎 100% 變成紫炎（額外混沌傷），拾取距離 +50%、效果 +30–35%，輕鬆長駐 100%+ 額外混傷！" },
-      { order: "3 昇 · Act 4/異界", choice: "幻夢者之捷 (Herald of Chayula)", node: "賦予：夏烏拉之捷（紫色混沌爆炸清屏！）", cls: "tag-set3", desc: "1.0 新昇華！攻擊附加衰敗，擊殺引爆海量紫色混沌爆炸。（💡 若想先控場穩刷，3 昇可暫點「解線 Unravelling of Frost」令混沌可冰凍，4 昇完成裂痕主線再洗返）" },
-      { order: "4 昇 · 隱藏解鎖", choice: "夏烏拉統治者 (Archon of Chayula)", node: "★ 先打異界起點「正西南方」裂痕任務線解鎖！", cls: "tag-removed", desc: "累積混沌榮耀變身統治者，放出追蹤混沌龍捲風自動緩速、疊凋零 (Wither) 兼狂轟單體與清圖傷害！" }
+    const SQUIRE_ASC = [
+      { order: "1 昇 · Act 2", choice: "尊崇導師 (100% 必先點)", node: "Esteemed Mentor → 賦予：召喚侍從 (Summon Squire)", cls: "tag-new", desc: "核心靈魂！召喚 80% 減傷、死亡自動復活嘅侍從夥伴，可直接喺技能面板幫佢穿全套裝備同插近戰技能！" },
+      { order: "2 昇 · Act 3", choice: "旗手領主", node: "Bannerlord（5 選 1 軍旗，首選卡爾古爾軍旗）", cls: "tag-rework", desc: "放置軍旗大幅強化附近盟友與侍從（天梯 38.8% 首選 Kalguuran Standard，亦可用瓦爾/卡魯軍旗）。" },
+      { order: "3 昇 · Act 4/異界", choice: "引領聖戰", node: "Lead the Crusade（每 2 秒自動產 3 榮耀）", cls: "tag-set3", desc: "就算主角全程 0 按鍵唔打怪，軍旗與榮耀技都會自動回滿榮耀，並額外附送攻防強化二選一！" },
+      { order: "4 昇 · 終局", choice: "正義堡壘", node: "Righteous Bastion（格擋轉 25% 護衛 Guard）", cls: "tag-removed", desc: "每次格擋獲得相當於格擋傷害 25% 嘅 4 秒護衛！配合斯瓦林盾與高生命，主角直接變身站樁不死石牆！" }
     ];
 
-    const CHAYULA_GEAR = [
-      { title: "雙持物理匕首 (Weapon Set 1)", tag: "物理 > 元素", cls: "tag-removed", desc: "首選高物理 DPS ＋ <strong>% 暴擊率</strong> ＋ 攻速 ＋ +技能等級 ＋ 物理點傷（物理可食魔力偷取，且幽影自動物理轉混沌）。" },
-      { title: "Set 2 絕望快照副手", tag: "高智＋詛咒強度", cls: "tag-set3", desc: "帶 <code>The Runefather's Alloy</code> 單手錘＋高智/施法速法器；或缺智慧直接用<strong>高智慧＋詛咒強度＋施法速法杖</strong>插滿智慧符文。" },
-      { title: "頭盔 / 項鍊 / 手套 / 戒指", tag: "堆滿暴擊核心！", cls: "tag-new", desc: "盡可能喺頭盔／項鍊／手套搵 <strong>% 暴擊率</strong>！手套插<strong>榮耀生成符文</strong>＋搵攻速/等級/點傷；戒指補基礎點傷與抗性。" },
-      { title: "胸甲 & 澤佛伊披肩 (Zerphi's Serape)", tag: "高 EV + ES → CI", cls: "tag-rework", desc: "前期穿血量＋EV/ES 混裝；終局轉 CI 必做高 ES 頭/胸/鞋！<code>澤佛伊披肩</code><strong>只限瓦爾培養洗走噬魂改出 Max ES</strong> 先好穿。" },
-      { title: "傳奇珠寶：蒼白君主的號令", tag: "勿做水魚！", cls: "tag-nerf", desc: "大點理想搵 <strong><code>Greater Assault Affinity</code></strong>；中／小點極具彈性，市集執平貨就得，唔使天價硬抄完全一樣！" }
+    const SQUIRE_BUILDS = {
+      pillar: {
+        title: "🔥 路線一：囚神杵 ＋ 深淵頭怒氣暴擊流（Prevy / Lowepe · 最熱門！）",
+        badge: "2D 起步 → 150D 上限極高",
+        badgeCls: "tag-new",
+        items: [
+          "🏹 <strong>武器：囚神杵 (Pillar of the Caged God)</strong> — 用 Verisium 砧台做 Runemastered 越多洞越好！插 <code>Saqawal's Rune of the Sky</code>、<code>Idol of the Sycophant</code>、<code>Fenumus' Rune of Agony</code>。",
+          "🪖 <strong>頭盔：深淵之喚 (Abyssus)</strong> — 至少 1 洞插 <code>Tzamoto's Soul Core of Ferocity</code>（頂配 2 洞插 <code>Legacy of Greymake</code>）；瓦出 <code>1 to 4 Added Phys</code> ＋ 高屬性最佳！",
+          "🛡️ <strong>胸甲：Bristleboar</strong> — 瓦出 <code>+XX Maximum Rage</code> 越高越好，至少 2 洞插滿 <code>Perfect Robust Rune</code> 撐力量！",
+          "🧤 <strong>手套：高點傷攻速黃手</strong> — 追高冰/電/火/物理攻擊點傷 ＋ 攻速 ＋ 力量/敏捷；1 洞插 <strong><code>Cadigan's Epiphany</code></strong> 直接多開 1 個珠寶孔（插加力/攻傷/攻速/近戰得怒氣珠寶）！",
+          "👢 <strong>鞋子：35% 跑速雙洞力敏鞋</strong> — 2+ 洞做 <code>60% 增加插槽增強物效果</code> 插滿 <code>Perfect Robust Rune</code> ＋ 免疫冰緩！"
+        ]
+      },
+      irongrasp: {
+        title: "💪 路線二：鐵握 ＋ 邪眼之冠（Allie / Jorgen 力量轉 +500% 攻傷流！）",
+        badge: "1,000 力量 ＝ +500% 攻傷",
+        badgeCls: "tag-rework",
+        items: [
+          "⚙️ <strong>運作原理：</strong>主角靠 <code>堅實盟友 (Sturdy Ally)</code> 轉 1,000+ 力量俾侍從 → <strong><code>鐵握 (Irongrasp)</code></strong> 每 2 力轉 +1% 法傷（+500%）→ <strong><code>邪眼之冠 (Crown of Eyes)</code></strong> 把全部法傷轉成全域攻擊傷害！",
+          "🏹 <strong>武器：囚神杵</strong>（刷圖）或 <strong><code>布魯圖斯的鉛製灑水器 (Brutus' Lead Sprinkler)</code></strong>（單體打王暴力，注意唔會觸發 Molten Shower）。",
+          "🪖 <strong>頭盔：邪眼之冠 (Crown of Eyes)</strong> — 核心轉傷引擎，平價易入手！",
+          "🛡️ <strong>胸甲：鐵握 (Irongrasp)</strong> — 千力下輕鬆提供 500%+ 泛用攻傷加成（前期未齊裝可用白袍 <code>Tabula</code> 插 6 粒攻傷/攻速珠寶過渡）。",
+          "🧤👢 <strong>手／鞋：</strong>狂追冰/電/火/物理點傷、攻速、35% 移速與力量屬性！"
+        ]
+      },
+      staff: {
+        title: "👑 路線三：800+ PDPS 稀有細杖畢業版（Allie Endgame P2 / Ruetoo）",
+        badge: "3–4 下瞬秒巔峰大王！",
+        badgeCls: "tag-set3",
+        items: [
+          "🏹 <strong>畢業武器（二選一）：</strong>① <strong>~800+ PDPS ＋ <code>+3 所有近戰/攻擊技能</code> 稀有 <code>Dreaming Quarterstaff</code></strong>（+3 等級直接作用落侍從迴旋擊，傷害大幅碾壓囚神杵！）；② Ruetoo <strong>高傷三元素細杖</strong> 插 <code>Saqawal's Rune of the Sky</code> ＋ <code>Idol of the Sycophant</code> 拎 35% 額外傷！",
+          "💎 <strong>技能槽大解放：</strong>換上 800+ PDPS 細杖後，直接<strong>拔掉風暴之鐘 (Tempest Bell)</strong>，改插 <code>閃電調諧 (Lightning Attunement)</code> 維持穩定感電，純靠迴旋擊秒殺一切！",
+          "🪖🛡️🧤👢 <strong>其餘四件防具：</strong>維持 <code>深淵頭 / 邪眼頭</code> ＋ <code>Bristleboar / 鐵握</code> ＋ <code>Cadigan's Epiphany</code> 珠寶洞手套 ＋ 雙洞 35% 跑速鞋！"
+        ]
+      }
+    };
+
+    const SQUIRE_PLAYER_GEAR = [
+      { title: "頭盔：聖潔君王 (The Hallowed Monarch)", tag: "100% 必戴 · 約 1.5D", cls: "tag-removed", desc: "Lv 54 核心暗金！賦予 <code>聖焰連線</code>（主角 2% 血轉侍從火傷）＋ <strong>侍從擊殺稀有怪偷詞綴 60 秒（免費獵首！）</strong>。" },
+      { title: "胸甲：墮落陣型 (The Fallen Formation)", tag: "75.3% 必備 · +60 精魂", cls: "tag-new", desc: "提供 60 精魂＋周圍盟友每秒回復 <strong>2%–4% 主角最大生命</strong>（全套最值投資嘅一件，盡量買高回血 roll！）。" },
+      { title: "武器：高精魂權杖 ＋ 斯瓦林盾 (或綠獠牙)", tag: "58.4% 盾牌光環", cls: "tag-set3", desc: "權杖提供 +100 精魂＋盟友增傷光環；配 <strong><code>斯瓦林 (Svalinn)</code></strong> 盾極致不死（或沿用萬兵之王副手 <code>綠獠牙</code> 招架幫侍從增傷 +50–105%）。" },
+      { title: "項鍊：星芒 (Astramentis) 或 +45 精魂黃鍊", tag: "53.6% 星芒千力", cls: "tag-rework", desc: "<code>星芒</code> 一步到位暴衝 1,000+ 力量；若需開滿 305 精魂則選 +45 精魂＋高力高血黃項鍊，塗油 <strong><code>Impurity</code></strong> 配雙淨化！" },
+      { title: "戒 / 腰 / 手 / 鞋 / 珠寶", tag: "血力＋稀有度 Rarity", cls: "tag-new", desc: "狂堆最大生命、力量、第 3 抗與<strong>物品稀有度 (Rarity)</strong>！畢業配 <code>卡蘭德之觸</code>、<code>法血</code>、<code>蒼白君主的號令</code>、<code>虛空之中</code>、<code>對抗黑暗</code>，護符選 <code>For Utopia / Nascent Hope / Sanguis Heroum</code>。" }
     ];
 
-    const CHAYULA_QUESTS = [
-      { loc: "Act 2 獎章 (Vallen Relic)", pick: "護符持續時間 (Charm Duration)", cls: "tag-set3" },
-      { loc: "Act 3 毒液藥劑 (Venom Draught)", pick: "★ 必選：暈眩門檻 (Stun Threshold)（不可逆！）", cls: "tag-removed" },
-      { loc: "Act 4 鯊魚鰭 (Shark Fin)", pick: "增加能量護盾 / 護甲 / 閃避 (Increased ES/Armour/EV)", cls: "tag-new" },
-      { loc: "Act 4 亡者大廳紋身 (Tattoos)", pick: "元素抗性 (Resistance)（缺屬性時揀屬性亦可）", cls: "tag-new" },
-      { loc: "Act 4 正義女神 (Goddess)", pick: "藥劑魔力回復 (Flask Mana Recovery)", cls: "tag-rework" }
+    const SQUIRE_QUESTS = [
+      { loc: "Act 2 泰坦山谷獎章 (Medallion)", pick: "+1 護符欄位 ＋ 30% 護符充能獲得", cls: "tag-set3" },
+      { loc: "Act 3 毒液墓穴 (Venom Draught)", pick: "30% 元素異常門檻 (或 25% 暈眩門檻)", cls: "tag-removed" },
+      { loc: "Act 4 鯊魚鰭 & 部落醫藥", pick: "+30% 全域護甲、閃避與能量護盾", cls: "tag-new" },
+      { loc: "Act 4 亡者大廳 (Halls of the Dead)", pick: "+5% 閃電抗 ｜ +5% 冰冷抗 ｜ +5% 火焰抗", cls: "tag-new" },
+      { loc: "Act 4 正義女神 (Goddess of Justice)", pick: "30% 藥劑生命回復 (Life Recovery from Flasks)", cls: "tag-rework" }
     ];
 
-    const CHAYULA_CHECK_KEY = "poe2_1_0_chayula_check_v1";
-    let chayulaCheckState = {};
-    try { chayulaCheckState = JSON.parse(localStorage.getItem(CHAYULA_CHECK_KEY) || "{}"); } catch (e) {}
+    const SQUIRE_CHECK_KEY = "poe2_1_0_squire_check_v1";
+    let squireCheckState = {};
+    try { squireCheckState = JSON.parse(localStorage.getItem(SQUIRE_CHECK_KEY) || "{}"); } catch (e) {}
 
-    function renderChayulaStage(key) {
-      const s = CHAYULA_STAGES[key] || CHAYULA_STAGES.endgame;
-      const el = document.getElementById("chayula-stage-detail");
+    function renderSquireStage(key) {
+      const s = SQUIRE_STAGES[key] || SQUIRE_STAGES.endgame;
+      const el = document.getElementById("squire-stage-detail");
       if (!el) return;
       el.innerHTML = `
-        <div class="subcard stack-sm">
-          <div class="row">
-            <h3>${s.title}</h3>
-            <span class="badge ${s.badgeCls}">${s.badge}</span>
+        <div style="padding:12px; border-radius:10px; background:var(--content, var(--surface)); border:1px solid var(--card-border, var(--border)); display:flex; flex-direction:column; gap:8px;">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px;">
+            <strong style="font-size:14px;">${s.title}</strong>
+            <span class="badge ${s.badgeCls}" style="font-size:11px; padding:2px 8px; border-radius:999px; font-weight:600;">${s.badge}</span>
           </div>
-          <div class="small" style="padding:10px; border-radius:8px; background:var(--card); border:1px solid var(--border);">
+          <div style="font-size:12px; padding:10px; border-radius:8px; background:var(--card); border:1px solid var(--border);">
             <strong style="color:var(--primary);">啟動條件：</strong>${s.req}
           </div>
-          <div class="stack-sm small">
+          <div style="display:flex; flex-direction:column; gap:6px; font-size:12px;">
             ${s.steps.map(st => `<div style="padding:8px 10px; border-radius:8px; background:var(--card); border:1px solid var(--border);">${st}</div>`).join("")}
           </div>
-          <div class="small muted">${s.tip}</div>
+          <div style="font-size:12px; color:var(--muted, var(--muted-foreground));">${s.tip}</div>
         </div>
       `;
     }
 
-    function renderChayulaChecklist() {
-      const el = document.getElementById("chayula-check-list");
-      const prog = document.getElementById("chayula-check-progress");
-      const done = CHAYULA_CHECKLIST.filter(i => chayulaCheckState[i.id]).length;
-      if (prog) prog.textContent = `${done} / ${CHAYULA_CHECKLIST.length}`;
-      if (activeClass === "chayula") updateHeaderProgressForClass();
+    function renderSquireChecklist() {
+      const el = document.getElementById("squire-check-list");
+      const prog = document.getElementById("squire-check-progress");
+      const done = SQUIRE_CHECKLIST.filter(i => squireCheckState[i.id]).length;
+      if (prog) prog.textContent = `${done} / ${SQUIRE_CHECKLIST.length}`;
+      if (activeClass === "squire") updateHeaderProgressForClass();
       if (!el) return;
-      el.innerHTML = CHAYULA_CHECKLIST.map((it, idx) => {
-        const isDone = !!chayulaCheckState[it.id];
+      el.innerHTML = SQUIRE_CHECKLIST.map((it, idx) => {
+        const isDone = !!squireCheckState[it.id];
         return `
-          <label class="check-item">
-            <input type="checkbox" data-cc-id="${it.id}" ${isDone ? "checked" : ""} />
-            <span class="badge mono ${isDone ? "tag-new" : "tag-rework"}" style="flex-shrink:0;">${idx + 1}</span>
-            <span class="small ${isDone ? "check-done" : ""}" style="flex:1;">${it.text}</span>
+          <label class="check-item" style="display:flex; align-items:flex-start; gap:8px; padding:8px 10px; border-radius:8px; background:var(--content, var(--surface)); border:1px solid var(--card-border, var(--border)); cursor:pointer;">
+            <input type="checkbox" data-sq-id="${it.id}" ${isDone ? "checked" : ""} style="margin-top:2px;" />
+            <span class="badge mono ${isDone ? "tag-new" : "tag-rework"}" style="flex-shrink:0; font-size:11px; padding:1px 7px; border-radius:999px; font-weight:700;">${idx + 1}</span>
+            <span style="font-size:12px; flex:1; ${isDone ? "text-decoration:line-through; opacity:0.6;" : ""}">${it.text}</span>
           </label>
         `;
       }).join("");
-      el.querySelectorAll('input[data-cc-id]').forEach(cb => {
+      el.querySelectorAll('input[data-sq-id]').forEach(cb => {
         cb.addEventListener("change", e => {
-          chayulaCheckState[e.target.dataset.ccId] = e.target.checked;
-          try { localStorage.setItem(CHAYULA_CHECK_KEY, JSON.stringify(chayulaCheckState)); } catch (err) {}
-          renderChayulaChecklist();
+          squireCheckState[e.target.dataset.sqId] = e.target.checked;
+          try { localStorage.setItem(SQUIRE_CHECK_KEY, JSON.stringify(squireCheckState)); } catch (err) {}
+          renderSquireChecklist();
         });
       });
     }
 
-    function renderChayulaGems(key) {
-      const v = CHAYULA_GEMS[key] || CHAYULA_GEMS.endgame;
-      const gridEl = document.getElementById("chayula-gems-grid");
-      const notesEl = document.getElementById("chayula-gems-notes");
+    function renderSquireGems(key) {
+      const v = SQUIRE_GEMS[key] || SQUIRE_GEMS.squire;
+      const gridEl = document.getElementById("squire-gems-grid");
+      const notesEl = document.getElementById("squire-gems-notes");
       if (gridEl) {
         gridEl.innerHTML = v.gems.map(g => `
-          <div class="subcard stack-sm">
-            <div class="row">
-              <div style="font-weight:700;"><span class="mono" style="color:var(--primary); margin-right:6px;">#${g.num}</span>${g.name}</div>
-              <span class="badge ${g.tagCls}">${g.tag}</span>
+          <div style="padding:12px; border-radius:10px; background:var(--content, var(--surface)); border:1px solid var(--card-border, var(--border)); display:flex; flex-direction:column; gap:8px;">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:6px;">
+              <div style="font-weight:700; font-size:13px;"><span style="font-family:monospace; color:var(--primary); margin-right:6px;">#${g.num}</span>${g.name}</div>
+              <span class="badge ${g.tagCls}" style="font-size:11px; padding:2px 8px; border-radius:999px; font-weight:600;">${g.tag}</span>
             </div>
-            <div class="badges">
-              ${g.supports.map(sp => `<span class="small" style="padding:2px 8px; border-radius:6px; background:var(--card); border:1px solid var(--border);">${sp}</span>`).join("")}
+            <div style="display:flex; flex-wrap:wrap; gap:6px;">
+              ${g.supports.map(sp => `<span style="font-size:11px; padding:2px 8px; border-radius:6px; background:var(--card); border:1px solid var(--border);">${sp}</span>`).join("")}
             </div>
-            <div class="small muted">${g.note}</div>
+            <div style="font-size:12px; color:var(--muted, var(--muted-foreground));">${g.note}</div>
           </div>
         `).join("");
       }
@@ -3102,78 +3141,102 @@
       }
     }
 
-    function renderChayulaAsc() {
-      const el = document.getElementById("chayula-asc-grid");
+    function renderSquireAsc() {
+      const el = document.getElementById("squire-asc-grid");
       if (!el) return;
-      el.innerHTML = CHAYULA_ASC.map(a => `
-        <div class="subcard stack-sm">
-          <div class="row">
-            <span class="badge ${a.cls}">${a.order}</span>
-            <span class="small" style="font-weight:700; color:var(--primary);">▶ ${a.choice}</span>
+      el.innerHTML = SQUIRE_ASC.map(a => `
+        <div style="padding:12px; border-radius:10px; background:var(--content, var(--surface)); border:1px solid var(--card-border, var(--border)); display:flex; flex-direction:column; gap:6px;">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:6px;">
+            <span class="badge ${a.cls}" style="font-size:11px; padding:2px 8px; border-radius:999px; font-weight:600;">${a.order}</span>
+            <span style="font-size:12px; font-weight:700; color:var(--primary);">▶ ${a.choice}</span>
           </div>
-          <div style="font-weight:700;">${a.node}</div>
-          <div class="small muted">${a.desc}</div>
+          <div style="font-weight:700; font-size:13px;">${a.node}</div>
+          <div style="font-size:12px; color:var(--muted, var(--muted-foreground));">${a.desc}</div>
         </div>
       `).join("");
     }
 
-    function renderChayulaGearAndQuests() {
-      const gEl = document.getElementById("chayula-gear-list");
+    function renderSquireBuild(key) {
+      const b = SQUIRE_BUILDS[key] || SQUIRE_BUILDS.pillar;
+      const el = document.getElementById("squire-build-detail");
+      if (!el) return;
+      el.innerHTML = `
+        <div style="padding:12px; border-radius:10px; background:var(--content, var(--surface)); border:1px solid var(--card-border, var(--border)); display:flex; flex-direction:column; gap:8px;">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px;">
+            <strong style="font-size:14px;">${b.title}</strong>
+            <span class="badge ${b.badgeCls}" style="font-size:11px; padding:2px 8px; border-radius:999px; font-weight:600;">${b.badge}</span>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:6px; font-size:12px;">
+            ${b.items.map(st => `<div style="padding:8px 10px; border-radius:8px; background:var(--card); border:1px solid var(--border);">${st}</div>`).join("")}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderSquireGearAndQuests() {
+      const gEl = document.getElementById("squire-player-gear");
       if (gEl) {
-        gEl.innerHTML = CHAYULA_GEAR.map(g => `
-          <div class="subcard stack-sm small">
-            <div class="row">
+        gEl.innerHTML = SQUIRE_PLAYER_GEAR.map(g => `
+          <div style="padding:10px; border-radius:8px; background:var(--content, var(--surface)); border:1px solid var(--card-border, var(--border)); display:flex; flex-direction:column; gap:4px; font-size:12px;">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:6px;">
               <strong>${g.title}</strong>
-              <span class="badge ${g.cls}">${g.tag}</span>
+              <span class="badge ${g.cls}" style="font-size:11px; padding:2px 8px; border-radius:999px; font-weight:600;">${g.tag}</span>
             </div>
-            <div class="muted">${g.desc}</div>
+            <div style="color:var(--muted, var(--muted-foreground));">${g.desc}</div>
           </div>
         `).join("");
       }
-      const qEl = document.getElementById("chayula-quest-list");
+      const qEl = document.getElementById("squire-quest-list");
       if (qEl) {
-        qEl.innerHTML = CHAYULA_QUESTS.map(q => `
-          <div class="subcard row small">
-            <span class="muted" style="font-weight:600;">${q.loc}</span>
-            <span class="badge ${q.cls}">${q.pick}</span>
+        qEl.innerHTML = SQUIRE_QUESTS.map(q => `
+          <div style="padding:10px; border-radius:8px; background:var(--content, var(--surface)); border:1px solid var(--card-border, var(--border)); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:6px; font-size:12px;">
+            <span style="color:var(--muted, var(--muted-foreground)); font-weight:600;">${q.loc}</span>
+            <span class="badge ${q.cls}" style="font-size:11px; padding:2px 8px; border-radius:999px; font-weight:600;">${q.pick}</span>
           </div>
         `).join("");
       }
     }
 
-    document.querySelectorAll(".cstage-pill").forEach(btn => {
+    document.querySelectorAll(".sstage-pill").forEach(btn => {
       btn.addEventListener("click", () => {
-        document.querySelectorAll(".cstage-pill").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
-        renderChayulaStage(btn.dataset.cstage);
+        document.querySelectorAll(".sstage-pill").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderSquireStage(btn.dataset.sstage);
       });
     });
 
-    document.querySelectorAll(".cgem-pill").forEach(btn => {
+    document.querySelectorAll(".sgem-pill").forEach(btn => {
       btn.addEventListener("click", () => {
-        document.querySelectorAll(".cgem-pill").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
-        renderChayulaGems(btn.dataset.cgem);
+        document.querySelectorAll(".sgem-pill").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderSquireGems(btn.dataset.sgem);
       });
     });
 
-    const copyChayulaRegexBtn = document.getElementById("copy-chayula-regex");
-    if (copyChayulaRegexBtn) {
-      copyChayulaRegexBtn.addEventListener("click", () => {
-        const code = document.getElementById("chayula-regex-code").textContent;
+    document.querySelectorAll(".sbuild-pill").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sbuild-pill").forEach(b => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderSquireBuild(btn.dataset.sbuild);
+      });
+    });
+
+    const copySquireRegexBtn = document.getElementById("copy-squire-regex");
+    if (copySquireRegexBtn) {
+      copySquireRegexBtn.addEventListener("click", () => {
+        const code = document.getElementById("squire-regex-code").textContent;
         navigator.clipboard.writeText(code).then(() => {
-          copyChayulaRegexBtn.textContent = "✅ 已複製！";
-          setTimeout(() => { copyChayulaRegexBtn.textContent = "📋 一鍵複製夏烏拉 Regex"; }, 1800);
+          copySquireRegexBtn.textContent = "✅ 已複製！";
+          setTimeout(() => { copySquireRegexBtn.textContent = "📋 複製 Regex"; }, 1800);
         }).catch(() => {
-          copyChayulaRegexBtn.textContent = "請手動全選複製";
+          copySquireRegexBtn.textContent = "請手動全選複製";
         });
       });
     }
 
-    const resetChayulaCheckBtn = document.getElementById("reset-chayula-check");
-    if (resetChayulaCheckBtn) {
-      resetChayulaCheckBtn.addEventListener("click", () => {
-        chayulaCheckState = {};
-        try { localStorage.removeItem(CHAYULA_CHECK_KEY); } catch (e) {}
-        renderChayulaChecklist();
+    const resetSquireCheckBtn = document.getElementById("reset-squire-check");
+    if (resetSquireCheckBtn) {
+      resetSquireCheckBtn.addEventListener("click", () => {
+        squireCheckState = {};
+        try { localStorage.removeItem(SQUIRE_CHECK_KEY); } catch (e) {}
+        renderSquireChecklist();
       });
     }
 
@@ -3518,11 +3581,12 @@
       });
     }
 
-    renderChayulaStage("endgame");
-    renderChayulaChecklist();
-    renderChayulaGems("endgame");
-    renderChayulaAsc();
-    renderChayulaGearAndQuests();
+    renderSquireStage("endgame");
+    renderSquireChecklist();
+    renderSquireGems("squire");
+    renderSquireAsc();
+    renderSquireBuild("pillar");
+    renderSquireGearAndQuests();
 
     renderDeadeyeStage("endgame");
     renderDeadeyeChecklist();
@@ -3531,7 +3595,7 @@
     renderDeadeyeCraft("bow");
     renderDeadeyeGearAndQuests();
 
-    switchClass("deadeye");
+    switchClass("squire");
   </script>
 </body>
 </html>
